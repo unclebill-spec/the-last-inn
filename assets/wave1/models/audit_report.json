@@ -1,0 +1,302 @@
+[
+  {
+    "file": "/workspace/dqb2-concept/assets-inbox/models/prop_wall_torch.glb",
+    "meshes": 11,
+    "bones": 0,
+    "verts": 853,
+    "tris": 636,
+    "coincident_verts": 517,
+    "zero_area_faces": 0,
+    "loose_verts": 0,
+    "boundary_edges": 0,
+    "no_uv": 0,
+    "unapplied_transforms": 0,
+    "bbox_min": [
+      -0.11,
+      -0.2406,
+      0.0
+    ],
+    "bbox_max": [
+      0.11,
+      0.2406,
+      0.92
+    ],
+    "size_xyz": [
+      0.22,
+      0.4812,
+      0.92
+    ],
+    "feet_on_z0": true,
+    "pass": true
+  },
+  {
+    "file": "/workspace/dqb2-concept/assets-inbox/models/prop_iron_brazier.glb",
+    "meshes": 14,
+    "bones": 0,
+    "verts": 992,
+    "tris": 800,
+    "coincident_verts": 568,
+    "zero_area_faces": 0,
+    "loose_verts": 0,
+    "boundary_edges": 0,
+    "no_uv": 0,
+    "unapplied_transforms": 0,
+    "bbox_min": [
+      -0.29,
+      -0.3068,
+      0.0
+    ],
+    "bbox_max": [
+      0.29,
+      0.3068,
+      0.6074
+    ],
+    "size_xyz": [
+      0.58,
+      0.6136,
+      0.6074
+    ],
+    "feet_on_z0": true,
+    "pass": true
+  },
+  {
+    "file": "/workspace/dqb2-concept/assets-inbox/models/prop_lantern_post.glb",
+    "meshes": 15,
+    "bones": 0,
+    "verts": 841,
+    "tris": 496,
+    "coincident_verts": 565,
+    "zero_area_faces": 0,
+    "loose_verts": 0,
+    "boundary_edges": 0,
+    "no_uv": 0,
+    "unapplied_transforms": 0,
+    "bbox_min": [
+      -0.28,
+      -0.28,
+      0.0
+    ],
+    "bbox_max": [
+      0.28,
+      0.28,
+      2.2
+    ],
+    "size_xyz": [
+      0.56,
+      0.56,
+      2.2
+    ],
+    "feet_on_z0": true,
+    "pass": true
+  },
+  {
+    "file": "/workspace/dqb2-concept/assets-inbox/models/prop_gothic_arch.glb",
+    "meshes": 34,
+    "bones": 0,
+    "verts": 3128,
+    "tris": 1440,
+    "coincident_verts": 2340,
+    "zero_area_faces": 0,
+    "loose_verts": 0,
+    "boundary_edges": 0,
+    "no_uv": 0,
+    "unapplied_transforms": 0,
+    "bbox_min": [
+      -1.225,
+      -0.37,
+      0.0
+    ],
+    "bbox_max": [
+      1.225,
+      0.37,
+      2.7936
+    ],
+    "size_xyz": [
+      2.45,
+      0.74,
+      2.7936
+    ],
+    "feet_on_z0": true,
+    "pass": true
+  },
+  {
+    "file": "/workspace/dqb2-concept/assets-inbox/models/prop_runic_door.glb",
+    "meshes": 44,
+    "bones": 0,
+    "verts": 3599,
+    "tris": 1828,
+    "coincident_verts": 2599,
+    "zero_area_faces": 0,
+    "loose_verts": 0,
+    "boundary_edges": 0,
+    "no_uv": 0,
+    "unapplied_transforms": 0,
+    "bbox_min": [
+      -1.025,
+      -0.295,
+      0.0
+    ],
+    "bbox_max": [
+      1.025,
+      0.295,
+      3.4347
+    ],
+    "size_xyz": [
+      2.05,
+      0.59,
+      3.4347
+    ],
+    "feet_on_z0": true,
+    "pass": true
+  },
+  {
+    "file": "/workspace/dqb2-concept/assets-inbox/models/prop_stained_glass_window.glb",
+    "meshes": 21,
+    "bones": 0,
+    "verts": 1440,
+    "tris": 668,
+    "coincident_verts": 1064,
+    "zero_area_faces": 0,
+    "loose_verts": 0,
+    "boundary_edges": 0,
+    "no_uv": 0,
+    "unapplied_transforms": 0,
+    "bbox_min": [
+      -0.575,
+      -0.09,
+      0.0
+    ],
+    "bbox_max": [
+      0.575,
+      0.09,
+      2.3601
+    ],
+    "size_xyz": [
+      1.15,
+      0.18,
+      2.3601
+    ],
+    "feet_on_z0": true,
+    "pass": true
+  },
+  {
+    "file": "/workspace/dqb2-concept/assets-inbox/models/prop_crystal_pillar.glb",
+    "meshes": 10,
+    "bones": 0,
+    "verts": 710,
+    "tris": 444,
+    "coincident_verts": 470,
+    "zero_area_faces": 0,
+    "loose_verts": 0,
+    "boundary_edges": 0,
+    "no_uv": 0,
+    "unapplied_transforms": 0,
+    "bbox_min": [
+      -0.36,
+      -0.3696,
+      0.0
+    ],
+    "bbox_max": [
+      0.36,
+      0.3696,
+      2.7408
+    ],
+    "size_xyz": [
+      0.72,
+      0.7392,
+      2.7408
+    ],
+    "feet_on_z0": true,
+    "pass": true
+  },
+  {
+    "file": "/workspace/dqb2-concept/assets-inbox/models/prop_treasure_chest.glb",
+    "meshes": 15,
+    "bones": 0,
+    "verts": 1018,
+    "tris": 572,
+    "coincident_verts": 704,
+    "zero_area_faces": 0,
+    "loose_verts": 0,
+    "boundary_edges": 0,
+    "no_uv": 0,
+    "unapplied_transforms": 0,
+    "bbox_min": [
+      -0.62,
+      -0.4,
+      0.0
+    ],
+    "bbox_max": [
+      0.62,
+      0.4,
+      1.59
+    ],
+    "size_xyz": [
+      1.24,
+      0.8,
+      1.59
+    ],
+    "feet_on_z0": true,
+    "pass": true
+  },
+  {
+    "file": "/workspace/dqb2-concept/assets-inbox/models/prop_floor_switch.glb",
+    "meshes": 13,
+    "bones": 0,
+    "verts": 1092,
+    "tris": 700,
+    "coincident_verts": 720,
+    "zero_area_faces": 0,
+    "loose_verts": 0,
+    "boundary_edges": 0,
+    "no_uv": 0,
+    "unapplied_transforms": 0,
+    "bbox_min": [
+      -0.625,
+      -0.625,
+      0.0
+    ],
+    "bbox_max": [
+      0.625,
+      0.625,
+      0.17
+    ],
+    "size_xyz": [
+      1.25,
+      1.25,
+      0.17
+    ],
+    "feet_on_z0": true,
+    "pass": true
+  },
+  {
+    "file": "/workspace/dqb2-concept/assets-inbox/models/prop_cosmic_altar.glb",
+    "meshes": 19,
+    "bones": 0,
+    "verts": 1649,
+    "tris": 1120,
+    "coincident_verts": 1057,
+    "zero_area_faces": 0,
+    "loose_verts": 0,
+    "boundary_edges": 0,
+    "no_uv": 0,
+    "unapplied_transforms": 0,
+    "bbox_min": [
+      -1.05,
+      -0.65,
+      0.0
+    ],
+    "bbox_max": [
+      1.05,
+      0.65,
+      1.7869
+    ],
+    "size_xyz": [
+      2.1,
+      1.3,
+      1.7869
+    ],
+    "feet_on_z0": true,
+    "pass": true
+  }
+]

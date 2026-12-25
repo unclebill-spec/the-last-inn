@@ -1,0 +1,292 @@
+{
+ "pack": "The Last Inn at the Crossing - Master Music Manifest",
+ "track_count": 26,
+ "tracks": [
+  {
+   "id": "inn_crossing_hearth",
+   "filename": "inn_crossing_hearth.ogg",
+   "wave": 1,
+   "title": "Inn Crossing Hearth",
+   "zone_or_realm": "Quiet, hauntingly cozy Neo-Gothic tavern hearth theme (pocket dimension refuge)",
+   "category": "hub",
+   "duration_sec": 73.333,
+   "loopable": true,
+   "file": "music/inn_crossing_hearth.ogg"
+  },
+  {
+   "id": "obsidian_courtyard_night",
+   "filename": "obsidian_courtyard_night.ogg",
+   "wave": 1,
+   "title": "Obsidian Courtyard Night",
+   "zone_or_realm": "Dark cosmic exploration theme under the Milky Way sky",
+   "category": "island",
+   "duration_sec": 74.3,
+   "loopable": true,
+   "file": "music/obsidian_courtyard_night.ogg"
+  },
+  {
+   "id": "withered_threshold_dungeon",
+   "filename": "withered_threshold_dungeon.ogg",
+   "wave": 1,
+   "title": "Withered Threshold Dungeon",
+   "zone_or_realm": "Tense, atmospheric Neo-Gothic dungeon crawl theme",
+   "category": "dungeon",
+   "duration_sec": 68.889,
+   "loopable": true,
+   "file": "music/withered_threshold_dungeon.ogg"
+  },
+  {
+   "id": "chronowyrm_void_boss",
+   "filename": "chronowyrm_void_boss.ogg",
+   "wave": 1,
+   "title": "Chronowyrm Void Boss",
+   "zone_or_realm": "High-energy cosmic orchestral-synth boss battle theme",
+   "category": "boss",
+   "duration_sec": 69.231,
+   "loopable": true,
+   "file": "music/chronowyrm_void_boss.ogg"
+  },
+  {
+   "id": "tear_festive_carnival",
+   "filename": "tear_festive_carnival.ogg",
+   "wave": 2,
+   "title": "Tear Festive Carnival",
+   "zone_or_realm": "Festive lantern-festival realm",
+   "category": "temporal_tear",
+   "duration_sec": 60.0,
+   "loopable": true,
+   "file": "music/tear_festive_carnival.ogg"
+  },
+  {
+   "id": "tear_sunken_desert",
+   "filename": "tear_sunken_desert.ogg",
+   "wave": 2,
+   "title": "Tear Sunken Desert",
+   "zone_or_realm": "Sun-bleached mirage desert dungeon",
+   "category": "temporal_tear",
+   "duration_sec": 62.2,
+   "loopable": true,
+   "file": "music/tear_sunken_desert.ogg"
+  },
+  {
+   "id": "tear_frost_winter",
+   "filename": "tear_frost_winter.ogg",
+   "wave": 2,
+   "title": "Tear Frost Winter",
+   "zone_or_realm": "Crystalline winter realm",
+   "category": "temporal_tear",
+   "duration_sec": 60.0,
+   "loopable": true,
+   "file": "music/tear_frost_winter.ogg"
+  },
+  {
+   "id": "tear_ember_fire",
+   "filename": "tear_ember_fire.ogg",
+   "wave": 2,
+   "title": "Tear Ember Fire",
+   "zone_or_realm": "Volcanic fire realm",
+   "category": "temporal_tear",
+   "duration_sec": 62.6,
+   "loopable": true,
+   "file": "music/tear_ember_fire.ogg"
+  },
+  {
+   "id": "tear_abyssal_caves",
+   "filename": "tear_abyssal_caves.ogg",
+   "wave": 2,
+   "title": "Tear Abyssal Caves",
+   "zone_or_realm": "Underground glowing crystal caves",
+   "category": "temporal_tear",
+   "duration_sec": 60.0,
+   "loopable": true,
+   "file": "music/tear_abyssal_caves.ogg"
+  },
+  {
+   "id": "tear_tidal_water",
+   "filename": "tear_tidal_water.ogg",
+   "wave": 2,
+   "title": "Tear Tidal Water",
+   "zone_or_realm": "Bioluminescent water realm",
+   "category": "temporal_tear",
+   "duration_sec": 72.5,
+   "loopable": true,
+   "file": "music/tear_tidal_water.ogg"
+  },
+  {
+   "id": "tear_clockwork_spire",
+   "filename": "tear_clockwork_spire.ogg",
+   "wave": 3,
+   "title": "Tear Clockwork Spire",
+   "zone_or_realm": "Floating brass and neon-blue sky-spire",
+   "category": "temporal_tear",
+   "duration_sec": 64.0,
+   "loopable": true,
+   "file": "music/tear_clockwork_spire.ogg"
+  },
+  {
+   "id": "tear_astral_bazaar",
+   "filename": "tear_astral_bazaar.ogg",
+   "wave": 3,
+   "title": "Tear Astral Bazaar",
+   "zone_or_realm": "Lively multidimensional lantern market",
+   "category": "temporal_tear",
+   "duration_sec": 63.1,
+   "loopable": true,
+   "file": "music/tear_astral_bazaar.ogg"
+  },
+  {
+   "id": "tear_sunken_cathedral",
+   "filename": "tear_sunken_cathedral.ogg",
+   "wave": 3,
+   "title": "Tear Sunken Cathedral",
+   "zone_or_realm": "Abyssal gothic stained-glass ruins",
+   "category": "temporal_tear",
+   "duration_sec": 62.609,
+   "loopable": true,
+   "file": "music/tear_sunken_cathedral.ogg"
+  },
+  {
+   "id": "tear_crystal_jungle",
+   "filename": "tear_crystal_jungle.ogg",
+   "wave": 3,
+   "title": "Tear Crystal Jungle",
+   "zone_or_realm": "Bioluminescent emerald and violet overgrown ruins",
+   "category": "temporal_tear",
+   "duration_sec": 62.0,
+   "loopable": true,
+   "file": "music/tear_crystal_jungle.ogg"
+  },
+  {
+   "id": "tear_bamboo_shrine",
+   "filename": "tear_bamboo_shrine.ogg",
+   "wave": 3,
+   "title": "Tear Bamboo Shrine",
+   "zone_or_realm": "Starlit samurai bamboo shrine",
+   "category": "temporal_tear",
+   "duration_sec": 62.5,
+   "loopable": true,
+   "file": "music/tear_bamboo_shrine.ogg"
+  },
+  {
+   "id": "tear_prismatic_clouds",
+   "filename": "tear_prismatic_clouds.ogg",
+   "wave": 3,
+   "title": "Tear Prismatic Clouds",
+   "zone_or_realm": "High-altitude prismatic cloud archipelago",
+   "category": "temporal_tear",
+   "duration_sec": 63.7,
+   "loopable": true,
+   "file": "music/tear_prismatic_clouds.ogg"
+  },
+  {
+   "id": "island2_obsidian_citadel",
+   "filename": "island2_obsidian_citadel.ogg",
+   "wave": 4,
+   "title": "Island 2 Obsidian Citadel",
+   "zone_or_realm": "Dark cosmic Neo-Gothic fortress",
+   "category": "island",
+   "duration_sec": 63.6,
+   "loopable": true,
+   "file": "music/island2_obsidian_citadel.ogg"
+  },
+  {
+   "id": "island3_pale_lantern_drift",
+   "filename": "island3_pale_lantern_drift.ogg",
+   "wave": 4,
+   "title": "Island 3 Pale Lantern Drift",
+   "zone_or_realm": "Drifted star-harbor",
+   "category": "island",
+   "duration_sec": 67.5,
+   "loopable": true,
+   "file": "music/island3_pale_lantern_drift.ogg"
+  },
+  {
+   "id": "secret_altar_basement",
+   "filename": "secret_altar_basement.ogg",
+   "wave": 4,
+   "title": "Secret Altar Basement",
+   "zone_or_realm": "Ancient hidden basement altar room",
+   "category": "secret",
+   "duration_sec": 65.5,
+   "loopable": true,
+   "file": "music/secret_altar_basement.ogg"
+  },
+  {
+   "id": "boss_atrophy_finale",
+   "filename": "boss_atrophy_finale.ogg",
+   "wave": 4,
+   "title": "Atrophy Final Boss",
+   "zone_or_realm": "Epic multi-phase final boss confrontation",
+   "category": "boss",
+   "duration_sec": 61.667,
+   "loopable": true,
+   "file": "music/boss_atrophy_finale.ogg"
+  },
+  {
+   "id": "boss_echo_prime",
+   "filename": "boss_echo_prime.ogg",
+   "wave": 4,
+   "title": "Echo Prime Super-Boss",
+   "zone_or_realm": "Secret Altar super-boss remix",
+   "category": "boss",
+   "duration_sec": 60.0,
+   "loopable": true,
+   "file": "music/boss_echo_prime.ogg"
+  },
+  {
+   "id": "inn_tavern_minigames",
+   "filename": "inn_tavern_minigames.ogg",
+   "wave": 4,
+   "title": "Tavern Mini-Games",
+   "zone_or_realm": "Star-Dice, Rune-Flip, and Void-Angling tavern mini-games",
+   "category": "minigame",
+   "duration_sec": 61.0,
+   "loopable": true,
+   "file": "music/inn_tavern_minigames.ogg"
+  },
+  {
+   "id": "title_screen_main_theme",
+   "filename": "title_screen_main_theme.ogg",
+   "wave": 5,
+   "title": "Title Screen Main Theme",
+   "zone_or_realm": "Memorable dark-cosmic JRPG main title theme",
+   "category": "title",
+   "duration_sec": 66.7,
+   "loopable": true,
+   "file": "music/title_screen_main_theme.ogg"
+  },
+  {
+   "id": "inn_upstairs_cozy_night",
+   "filename": "inn_upstairs_cozy_night.ogg",
+   "wave": 5,
+   "title": "Inn Upstairs Cozy Night",
+   "zone_or_realm": "Inn Upstairs Quarters and Void Balcony resting theme",
+   "category": "inn",
+   "duration_sec": 64.0,
+   "loopable": true,
+   "file": "music/inn_upstairs_cozy_night.ogg"
+  },
+  {
+   "id": "victory_fanfare_loop",
+   "filename": "victory_fanfare_loop.ogg",
+   "wave": 5,
+   "title": "Victory Fanfare Loop",
+   "zone_or_realm": "Post-boss victory results loop",
+   "category": "victory",
+   "duration_sec": 65.5,
+   "loopable": true,
+   "file": "music/victory_fanfare_loop.ogg"
+  },
+  {
+   "id": "ending_credits_epilogue",
+   "filename": "ending_credits_epilogue.ogg",
+   "wave": 5,
+   "title": "Ending Credits Epilogue",
+   "zone_or_realm": "Hopeful full-orchestra JRPG credits medley",
+   "category": "credits",
+   "duration_sec": 64.7,
+   "loopable": true,
+   "file": "music/ending_credits_epilogue.ogg"
+  }
+ ]
+}

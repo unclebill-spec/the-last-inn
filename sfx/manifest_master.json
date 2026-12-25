@@ -1,0 +1,1206 @@
+{
+ "pack": "The Last Inn at the Crossing \u2014 Waves 1-6 SFX master",
+ "clip_count": 150,
+ "clips": [
+  {
+   "id": "boss_roar",
+   "wave": 1,
+   "file": "sfx/wave1/boss_roar.ogg",
+   "category": "Combat & Weapon",
+   "loop": false,
+   "duration_s": 1.357
+  },
+  {
+   "id": "chest_unlock_open",
+   "wave": 1,
+   "file": "sfx/wave1/chest_unlock_open.ogg",
+   "category": "Dungeon, Torches & Progression",
+   "loop": false,
+   "duration_s": 0.7866
+  },
+  {
+   "id": "crit_hit",
+   "wave": 1,
+   "file": "sfx/wave1/crit_hit.ogg",
+   "category": "Combat & Weapon",
+   "loop": false,
+   "duration_s": 0.4952
+  },
+  {
+   "id": "dodge_whoosh",
+   "wave": 1,
+   "file": "sfx/wave1/dodge_whoosh.ogg",
+   "category": "Combat & Weapon",
+   "loop": false,
+   "duration_s": 0.2624
+  },
+  {
+   "id": "enemy_defeat",
+   "wave": 1,
+   "file": "sfx/wave1/enemy_defeat.ogg",
+   "category": "Combat & Weapon",
+   "loop": false,
+   "duration_s": 0.9167
+  },
+  {
+   "id": "enemy_hit",
+   "wave": 1,
+   "file": "sfx/wave1/enemy_hit.ogg",
+   "category": "Combat & Weapon",
+   "loop": false,
+   "duration_s": 0.3559
+  },
+  {
+   "id": "floor_switch_click",
+   "wave": 1,
+   "file": "sfx/wave1/floor_switch_click.ogg",
+   "category": "Dungeon, Torches & Progression",
+   "loop": false,
+   "duration_s": 0.1951
+  },
+  {
+   "id": "forge_hammer",
+   "wave": 1,
+   "file": "sfx/wave1/forge_hammer.ogg",
+   "category": "Dungeon, Torches & Progression",
+   "loop": false,
+   "duration_s": 0.6148
+  },
+  {
+   "id": "gear_equip_clink",
+   "wave": 1,
+   "file": "sfx/wave1/gear_equip_clink.ogg",
+   "category": "Dungeon, Torches & Progression",
+   "loop": false,
+   "duration_s": 0.2349
+  },
+  {
+   "id": "heal_chime",
+   "wave": 1,
+   "file": "sfx/wave1/heal_chime.ogg",
+   "category": "Magic",
+   "loop": false,
+   "duration_s": 0.8434
+  },
+  {
+   "id": "level_up_sting",
+   "wave": 1,
+   "file": "sfx/wave1/level_up_sting.ogg",
+   "category": "Dungeon, Torches & Progression",
+   "loop": false,
+   "duration_s": 1.4157
+  },
+  {
+   "id": "magic_arcane_cast",
+   "wave": 1,
+   "file": "sfx/wave1/magic_arcane_cast.ogg",
+   "category": "Magic",
+   "loop": false,
+   "duration_s": 0.7127
+  },
+  {
+   "id": "magic_arcane_impact",
+   "wave": 1,
+   "file": "sfx/wave1/magic_arcane_impact.ogg",
+   "category": "Magic",
+   "loop": false,
+   "duration_s": 0.7367
+  },
+  {
+   "id": "magic_frost_cast",
+   "wave": 1,
+   "file": "sfx/wave1/magic_frost_cast.ogg",
+   "category": "Magic",
+   "loop": false,
+   "duration_s": 0.616
+  },
+  {
+   "id": "magic_frost_impact",
+   "wave": 1,
+   "file": "sfx/wave1/magic_frost_impact.ogg",
+   "category": "Magic",
+   "loop": false,
+   "duration_s": 0.3769
+  },
+  {
+   "id": "magic_lightning_cast",
+   "wave": 1,
+   "file": "sfx/wave1/magic_lightning_cast.ogg",
+   "category": "Magic",
+   "loop": false,
+   "duration_s": 0.4552
+  },
+  {
+   "id": "magic_lightning_impact",
+   "wave": 1,
+   "file": "sfx/wave1/magic_lightning_impact.ogg",
+   "category": "Magic",
+   "loop": false,
+   "duration_s": 0.5521
+  },
+  {
+   "id": "magic_starfire_cast",
+   "wave": 1,
+   "file": "sfx/wave1/magic_starfire_cast.ogg",
+   "category": "Magic",
+   "loop": false,
+   "duration_s": 0.5732
+  },
+  {
+   "id": "magic_starfire_impact",
+   "wave": 1,
+   "file": "sfx/wave1/magic_starfire_impact.ogg",
+   "category": "Magic",
+   "loop": false,
+   "duration_s": 0.7596
+  },
+  {
+   "id": "mallet_impact",
+   "wave": 1,
+   "file": "sfx/wave1/mallet_impact.ogg",
+   "category": "Combat & Weapon",
+   "loop": false,
+   "duration_s": 0.4154
+  },
+  {
+   "id": "mallet_swing",
+   "wave": 1,
+   "file": "sfx/wave1/mallet_swing.ogg",
+   "category": "Combat & Weapon",
+   "loop": false,
+   "duration_s": 0.4505
+  },
+  {
+   "id": "portal_enter",
+   "wave": 1,
+   "file": "sfx/wave1/portal_enter.ogg",
+   "category": "Dungeon, Torches & Progression",
+   "loop": false,
+   "duration_s": 0.8112
+  },
+  {
+   "id": "portal_locked_thud",
+   "wave": 1,
+   "file": "sfx/wave1/portal_locked_thud.ogg",
+   "category": "Dungeon, Torches & Progression",
+   "loop": false,
+   "duration_s": 0.314
+  },
+  {
+   "id": "quest_complete_sting",
+   "wave": 1,
+   "file": "sfx/wave1/quest_complete_sting.ogg",
+   "category": "Dungeon, Torches & Progression",
+   "loop": false,
+   "duration_s": 1.288
+  },
+  {
+   "id": "shield_block",
+   "wave": 1,
+   "file": "sfx/wave1/shield_block.ogg",
+   "category": "Combat & Weapon",
+   "loop": false,
+   "duration_s": 0.391
+  },
+  {
+   "id": "shield_parry",
+   "wave": 1,
+   "file": "sfx/wave1/shield_parry.ogg",
+   "category": "Combat & Weapon",
+   "loop": false,
+   "duration_s": 0.3139
+  },
+  {
+   "id": "stone_door_open",
+   "wave": 1,
+   "file": "sfx/wave1/stone_door_open.ogg",
+   "category": "Dungeon, Torches & Progression",
+   "loop": false,
+   "duration_s": 1.5403
+  },
+  {
+   "id": "sword_slash",
+   "wave": 1,
+   "file": "sfx/wave1/sword_slash.ogg",
+   "category": "Combat & Weapon",
+   "loop": false,
+   "duration_s": 0.4183
+  },
+  {
+   "id": "torch_brazier_loop",
+   "wave": 1,
+   "file": "sfx/wave1/torch_brazier_loop.ogg",
+   "category": "Dungeon, Torches & Progression",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "ward_shield_raise",
+   "wave": 1,
+   "file": "sfx/wave1/ward_shield_raise.ogg",
+   "category": "Magic",
+   "loop": false,
+   "duration_s": 0.7748
+  },
+  {
+   "id": "weakness_break",
+   "wave": 1,
+   "file": "sfx/wave1/weakness_break.ogg",
+   "category": "Magic",
+   "loop": false,
+   "duration_s": 0.6548
+  },
+  {
+   "id": "astral_forge_clink",
+   "wave": 2,
+   "file": "sfx/wave2/astral_forge_clink.ogg",
+   "category": "Gear & Astral Forge",
+   "loop": false,
+   "duration_s": 0.6112
+  },
+  {
+   "id": "astral_forge_quench",
+   "wave": 2,
+   "file": "sfx/wave2/astral_forge_quench.ogg",
+   "category": "Gear & Astral Forge",
+   "loop": false,
+   "duration_s": 1.0379
+  },
+  {
+   "id": "astral_forge_upgrade_sting",
+   "wave": 2,
+   "file": "sfx/wave2/astral_forge_upgrade_sting.ogg",
+   "category": "Gear & Astral Forge",
+   "loop": false,
+   "duration_s": 0.9398
+  },
+  {
+   "id": "autosave_chime",
+   "wave": 2,
+   "file": "sfx/wave2/autosave_chime.ogg",
+   "category": "Fast-Travel & Auto-Save",
+   "loop": false,
+   "duration_s": 0.4522
+  },
+  {
+   "id": "bond_level_up_sting",
+   "wave": 2,
+   "file": "sfx/wave2/bond_level_up_sting.ogg",
+   "category": "Inn Hearth & Bond",
+   "loop": false,
+   "duration_s": 1.2377
+  },
+  {
+   "id": "chronowyrm_defeat_shatter",
+   "wave": 2,
+   "file": "sfx/wave2/chronowyrm_defeat_shatter.ogg",
+   "category": "Chronowyrm Boss",
+   "loop": false,
+   "duration_s": 1.3229
+  },
+  {
+   "id": "chronowyrm_phase_shift",
+   "wave": 2,
+   "file": "sfx/wave2/chronowyrm_phase_shift.ogg",
+   "category": "Chronowyrm Boss",
+   "loop": false,
+   "duration_s": 0.6982
+  },
+  {
+   "id": "chronowyrm_roar",
+   "wave": 2,
+   "file": "sfx/wave2/chronowyrm_roar.ogg",
+   "category": "Chronowyrm Boss",
+   "loop": false,
+   "duration_s": 1.5161
+  },
+  {
+   "id": "chronowyrm_tail_sweep",
+   "wave": 2,
+   "file": "sfx/wave2/chronowyrm_tail_sweep.ogg",
+   "category": "Chronowyrm Boss",
+   "loop": false,
+   "duration_s": 0.7113
+  },
+  {
+   "id": "chronowyrm_void_rift_telegraph",
+   "wave": 2,
+   "file": "sfx/wave2/chronowyrm_void_rift_telegraph.ogg",
+   "category": "Chronowyrm Boss",
+   "loop": false,
+   "duration_s": 1.1708
+  },
+  {
+   "id": "dualtech_charge_a",
+   "wave": 2,
+   "file": "sfx/wave2/dualtech_charge_a.ogg",
+   "category": "Dual-Tech Combos",
+   "loop": false,
+   "duration_s": 0.8551
+  },
+  {
+   "id": "dualtech_charge_b",
+   "wave": 2,
+   "file": "sfx/wave2/dualtech_charge_b.ogg",
+   "category": "Dual-Tech Combos",
+   "loop": false,
+   "duration_s": 0.814
+  },
+  {
+   "id": "dualtech_impact_a",
+   "wave": 2,
+   "file": "sfx/wave2/dualtech_impact_a.ogg",
+   "category": "Dual-Tech Combos",
+   "loop": false,
+   "duration_s": 0.5711
+  },
+  {
+   "id": "dualtech_impact_b",
+   "wave": 2,
+   "file": "sfx/wave2/dualtech_impact_b.ogg",
+   "category": "Dual-Tech Combos",
+   "loop": false,
+   "duration_s": 0.8048
+  },
+  {
+   "id": "dualtech_whoosh_a",
+   "wave": 2,
+   "file": "sfx/wave2/dualtech_whoosh_a.ogg",
+   "category": "Dual-Tech Combos",
+   "loop": false,
+   "duration_s": 0.3554
+  },
+  {
+   "id": "dualtech_whoosh_b",
+   "wave": 2,
+   "file": "sfx/wave2/dualtech_whoosh_b.ogg",
+   "category": "Dual-Tech Combos",
+   "loop": false,
+   "duration_s": 0.4349
+  },
+  {
+   "id": "gear_equip_snap",
+   "wave": 2,
+   "file": "sfx/wave2/gear_equip_snap.ogg",
+   "category": "Gear & Astral Forge",
+   "loop": false,
+   "duration_s": 0.2698
+  },
+  {
+   "id": "gothic_door_creak",
+   "wave": 2,
+   "file": "sfx/wave2/gothic_door_creak.ogg",
+   "category": "Inn Hearth & Bond",
+   "loop": false,
+   "duration_s": 1.264
+  },
+  {
+   "id": "inn_bell_crossing",
+   "wave": 2,
+   "file": "sfx/wave2/inn_bell_crossing.ogg",
+   "category": "Inn Hearth & Bond",
+   "loop": false,
+   "duration_s": 1.1964
+  },
+  {
+   "id": "inn_hearth_first_light_loop",
+   "wave": 2,
+   "file": "sfx/wave2/inn_hearth_first_light_loop.ogg",
+   "category": "Inn Hearth & Bond",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "waystone_chime",
+   "wave": 2,
+   "file": "sfx/wave2/waystone_chime.ogg",
+   "category": "Fast-Travel & Auto-Save",
+   "loop": false,
+   "duration_s": 0.9399
+  },
+  {
+   "id": "waystone_warp_whoosh",
+   "wave": 2,
+   "file": "sfx/wave2/waystone_warp_whoosh.ogg",
+   "category": "Fast-Travel & Auto-Save",
+   "loop": false,
+   "duration_s": 0.8399
+  },
+  {
+   "id": "amb_tear_caves_loop",
+   "wave": 3,
+   "file": "sfx/wave3/amb_tear_caves_loop.ogg",
+   "category": "Temporal Tear Biomes",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "amb_tear_desert_loop",
+   "wave": 3,
+   "file": "sfx/wave3/amb_tear_desert_loop.ogg",
+   "category": "Temporal Tear Biomes",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "amb_tear_festive_loop",
+   "wave": 3,
+   "file": "sfx/wave3/amb_tear_festive_loop.ogg",
+   "category": "Temporal Tear Biomes",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "amb_tear_fire_loop",
+   "wave": 3,
+   "file": "sfx/wave3/amb_tear_fire_loop.ogg",
+   "category": "Temporal Tear Biomes",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "amb_tear_water_loop",
+   "wave": 3,
+   "file": "sfx/wave3/amb_tear_water_loop.ogg",
+   "category": "Temporal Tear Biomes",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "amb_tear_winter_loop",
+   "wave": 3,
+   "file": "sfx/wave3/amb_tear_winter_loop.ogg",
+   "category": "Temporal Tear Biomes",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "ground_drop_pickup",
+   "wave": 3,
+   "file": "sfx/wave3/ground_drop_pickup.ogg",
+   "category": "Ground Drops, Quests & Skills",
+   "loop": false,
+   "duration_s": 0.2699
+  },
+  {
+   "id": "ground_drop_sparkle",
+   "wave": 3,
+   "file": "sfx/wave3/ground_drop_sparkle.ogg",
+   "category": "Ground Drops, Quests & Skills",
+   "loop": false,
+   "duration_s": 0.7044
+  },
+  {
+   "id": "inn_bar_pour_mug",
+   "wave": 3,
+   "file": "sfx/wave3/inn_bar_pour_mug.ogg",
+   "category": "Multi-Level Inn & Mini-Games",
+   "loop": false,
+   "duration_s": 0.9542
+  },
+  {
+   "id": "monster_ember_growl",
+   "wave": 3,
+   "file": "sfx/wave3/monster_ember_growl.ogg",
+   "category": "Monsters & Spells",
+   "loop": false,
+   "duration_s": 1.2181
+  },
+  {
+   "id": "monster_frost_shatter",
+   "wave": 3,
+   "file": "sfx/wave3/monster_frost_shatter.ogg",
+   "category": "Monsters & Spells",
+   "loop": false,
+   "duration_s": 0.766
+  },
+  {
+   "id": "monster_void_hiss",
+   "wave": 3,
+   "file": "sfx/wave3/monster_void_hiss.ogg",
+   "category": "Monsters & Spells",
+   "loop": false,
+   "duration_s": 0.8476
+  },
+  {
+   "id": "quest_accept_chime",
+   "wave": 3,
+   "file": "sfx/wave3/quest_accept_chime.ogg",
+   "category": "Ground Drops, Quests & Skills",
+   "loop": false,
+   "duration_s": 0.831
+  },
+  {
+   "id": "quest_complete_fanfare",
+   "wave": 3,
+   "file": "sfx/wave3/quest_complete_fanfare.ogg",
+   "category": "Ground Drops, Quests & Skills",
+   "loop": false,
+   "duration_s": 1.1693
+  },
+  {
+   "id": "rune_flip_card",
+   "wave": 3,
+   "file": "sfx/wave3/rune_flip_card.ogg",
+   "category": "Multi-Level Inn & Mini-Games",
+   "loop": false,
+   "duration_s": 0.2922
+  },
+  {
+   "id": "secret_altar_stone_slide",
+   "wave": 3,
+   "file": "sfx/wave3/secret_altar_stone_slide.ogg",
+   "category": "Multi-Level Inn & Mini-Games",
+   "loop": false,
+   "duration_s": 1.4706
+  },
+  {
+   "id": "skill_tree_unlock",
+   "wave": 3,
+   "file": "sfx/wave3/skill_tree_unlock.ogg",
+   "category": "Ground Drops, Quests & Skills",
+   "loop": false,
+   "duration_s": 1.0129
+  },
+  {
+   "id": "spell_frost_nova_cast",
+   "wave": 3,
+   "file": "sfx/wave3/spell_frost_nova_cast.ogg",
+   "category": "Monsters & Spells",
+   "loop": false,
+   "duration_s": 1.0734
+  },
+  {
+   "id": "spell_gravity_well_pull",
+   "wave": 3,
+   "file": "sfx/wave3/spell_gravity_well_pull.ogg",
+   "category": "Monsters & Spells",
+   "loop": false,
+   "duration_s": 1.2305
+  },
+  {
+   "id": "spell_starfire_burst",
+   "wave": 3,
+   "file": "sfx/wave3/spell_starfire_burst.ogg",
+   "category": "Monsters & Spells",
+   "loop": false,
+   "duration_s": 0.9076
+  },
+  {
+   "id": "star_dice_roll",
+   "wave": 3,
+   "file": "sfx/wave3/star_dice_roll.ogg",
+   "category": "Multi-Level Inn & Mini-Games",
+   "loop": false,
+   "duration_s": 0.875
+  },
+  {
+   "id": "star_dice_win",
+   "wave": 3,
+   "file": "sfx/wave3/star_dice_win.ogg",
+   "category": "Multi-Level Inn & Mini-Games",
+   "loop": false,
+   "duration_s": 0.6918
+  },
+  {
+   "id": "training_dummy_thud",
+   "wave": 3,
+   "file": "sfx/wave3/training_dummy_thud.ogg",
+   "category": "Multi-Level Inn & Mini-Games",
+   "loop": false,
+   "duration_s": 0.5087
+  },
+  {
+   "id": "altar_echo_summon",
+   "wave": 4,
+   "file": "sfx/wave4/altar_echo_summon.ogg",
+   "category": "Secret Altar Echoes, Bosses & Mythic Forge",
+   "loop": false,
+   "duration_s": 1.5236
+  },
+  {
+   "id": "amb_tear_bazaar_loop",
+   "wave": 4,
+   "file": "sfx/wave4/amb_tear_bazaar_loop.ogg",
+   "category": "Expansion Temporal Tear Biome Ambient Loops",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "amb_tear_cathedral_loop",
+   "wave": 4,
+   "file": "sfx/wave4/amb_tear_cathedral_loop.ogg",
+   "category": "Expansion Temporal Tear Biome Ambient Loops",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "amb_tear_clockwork_loop",
+   "wave": 4,
+   "file": "sfx/wave4/amb_tear_clockwork_loop.ogg",
+   "category": "Expansion Temporal Tear Biome Ambient Loops",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "amb_tear_crystal_jungle_loop",
+   "wave": 4,
+   "file": "sfx/wave4/amb_tear_crystal_jungle_loop.ogg",
+   "category": "Expansion Temporal Tear Biome Ambient Loops",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "atrophy_void_rend",
+   "wave": 4,
+   "file": "sfx/wave4/atrophy_void_rend.ogg",
+   "category": "Secret Altar Echoes, Bosses & Mythic Forge",
+   "loop": false,
+   "duration_s": 1.3283
+  },
+  {
+   "id": "cook_dish_complete",
+   "wave": 4,
+   "file": "sfx/wave4/cook_dish_complete.ogg",
+   "category": "Cozy Inn Cooking, Upgrades & Void-Angling",
+   "loop": false,
+   "duration_s": 0.6092
+  },
+  {
+   "id": "cook_hearth_sizzle",
+   "wave": 4,
+   "file": "sfx/wave4/cook_hearth_sizzle.ogg",
+   "category": "Cozy Inn Cooking, Upgrades & Void-Angling",
+   "loop": false,
+   "duration_s": 1.2128
+  },
+  {
+   "id": "inn_upgrade_hammer_chime",
+   "wave": 4,
+   "file": "sfx/wave4/inn_upgrade_hammer_chime.ogg",
+   "category": "Cozy Inn Cooking, Upgrades & Void-Angling",
+   "loop": false,
+   "duration_s": 1.0641
+  },
+  {
+   "id": "lighthouse_bell_toll",
+   "wave": 4,
+   "file": "sfx/wave4/lighthouse_bell_toll.ogg",
+   "category": "Secret Altar Echoes, Bosses & Mythic Forge",
+   "loop": false,
+   "duration_s": 2.542
+  },
+  {
+   "id": "limit_break_caelus_aegis",
+   "wave": 4,
+   "file": "sfx/wave4/limit_break_caelus_aegis.ogg",
+   "category": "Triple-Techs & Starburst Limit Breaks",
+   "loop": false,
+   "duration_s": 1.333
+  },
+  {
+   "id": "limit_break_nameless",
+   "wave": 4,
+   "file": "sfx/wave4/limit_break_nameless.ogg",
+   "category": "Triple-Techs & Starburst Limit Breaks",
+   "loop": false,
+   "duration_s": 1.3203
+  },
+  {
+   "id": "limit_break_sable_vespera",
+   "wave": 4,
+   "file": "sfx/wave4/limit_break_sable_vespera.ogg",
+   "category": "Triple-Techs & Starburst Limit Breaks",
+   "loop": false,
+   "duration_s": 1.3149
+  },
+  {
+   "id": "mythic_weapon_forge_ring",
+   "wave": 4,
+   "file": "sfx/wave4/mythic_weapon_forge_ring.ogg",
+   "category": "Secret Altar Echoes, Bosses & Mythic Forge",
+   "loop": false,
+   "duration_s": 2.2353
+  },
+  {
+   "id": "starburst_gauge_full",
+   "wave": 4,
+   "file": "sfx/wave4/starburst_gauge_full.ogg",
+   "category": "Triple-Techs & Starburst Limit Breaks",
+   "loop": false,
+   "duration_s": 0.9126
+  },
+  {
+   "id": "triple_tech_charge",
+   "wave": 4,
+   "file": "sfx/wave4/triple_tech_charge.ogg",
+   "category": "Triple-Techs & Starburst Limit Breaks",
+   "loop": false,
+   "duration_s": 1.4102
+  },
+  {
+   "id": "triple_tech_impact",
+   "wave": 4,
+   "file": "sfx/wave4/triple_tech_impact.ogg",
+   "category": "Triple-Techs & Starburst Limit Breaks",
+   "loop": false,
+   "duration_s": 1.1259
+  },
+  {
+   "id": "void_bobber_bite",
+   "wave": 4,
+   "file": "sfx/wave4/void_bobber_bite.ogg",
+   "category": "Cozy Inn Cooking, Upgrades & Void-Angling",
+   "loop": false,
+   "duration_s": 0.4046
+  },
+  {
+   "id": "void_catch_reel_success",
+   "wave": 4,
+   "file": "sfx/wave4/void_catch_reel_success.ogg",
+   "category": "Cozy Inn Cooking, Upgrades & Void-Angling",
+   "loop": false,
+   "duration_s": 0.8848
+  },
+  {
+   "id": "void_rod_cast",
+   "wave": 4,
+   "file": "sfx/wave4/void_rod_cast.ogg",
+   "category": "Cozy Inn Cooking, Upgrades & Void-Angling",
+   "loop": false,
+   "duration_s": 0.8703
+  },
+  {
+   "id": "wisp_boss_tell_ping",
+   "wave": 4,
+   "file": "sfx/wave4/wisp_boss_tell_ping.ogg",
+   "category": "Pet Cosmic Will-o'-Wisp & Perks",
+   "loop": false,
+   "duration_s": 0.3528
+  },
+  {
+   "id": "wisp_chirp_happy",
+   "wave": 4,
+   "file": "sfx/wave4/wisp_chirp_happy.ogg",
+   "category": "Pet Cosmic Will-o'-Wisp & Perks",
+   "loop": false,
+   "duration_s": 0.4459
+  },
+  {
+   "id": "wisp_heal_mote_pulse",
+   "wave": 4,
+   "file": "sfx/wave4/wisp_heal_mote_pulse.ogg",
+   "category": "Pet Cosmic Will-o'-Wisp & Perks",
+   "loop": false,
+   "duration_s": 0.8249
+  },
+  {
+   "id": "wisp_hidden_door_reveal",
+   "wave": 4,
+   "file": "sfx/wave4/wisp_hidden_door_reveal.ogg",
+   "category": "Pet Cosmic Will-o'-Wisp & Perks",
+   "loop": false,
+   "duration_s": 0.9363
+  },
+  {
+   "id": "wisp_treasure_glint",
+   "wave": 4,
+   "file": "sfx/wave4/wisp_treasure_glint.ogg",
+   "category": "Pet Cosmic Will-o'-Wisp & Perks",
+   "loop": false,
+   "duration_s": 0.5353
+  },
+  {
+   "id": "achievement_unlock_chime",
+   "wave": 5,
+   "file": "sfx/wave5/achievement_unlock_chime.ogg",
+   "category": "Shop, Chests & Achievements",
+   "loop": false,
+   "duration_s": 0.9084
+  },
+  {
+   "id": "amb_tear_bamboo_shrine_loop",
+   "wave": 5,
+   "file": "sfx/wave5/amb_tear_bamboo_shrine_loop.ogg",
+   "category": "Final Temporal Tear Biome Ambient Loops",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "amb_tear_prismatic_clouds_loop",
+   "wave": 5,
+   "file": "sfx/wave5/amb_tear_prismatic_clouds_loop.ogg",
+   "category": "Final Temporal Tear Biome Ambient Loops",
+   "loop": true,
+   "duration_s": 12.0
+  },
+  {
+   "id": "bestiary_page_flip",
+   "wave": 5,
+   "file": "sfx/wave5/bestiary_page_flip.ogg",
+   "category": "Shop, Chests & Achievements",
+   "loop": false,
+   "duration_s": 0.4334
+  },
+  {
+   "id": "boss_defeat_shatter",
+   "wave": 5,
+   "file": "sfx/wave5/boss_defeat_shatter.ogg",
+   "category": "Boss Intro & Phase Stingers",
+   "loop": false,
+   "duration_s": 1.5082
+  },
+  {
+   "id": "boss_intro_horn_drop",
+   "wave": 5,
+   "file": "sfx/wave5/boss_intro_horn_drop.ogg",
+   "category": "Boss Intro & Phase Stingers",
+   "loop": false,
+   "duration_s": 1.0454
+  },
+  {
+   "id": "boss_phase_shift_crack",
+   "wave": 5,
+   "file": "sfx/wave5/boss_phase_shift_crack.ogg",
+   "category": "Boss Intro & Phase Stingers",
+   "loop": false,
+   "duration_s": 1.002
+  },
+  {
+   "id": "chest_rare_burst",
+   "wave": 5,
+   "file": "sfx/wave5/chest_rare_burst.ogg",
+   "category": "Shop, Chests & Achievements",
+   "loop": false,
+   "duration_s": 0.6425
+  },
+  {
+   "id": "chest_unlock_creak",
+   "wave": 5,
+   "file": "sfx/wave5/chest_unlock_creak.ogg",
+   "category": "Shop, Chests & Achievements",
+   "loop": false,
+   "duration_s": 1.106
+  },
+  {
+   "id": "shop_buy_coins",
+   "wave": 5,
+   "file": "sfx/wave5/shop_buy_coins.ogg",
+   "category": "Shop, Chests & Achievements",
+   "loop": false,
+   "duration_s": 0.848
+  },
+  {
+   "id": "shop_sell_clink",
+   "wave": 5,
+   "file": "sfx/wave5/shop_sell_clink.ogg",
+   "category": "Shop, Chests & Achievements",
+   "loop": false,
+   "duration_s": 0.3062
+  },
+  {
+   "id": "status_aegis_ward_up",
+   "wave": 5,
+   "file": "sfx/wave5/status_aegis_ward_up.ogg",
+   "category": "Combat Status Effects",
+   "loop": false,
+   "duration_s": 0.7055
+  },
+  {
+   "id": "status_bleed_slash",
+   "wave": 5,
+   "file": "sfx/wave5/status_bleed_slash.ogg",
+   "category": "Combat Status Effects",
+   "loop": false,
+   "duration_s": 0.3037
+  },
+  {
+   "id": "status_cleanse_bell",
+   "wave": 5,
+   "file": "sfx/wave5/status_cleanse_bell.ogg",
+   "category": "Combat Status Effects",
+   "loop": false,
+   "duration_s": 0.9146
+  },
+  {
+   "id": "status_frostlock_freeze",
+   "wave": 5,
+   "file": "sfx/wave5/status_frostlock_freeze.ogg",
+   "category": "Combat Status Effects",
+   "loop": false,
+   "duration_s": 0.4864
+  },
+  {
+   "id": "status_regen_mote",
+   "wave": 5,
+   "file": "sfx/wave5/status_regen_mote.ogg",
+   "category": "Combat Status Effects",
+   "loop": false,
+   "duration_s": 0.6893
+  },
+  {
+   "id": "status_starhaste_whoosh",
+   "wave": 5,
+   "file": "sfx/wave5/status_starhaste_whoosh.ogg",
+   "category": "Combat Status Effects",
+   "loop": false,
+   "duration_s": 0.4284
+  },
+  {
+   "id": "status_time_slow_warp",
+   "wave": 5,
+   "file": "sfx/wave5/status_time_slow_warp.ogg",
+   "category": "Combat Status Effects",
+   "loop": false,
+   "duration_s": 0.9482
+  },
+  {
+   "id": "status_voidburn_tick",
+   "wave": 5,
+   "file": "sfx/wave5/status_voidburn_tick.ogg",
+   "category": "Combat Status Effects",
+   "loop": false,
+   "duration_s": 0.2871
+  },
+  {
+   "id": "step_desert_sand",
+   "wave": 5,
+   "file": "sfx/wave5/step_desert_sand.ogg",
+   "category": "Surface Footsteps & Movement",
+   "loop": false,
+   "duration_s": 0.2374
+  },
+  {
+   "id": "step_inn_wood_floor",
+   "wave": 5,
+   "file": "sfx/wave5/step_inn_wood_floor.ogg",
+   "category": "Surface Footsteps & Movement",
+   "loop": false,
+   "duration_s": 0.2198
+  },
+  {
+   "id": "step_obsidian_stone",
+   "wave": 5,
+   "file": "sfx/wave5/step_obsidian_stone.ogg",
+   "category": "Surface Footsteps & Movement",
+   "loop": false,
+   "duration_s": 0.1739
+  },
+  {
+   "id": "step_water_splash",
+   "wave": 5,
+   "file": "sfx/wave5/step_water_splash.ogg",
+   "category": "Surface Footsteps & Movement",
+   "loop": false,
+   "duration_s": 0.2469
+  },
+  {
+   "id": "step_winter_snow",
+   "wave": 5,
+   "file": "sfx/wave5/step_winter_snow.ogg",
+   "category": "Surface Footsteps & Movement",
+   "loop": false,
+   "duration_s": 0.2168
+  },
+  {
+   "id": "void_bridge_hum_step",
+   "wave": 5,
+   "file": "sfx/wave5/void_bridge_hum_step.ogg",
+   "category": "Surface Footsteps & Movement",
+   "loop": false,
+   "duration_s": 0.176
+  },
+  {
+   "id": "companion_callout_caelus",
+   "wave": 6,
+   "file": "sfx/wave6/companion_callout_caelus.ogg",
+   "category": "Companion & Inn UI Polish",
+   "loop": false,
+   "duration_s": 0.6159
+  },
+  {
+   "id": "companion_callout_sable",
+   "wave": 6,
+   "file": "sfx/wave6/companion_callout_sable.ogg",
+   "category": "Companion & Inn UI Polish",
+   "loop": false,
+   "duration_s": 0.4829
+  },
+  {
+   "id": "companion_callout_vespera",
+   "wave": 6,
+   "file": "sfx/wave6/companion_callout_vespera.ogg",
+   "category": "Companion & Inn UI Polish",
+   "loop": false,
+   "duration_s": 0.5157
+  },
+  {
+   "id": "door_gothic_iron_open",
+   "wave": 6,
+   "file": "sfx/wave6/door_gothic_iron_open.ogg",
+   "category": "Dungeon Puzzles, Doors & Traps",
+   "loop": false,
+   "duration_s": 1.385
+  },
+  {
+   "id": "door_rift_portal_whoosh",
+   "wave": 6,
+   "file": "sfx/wave6/door_rift_portal_whoosh.ogg",
+   "category": "Dungeon Puzzles, Doors & Traps",
+   "loop": false,
+   "duration_s": 1.1811
+  },
+  {
+   "id": "inn_night_bell_chime",
+   "wave": 6,
+   "file": "sfx/wave6/inn_night_bell_chime.ogg",
+   "category": "Companion & Inn UI Polish",
+   "loop": false,
+   "duration_s": 1.2443
+  },
+  {
+   "id": "party_switch_whoosh",
+   "wave": 6,
+   "file": "sfx/wave6/party_switch_whoosh.ogg",
+   "category": "Companion & Inn UI Polish",
+   "loop": false,
+   "duration_s": 0.2564
+  },
+  {
+   "id": "puzzle_crystal_rotate_hum",
+   "wave": 6,
+   "file": "sfx/wave6/puzzle_crystal_rotate_hum.ogg",
+   "category": "Dungeon Puzzles, Doors & Traps",
+   "loop": false,
+   "duration_s": 0.7885
+  },
+  {
+   "id": "puzzle_pressure_plate_click",
+   "wave": 6,
+   "file": "sfx/wave6/puzzle_pressure_plate_click.ogg",
+   "category": "Dungeon Puzzles, Doors & Traps",
+   "loop": false,
+   "duration_s": 0.4713
+  },
+  {
+   "id": "puzzle_rune_align_chime",
+   "wave": 6,
+   "file": "sfx/wave6/puzzle_rune_align_chime.ogg",
+   "category": "Dungeon Puzzles, Doors & Traps",
+   "loop": false,
+   "duration_s": 0.7167
+  },
+  {
+   "id": "puzzle_solved_chord",
+   "wave": 6,
+   "file": "sfx/wave6/puzzle_solved_chord.ogg",
+   "category": "Dungeon Puzzles, Doors & Traps",
+   "loop": false,
+   "duration_s": 0.7014
+  },
+  {
+   "id": "trap_spike_snap",
+   "wave": 6,
+   "file": "sfx/wave6/trap_spike_snap.ogg",
+   "category": "Dungeon Puzzles, Doors & Traps",
+   "loop": false,
+   "duration_s": 0.2668
+  },
+  {
+   "id": "trap_void_beam_hum",
+   "wave": 6,
+   "file": "sfx/wave6/trap_void_beam_hum.ogg",
+   "category": "Dungeon Puzzles, Doors & Traps",
+   "loop": false,
+   "duration_s": 0.9344
+  },
+  {
+   "id": "ui_dialogue_blip_soft",
+   "wave": 6,
+   "file": "sfx/wave6/ui_dialogue_blip_soft.ogg",
+   "category": "Companion & Inn UI Polish",
+   "loop": false,
+   "duration_s": 0.0676
+  },
+  {
+   "id": "ui_level_up_arpeggio",
+   "wave": 6,
+   "file": "sfx/wave6/ui_level_up_arpeggio.ogg",
+   "category": "Companion & Inn UI Polish",
+   "loop": false,
+   "duration_s": 0.9101
+  },
+  {
+   "id": "ui_map_fasttravel_ping",
+   "wave": 6,
+   "file": "sfx/wave6/ui_map_fasttravel_ping.ogg",
+   "category": "Companion & Inn UI Polish",
+   "loop": false,
+   "duration_s": 0.4773
+  },
+  {
+   "id": "wpn_crit_shatter_hit",
+   "wave": 6,
+   "file": "sfx/wave6/wpn_crit_shatter_hit.ogg",
+   "category": "Weapon-Class Swings & Impacts",
+   "loop": false,
+   "duration_s": 0.7627
+  },
+  {
+   "id": "wpn_dagger_flurry",
+   "wave": 6,
+   "file": "sfx/wave6/wpn_dagger_flurry.ogg",
+   "category": "Weapon-Class Swings & Impacts",
+   "loop": false,
+   "duration_s": 0.6119
+  },
+  {
+   "id": "wpn_greatsword_cleave",
+   "wave": 6,
+   "file": "sfx/wave6/wpn_greatsword_cleave.ogg",
+   "category": "Weapon-Class Swings & Impacts",
+   "loop": false,
+   "duration_s": 0.6633
+  },
+  {
+   "id": "wpn_greatsword_swing",
+   "wave": 6,
+   "file": "sfx/wave6/wpn_greatsword_swing.ogg",
+   "category": "Weapon-Class Swings & Impacts",
+   "loop": false,
+   "duration_s": 0.7245
+  },
+  {
+   "id": "wpn_guard_break_boom",
+   "wave": 6,
+   "file": "sfx/wave6/wpn_guard_break_boom.ogg",
+   "category": "Weapon-Class Swings & Impacts",
+   "loop": false,
+   "duration_s": 1.0346
+  },
+  {
+   "id": "wpn_halberd_thrust",
+   "wave": 6,
+   "file": "sfx/wave6/wpn_halberd_thrust.ogg",
+   "category": "Weapon-Class Swings & Impacts",
+   "loop": false,
+   "duration_s": 0.3406
+  },
+  {
+   "id": "wpn_shield_parry_clang",
+   "wave": 6,
+   "file": "sfx/wave6/wpn_shield_parry_clang.ogg",
+   "category": "Weapon-Class Swings & Impacts",
+   "loop": false,
+   "duration_s": 0.7105
+  },
+  {
+   "id": "wpn_staff_cast_pulse",
+   "wave": 6,
+   "file": "sfx/wave6/wpn_staff_cast_pulse.ogg",
+   "category": "Weapon-Class Swings & Impacts",
+   "loop": false,
+   "duration_s": 0.7688
+  }
+ ]
+}
