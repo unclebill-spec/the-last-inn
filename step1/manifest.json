@@ -1,0 +1,1752 @@
+{
+ "models": [
+  {
+   "id": "twn_inn_main",
+   "name": "The Last Inn Main Building",
+   "biome": "lanternport_town",
+   "category": "hero_building",
+   "tier": "hero_building",
+   "footprint_m": [
+    3,
+    2
+   ],
+   "height_m": 2.6,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 253936,
+   "tris": 4000,
+   "file": "./step1/models/twn_inn_main.glb"
+  },
+  {
+   "id": "twn_inn_signpost",
+   "name": "The Last Inn Hanging Sign",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 2.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 41624,
+   "tris": 250,
+   "file": "./step1/models/twn_inn_signpost.glb"
+  },
+  {
+   "id": "twn_castle_keep",
+   "name": "Lanternport Castle Keep Facade",
+   "biome": "lanternport_town",
+   "category": "hero_building",
+   "tier": "hero_building",
+   "footprint_m": [
+    6,
+    4
+   ],
+   "height_m": 3.8,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 299912,
+   "tris": 4000,
+   "file": "./step1/models/twn_castle_keep.glb"
+  },
+  {
+   "id": "twn_castle_gate",
+   "name": "Castle Arched Wooden Gate",
+   "biome": "lanternport_town",
+   "category": "architecture",
+   "tier": "architectural_tile",
+   "footprint_m": [
+    3,
+    2
+   ],
+   "height_m": 3.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 55076,
+   "tris": 624,
+   "file": "./step1/models/twn_castle_gate.glb"
+  },
+  {
+   "id": "twn_castle_tower",
+   "name": "Castle Round Corner Tower",
+   "biome": "lanternport_town",
+   "category": "architecture",
+   "tier": "hero_building",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 4.2,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 229384,
+   "tris": 4000,
+   "file": "./step1/models/twn_castle_tower.glb"
+  },
+  {
+   "id": "twn_castle_wall_2m",
+   "name": "Castle Battlement Wall 2m",
+   "biome": "lanternport_town",
+   "category": "architecture",
+   "tier": "architectural_tile",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 3.4,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 89752,
+   "tris": 624,
+   "file": "./step1/models/twn_castle_wall_2m.glb"
+  },
+  {
+   "id": "twn_stone_stairs_2m",
+   "name": "Town Terrace Stone Stairs",
+   "biome": "lanternport_town",
+   "category": "architecture",
+   "tier": "architectural_tile",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 1.6,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 58652,
+   "tris": 568,
+   "file": "./step1/models/twn_stone_stairs_2m.glb"
+  },
+  {
+   "id": "twn_forge_shelter",
+   "name": "Torin's Blacksmith Forge Canopy",
+   "biome": "lanternport_town",
+   "category": "hero_building",
+   "tier": "hero_building",
+   "footprint_m": [
+    3,
+    2
+   ],
+   "height_m": 2.6,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 265964,
+   "tris": 4000,
+   "file": "./step1/models/twn_forge_shelter.glb"
+  },
+  {
+   "id": "twn_forge_furnace",
+   "name": "Glowing Stone Smelting Furnace",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 2.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 75520,
+   "tris": 499,
+   "file": "./step1/models/twn_forge_furnace.glb"
+  },
+  {
+   "id": "twn_weapon_rack",
+   "name": "Blacksmith Weapon Display Rack",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 1.6,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 61264,
+   "tris": 250,
+   "file": "./step1/models/twn_weapon_rack.glb"
+  },
+  {
+   "id": "twn_orlo_stall",
+   "name": "Merchant Orlo's Market Stall",
+   "biome": "lanternport_town",
+   "category": "hero_building",
+   "tier": "hero_building",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 2.4,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 242252,
+   "tris": 3779,
+   "file": "./step1/models/twn_orlo_stall.glb"
+  },
+  {
+   "id": "twn_workbench",
+   "name": "DQB2 Town Builder's Workbench",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 1.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 63132,
+   "tris": 500,
+   "file": "./step1/models/twn_workbench.glb"
+  },
+  {
+   "id": "twn_lm_wishing_fountain",
+   "name": "Landmark: Neon Wishing Fountain",
+   "biome": "lanternport_town",
+   "category": "landmark",
+   "tier": "hero_building",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 2.2,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 224844,
+   "tris": 4000,
+   "file": "./step1/models/twn_lm_wishing_fountain.glb"
+  },
+  {
+   "id": "twn_lm_starlight_terrace",
+   "name": "Landmark: Inn Starlight Terrace",
+   "biome": "lanternport_town",
+   "category": "landmark",
+   "tier": "hero_building",
+   "footprint_m": [
+    3,
+    2
+   ],
+   "height_m": 2.6,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 286408,
+   "tris": 4000,
+   "file": "./step1/models/twn_lm_starlight_terrace.glb"
+  },
+  {
+   "id": "twn_lm_runic_anvil",
+   "name": "Landmark: Torin's Runic Anvil",
+   "biome": "lanternport_town",
+   "category": "landmark",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 1.5,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 155448,
+   "tris": 1000,
+   "file": "./step1/models/twn_lm_runic_anvil.glb"
+  },
+  {
+   "id": "twn_lm_pier_lighthouse",
+   "name": "Landmark: Lantern Pier Lighthouse",
+   "biome": "lanternport_town",
+   "category": "landmark",
+   "tier": "hero_building",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 5.0,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 210036,
+   "tris": 4000,
+   "file": "./step1/models/twn_lm_pier_lighthouse.glb"
+  },
+  {
+   "id": "twn_street_lantern",
+   "name": "Wrought-Iron Lantern Post",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 2.8,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 47380,
+   "tris": 249,
+   "file": "./step1/models/twn_street_lantern.glb"
+  },
+  {
+   "id": "twn_fence_straight_2m",
+   "name": "Wooden Picket Fence 2m",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 1.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 58092,
+   "tris": 237,
+   "file": "./step1/models/twn_fence_straight_2m.glb"
+  },
+  {
+   "id": "twn_fence_corner",
+   "name": "Wooden Fence Corner Post",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 49312,
+   "tris": 250,
+   "file": "./step1/models/twn_fence_corner.glb"
+  },
+  {
+   "id": "twn_campfire_ring",
+   "name": "Inn Stone Campfire & Logs",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 0.9,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 81996,
+   "tris": 500,
+   "file": "./step1/models/twn_campfire_ring.glb"
+  },
+  {
+   "id": "twn_pier_bollard",
+   "name": "Harbor Rope Mooring Bollard",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 67368,
+   "tris": 250,
+   "file": "./step1/models/twn_pier_bollard.glb"
+  },
+  {
+   "id": "twn_fishing_boat",
+   "name": "Moored Wooden Fishing Skiff",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    4
+   ],
+   "height_m": 1.3,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 61188,
+   "tris": 500,
+   "file": "./step1/models/twn_fishing_boat.glb"
+  },
+  {
+   "id": "twn_notice_board",
+   "name": "Town Quest Notice Board",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 2.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 51624,
+   "tris": 500,
+   "file": "./step1/models/twn_notice_board.glb"
+  },
+  {
+   "id": "twn_well_stone",
+   "name": "Covered Stone Town Well",
+   "biome": "lanternport_town",
+   "category": "town_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 2.4,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 53288,
+   "tris": 500,
+   "file": "./step1/models/twn_well_stone.glb"
+  },
+  {
+   "id": "nat_tree_round_lg",
+   "name": "DQ Stylized Emerald Tree Large",
+   "biome": "island_nature",
+   "category": "foliage",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 4.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 86988,
+   "tris": 500,
+   "file": "./step1/models/nat_tree_round_lg.glb"
+  },
+  {
+   "id": "nat_tree_round_sm",
+   "name": "DQ Stylized Emerald Tree Small",
+   "biome": "island_nature",
+   "category": "foliage",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 3.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 52344,
+   "tris": 500,
+   "file": "./step1/models/nat_tree_round_sm.glb"
+  },
+  {
+   "id": "nat_tree_blossom",
+   "name": "Amethyst Starlight Blossom Tree",
+   "biome": "island_nature",
+   "category": "foliage",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 3.8,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 75872,
+   "tris": 474,
+   "file": "./step1/models/nat_tree_blossom.glb"
+  },
+  {
+   "id": "nat_palm_coast",
+   "name": "Curved Coastal Island Palm",
+   "biome": "island_nature",
+   "category": "foliage",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 4.5,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 64332,
+   "tris": 408,
+   "file": "./step1/models/nat_palm_coast.glb"
+  },
+  {
+   "id": "nat_bush_cluster",
+   "name": "Rounded Berry Bush Cluster",
+   "biome": "island_nature",
+   "category": "foliage",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 0.9,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 36976,
+   "tris": 185,
+   "file": "./step1/models/nat_bush_cluster.glb"
+  },
+  {
+   "id": "nat_hedge_2m",
+   "name": "Trimmed Town Hedge 2m",
+   "biome": "island_nature",
+   "category": "foliage",
+   "tier": "small_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 1.1,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 44868,
+   "tris": 250,
+   "file": "./step1/models/nat_hedge_2m.glb"
+  },
+  {
+   "id": "nat_boulder_lg",
+   "name": "Mossy Coastal Cliff Boulder",
+   "biome": "island_nature",
+   "category": "rock",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 1.8,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 66520,
+   "tris": 500,
+   "file": "./step1/models/nat_boulder_lg.glb"
+  },
+  {
+   "id": "nat_boulder_sm",
+   "name": "Smooth Shore Rock Cluster",
+   "biome": "island_nature",
+   "category": "rock",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 0.8,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 65524,
+   "tris": 249,
+   "file": "./step1/models/nat_boulder_sm.glb"
+  },
+  {
+   "id": "nat_cliff_wall_2m",
+   "name": "Stepped Grassy Cliff Edge 2m",
+   "biome": "island_nature",
+   "category": "terrain",
+   "tier": "architectural_tile",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 1.6,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 83760,
+   "tris": 624,
+   "file": "./step1/models/nat_cliff_wall_2m.glb"
+  },
+  {
+   "id": "nat_flowers_star",
+   "name": "Glowing Cyan Star-Flower Patch",
+   "biome": "island_nature",
+   "category": "foliage",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 0.5,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 77280,
+   "tris": 250,
+   "file": "./step1/models/nat_flowers_star.glb"
+  },
+  {
+   "id": "nat_coral_outcrop",
+   "name": "Reef Neon-Cyan Coral Outcrop",
+   "biome": "island_nature",
+   "category": "rock",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 1.4,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 84076,
+   "tris": 500,
+   "file": "./step1/models/nat_coral_outcrop.glb"
+  },
+  {
+   "id": "nat_shell_cluster",
+   "name": "Giant Seashell & Starfish Cluster",
+   "biome": "island_nature",
+   "category": "rock",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 0.5,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 54620,
+   "tris": 250,
+   "file": "./step1/models/nat_shell_cluster.glb"
+  },
+  {
+   "id": "d1_wall_arch_2m",
+   "name": "Bell Vault Gothic Archway 2m",
+   "biome": "dungeon_bell_vault",
+   "category": "wall_tile",
+   "tier": "architectural_tile",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 3.2,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 177108,
+   "tris": 1250,
+   "file": "./step1/models/d1_wall_arch_2m.glb"
+  },
+  {
+   "id": "d1_pillar_fluted",
+   "name": "Bell Vault Fluted Stone Pillar",
+   "biome": "dungeon_bell_vault",
+   "category": "architecture",
+   "tier": "medium_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 3.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 75848,
+   "tris": 500,
+   "file": "./step1/models/d1_pillar_fluted.glb"
+  },
+  {
+   "id": "d1_pillar_broken",
+   "name": "Bell Vault Shattered Pillar",
+   "biome": "dungeon_bell_vault",
+   "category": "architecture",
+   "tier": "medium_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.8,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 77916,
+   "tris": 500,
+   "file": "./step1/models/d1_pillar_broken.glb"
+  },
+  {
+   "id": "d1_hanging_bell",
+   "name": "Ancient Bronze Temple Bell",
+   "biome": "dungeon_bell_vault",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 2.4,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 66076,
+   "tris": 500,
+   "file": "./step1/models/d1_hanging_bell.glb"
+  },
+  {
+   "id": "d1_bell_shrine",
+   "name": "Cracked Bell Altar Shrine",
+   "biome": "dungeon_bell_vault",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 2.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 51728,
+   "tris": 500,
+   "file": "./step1/models/d1_bell_shrine.glb"
+  },
+  {
+   "id": "d1_iron_portcullis",
+   "name": "Vault Iron Portcullis Gate",
+   "biome": "dungeon_bell_vault",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 3.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 53000,
+   "tris": 499,
+   "file": "./step1/models/d1_iron_portcullis.glb"
+  },
+  {
+   "id": "d1_sarcophagus",
+   "name": "Carved Stone Knight Sarcophagus",
+   "biome": "dungeon_bell_vault",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 1.1,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 55560,
+   "tris": 500,
+   "file": "./step1/models/d1_sarcophagus.glb"
+  },
+  {
+   "id": "d1_wall_sconce",
+   "name": "Blue-Flame Iron Wall Sconce",
+   "biome": "dungeon_bell_vault",
+   "category": "dungeon_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 19296,
+   "tris": 250,
+   "file": "./step1/models/d1_wall_sconce.glb"
+  },
+  {
+   "id": "d1_chained_brazier",
+   "name": "Standing Bronze Vault Brazier",
+   "biome": "dungeon_bell_vault",
+   "category": "dungeon_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.6,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 49776,
+   "tris": 250,
+   "file": "./step1/models/d1_chained_brazier.glb"
+  },
+  {
+   "id": "d1_floor_switch",
+   "name": "Weighted Rune Floor Switch",
+   "biome": "dungeon_bell_vault",
+   "category": "dungeon_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 0.25,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 80800,
+   "tris": 250,
+   "file": "./step1/models/d1_floor_switch.glb"
+  },
+  {
+   "id": "d1_rubble_pile",
+   "name": "Fallen Vault Stone Rubble",
+   "biome": "dungeon_bell_vault",
+   "category": "dungeon_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 0.9,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 44300,
+   "tris": 249,
+   "file": "./step1/models/d1_rubble_pile.glb"
+  },
+  {
+   "id": "d1_boss_pedestal",
+   "name": "Belltower Golem Arena Pedestal",
+   "biome": "dungeon_bell_vault",
+   "category": "boss_setpiece",
+   "tier": "hero_building",
+   "footprint_m": [
+    4,
+    4
+   ],
+   "height_m": 1.2,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 280732,
+   "tris": 4000,
+   "file": "./step1/models/d1_boss_pedestal.glb"
+  },
+  {
+   "id": "d1_warp_portal",
+   "name": "Sunken Bell Vault Portal Arch",
+   "biome": "dungeon_bell_vault",
+   "category": "boss_setpiece",
+   "tier": "hero_building",
+   "footprint_m": [
+    3,
+    2
+   ],
+   "height_m": 3.8,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 230144,
+   "tris": 3999,
+   "file": "./step1/models/d1_warp_portal.glb"
+  },
+  {
+   "id": "d2_wall_arch_2m",
+   "name": "Coral-Encrusted Cave Arch 2m",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "wall_tile",
+   "tier": "architectural_tile",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 3.35,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 203576,
+   "tris": 1250,
+   "file": "./step1/models/d2_wall_arch_2m.glb"
+  },
+  {
+   "id": "d2_crystal_cyan",
+   "name": "Tall Neon-Cyan Crystal Cluster",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 2.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 94536,
+   "tris": 500,
+   "file": "./step1/models/d2_crystal_cyan.glb"
+  },
+  {
+   "id": "d2_crystal_amethyst",
+   "name": "Glowing Amethyst Crystal Cluster",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.8,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 79220,
+   "tris": 500,
+   "file": "./step1/models/d2_crystal_amethyst.glb"
+  },
+  {
+   "id": "d2_torch_pedestal",
+   "name": "Crystal-Torch Puzzle Pedestal",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.6,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 82940,
+   "tris": 500,
+   "file": "./step1/models/d2_torch_pedestal.glb"
+  },
+  {
+   "id": "d2_shipwreck_ribs",
+   "name": "Sunken Shipwreck Timber Ribs",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "dungeon_prop",
+   "tier": "hero_building",
+   "footprint_m": [
+    4,
+    2
+   ],
+   "height_m": 2.8,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 267592,
+   "tris": 4000,
+   "file": "./step1/models/d2_shipwreck_ribs.glb"
+  },
+  {
+   "id": "d2_broken_mast",
+   "name": "Barnacle-Covered Broken Mast",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 3.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 61528,
+   "tris": 500,
+   "file": "./step1/models/d2_broken_mast.glb"
+  },
+  {
+   "id": "d2_giant_clam",
+   "name": "Glowing Pearl Giant Clam",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 1.3,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 74528,
+   "tris": 500,
+   "file": "./step1/models/d2_giant_clam.glb"
+  },
+  {
+   "id": "d2_tide_gate",
+   "name": "Sealed Coral-Crystal Tide Gate",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 3.35,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 74452,
+   "tris": 500,
+   "file": "./step1/models/d2_tide_gate.glb"
+  },
+  {
+   "id": "d2_kelp_cluster",
+   "name": "Luminous Sea-Kelp Fronds",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "foliage",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 2.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 72304,
+   "tris": 144,
+   "file": "./step1/models/d2_kelp_cluster.glb"
+  },
+  {
+   "id": "d2_barnacle_crate",
+   "name": "Sunken Barnacle Cargo Crate",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "dungeon_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 42020,
+   "tris": 250,
+   "file": "./step1/models/d2_barnacle_crate.glb"
+  },
+  {
+   "id": "d2_boss_coral_throne",
+   "name": "Abyssal Shellking Coral Dais",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "boss_setpiece",
+   "tier": "hero_building",
+   "footprint_m": [
+    4,
+    4
+   ],
+   "height_m": 2.0,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 255404,
+   "tris": 4000,
+   "file": "./step1/models/d2_boss_coral_throne.glb"
+  },
+  {
+   "id": "d2_warp_portal",
+   "name": "Tideglass Sea-Arch Portal",
+   "biome": "dungeon_tideglass_cavern",
+   "category": "boss_setpiece",
+   "tier": "hero_building",
+   "footprint_m": [
+    3,
+    2
+   ],
+   "height_m": 3.8,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 313412,
+   "tris": 4000,
+   "file": "./step1/models/d2_warp_portal.glb"
+  },
+  {
+   "id": "d3_wall_arch_2m",
+   "name": "Celestial Observatory Arch 2m",
+   "biome": "dungeon_starspire_arena",
+   "category": "wall_tile",
+   "tier": "architectural_tile",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 3.2,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 137744,
+   "tris": 1250,
+   "file": "./step1/models/d3_wall_arch_2m.glb"
+  },
+  {
+   "id": "d3_column_astral",
+   "name": "Astral Runic Stone Column",
+   "biome": "dungeon_starspire_arena",
+   "category": "architecture",
+   "tier": "medium_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 3.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 97696,
+   "tris": 500,
+   "file": "./step1/models/d3_column_astral.glb"
+  },
+  {
+   "id": "d3_obelisk_amethyst",
+   "name": "Grounded Amethyst Star Obelisk",
+   "biome": "dungeon_starspire_arena",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 3.6,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 72132,
+   "tris": 500,
+   "file": "./step1/models/d3_obelisk_amethyst.glb"
+  },
+  {
+   "id": "d3_star_rune_pad",
+   "name": "Star-Rune Floor Puzzle Pad",
+   "biome": "dungeon_starspire_arena",
+   "category": "dungeon_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 0.2,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 91112,
+   "tris": 250,
+   "file": "./step1/models/d3_star_rune_pad.glb"
+  },
+  {
+   "id": "d3_astrolabe",
+   "name": "Brass & Crystal Orrery Pedestal",
+   "biome": "dungeon_starspire_arena",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 2.4,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 74628,
+   "tris": 500,
+   "file": "./step1/models/d3_astrolabe.glb"
+  },
+  {
+   "id": "d3_telescope",
+   "name": "Grand Celestial Observatory Scope",
+   "biome": "dungeon_starspire_arena",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 2.6,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 77540,
+   "tris": 500,
+   "file": "./step1/models/d3_telescope.glb"
+  },
+  {
+   "id": "d3_crystal_brazier",
+   "name": "Starlight Crystal Brazier",
+   "biome": "dungeon_starspire_arena",
+   "category": "dungeon_prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.7,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 59328,
+   "tris": 250,
+   "file": "./step1/models/d3_crystal_brazier.glb"
+  },
+  {
+   "id": "d3_observatory_rib",
+   "name": "Broken Observatory Dome Rib",
+   "biome": "dungeon_starspire_arena",
+   "category": "architecture",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    4
+   ],
+   "height_m": 4.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 75604,
+   "tris": 300,
+   "file": "./step1/models/d3_observatory_rib.glb"
+  },
+  {
+   "id": "d3_void_railing_2m",
+   "name": "Sanctum Star-Crest Railing 2m",
+   "biome": "dungeon_starspire_arena",
+   "category": "architecture",
+   "tier": "small_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 1.1,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 52216,
+   "tris": 250,
+   "file": "./step1/models/d3_void_railing_2m.glb"
+  },
+  {
+   "id": "d3_arcane_bookshelf",
+   "name": "Tall Celestial Tome Bookshelf",
+   "biome": "dungeon_starspire_arena",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 2.6,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 72296,
+   "tris": 500,
+   "file": "./step1/models/d3_arcane_bookshelf.glb"
+  },
+  {
+   "id": "d3_warden_altar",
+   "name": "Vespera's Starlight Warden Altar",
+   "biome": "dungeon_starspire_arena",
+   "category": "boss_setpiece",
+   "tier": "hero_building",
+   "footprint_m": [
+    4,
+    4
+   ],
+   "height_m": 2.4,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 300156,
+   "tris": 4000,
+   "file": "./step1/models/d3_warden_altar.glb"
+  },
+  {
+   "id": "d3_great_beacon",
+   "name": "Lanternport Great Beacon Spire",
+   "biome": "dungeon_starspire_arena",
+   "category": "boss_setpiece",
+   "tier": "hero_building",
+   "footprint_m": [
+    3,
+    3
+   ],
+   "height_m": 5.2,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 315964,
+   "tris": 4000,
+   "file": "./step1/models/d3_great_beacon.glb"
+  },
+  {
+   "id": "d3_arena_archway",
+   "name": "Sky-Citadel Grand Arena Arch",
+   "biome": "dungeon_starspire_arena",
+   "category": "boss_setpiece",
+   "tier": "hero_building",
+   "footprint_m": [
+    4,
+    2
+   ],
+   "height_m": 4.2,
+   "lod": "lod1",
+   "tex": 1024,
+   "bytes": 259172,
+   "tris": 3999,
+   "file": "./step1/models/d3_arena_archway.glb"
+  },
+  {
+   "id": "d3_arena_trophy_plinth",
+   "name": "Grandmaster Solis Trophy Plinth",
+   "biome": "dungeon_starspire_arena",
+   "category": "dungeon_prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    2
+   ],
+   "height_m": 1.8,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 54164,
+   "tris": 500,
+   "file": "./step1/models/d3_arena_trophy_plinth.glb"
+  },
+  {
+   "id": "prp_chest_wood",
+   "name": "DQ Wooden Treasure Chest",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 0.9,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 57384,
+   "tris": 250,
+   "file": "./step1/models/prp_chest_wood.glb"
+  },
+  {
+   "id": "prp_chest_royal",
+   "name": "Royal Amethyst & Gold Chest",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 57452,
+   "tris": 250,
+   "file": "./step1/models/prp_chest_royal.glb"
+  },
+  {
+   "id": "prp_barrel_oak",
+   "name": "Iron-Banded Oak Barrel",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 60360,
+   "tris": 250,
+   "file": "./step1/models/prp_barrel_oak.glb"
+  },
+  {
+   "id": "prp_crate_supply",
+   "name": "Reinforced Supply Crate",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 59596,
+   "tris": 250,
+   "file": "./step1/models/prp_crate_supply.glb"
+  },
+  {
+   "id": "prp_potion_shelf",
+   "name": "Glowing RPG Potion Shelf",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 2.0,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 59420,
+   "tris": 500,
+   "file": "./step1/models/prp_potion_shelf.glb"
+  },
+  {
+   "id": "prp_inn_table",
+   "name": "Cozy Inn Dining Table & Cloth",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 0.9,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 47476,
+   "tris": 499,
+   "file": "./step1/models/prp_inn_table.glb"
+  },
+  {
+   "id": "prp_wood_stool",
+   "name": "Carved Wooden Inn Stool",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    0.5,
+    0.5
+   ],
+   "height_m": 0.6,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 57104,
+   "tris": 250,
+   "file": "./step1/models/prp_wood_stool.glb"
+  },
+  {
+   "id": "prp_inn_bed",
+   "name": "Cozy Quilted Inn Bed",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "medium_prop",
+   "footprint_m": [
+    2,
+    1
+   ],
+   "height_m": 1.1,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 80908,
+   "tris": 500,
+   "file": "./step1/models/prp_inn_bed.glb"
+  },
+  {
+   "id": "prp_cooking_pot",
+   "name": "Simmering Iron Stew Cauldron",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.1,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 44376,
+   "tris": 250,
+   "file": "./step1/models/prp_cooking_pot.glb"
+  },
+  {
+   "id": "prp_herb_planter",
+   "name": "Wooden Herb & Flower Planter",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 0.8,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 63944,
+   "tris": 190,
+   "file": "./step1/models/prp_herb_planter.glb"
+  },
+  {
+   "id": "prp_hanging_lantern",
+   "name": "Brass Tabletop Star Lantern",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    0.5,
+    0.5
+   ],
+   "height_m": 0.6,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 90548,
+   "tris": 250,
+   "file": "./step1/models/prp_hanging_lantern.glb"
+  },
+  {
+   "id": "prp_rod_stand",
+   "name": "Beach Fishing Rod & Tackle Stand",
+   "biome": "cozy_rpg_props",
+   "category": "prop",
+   "tier": "small_prop",
+   "footprint_m": [
+    1,
+    1
+   ],
+   "height_m": 1.6,
+   "lod": "lod2",
+   "tex": 512,
+   "bytes": 40516,
+   "tris": 250,
+   "file": "./step1/models/prp_rod_stand.glb"
+  }
+ ],
+ "textures": [
+  {
+   "id": "lanternport_town_01_cobblestone_plaza",
+   "file": "./step1/textures/lanternport_town_01_cobblestone_plaza.webp",
+   "bytes": 98214
+  },
+  {
+   "id": "lanternport_town_02_inn_timber_planks",
+   "file": "./step1/textures/lanternport_town_02_inn_timber_planks.webp",
+   "bytes": 209174
+  },
+  {
+   "id": "lanternport_town_03_indigo_slate_roof_tiles",
+   "file": "./step1/textures/lanternport_town_03_indigo_slate_roof_tiles.webp",
+   "bytes": 148340
+  },
+  {
+   "id": "lanternport_town_04_plaster_wall",
+   "file": "./step1/textures/lanternport_town_04_plaster_wall.webp",
+   "bytes": 155808
+  },
+  {
+   "id": "lanternport_town_05_castle_stone_masonry",
+   "file": "./step1/textures/lanternport_town_05_castle_stone_masonry.webp",
+   "bytes": 109436
+  },
+  {
+   "id": "lanternport_town_06_hearth_brick",
+   "file": "./step1/textures/lanternport_town_06_hearth_brick.webp",
+   "bytes": 145680
+  },
+  {
+   "id": "lanternport_town_07_dock_wood",
+   "file": "./step1/textures/lanternport_town_07_dock_wood.webp",
+   "bytes": 162750
+  },
+  {
+   "id": "lanternport_town_08_brass_trim_sheet",
+   "file": "./step1/textures/lanternport_town_08_brass_trim_sheet.webp",
+   "bytes": 154758
+  },
+  {
+   "id": "sky_citadel_arena_01_pale_marble_arena_tile",
+   "file": "./step1/textures/sky_citadel_arena_01_pale_marble_arena_tile.webp",
+   "bytes": 174560
+  },
+  {
+   "id": "sky_citadel_arena_02_indigo_gold_arena_border",
+   "file": "./step1/textures/sky_citadel_arena_02_indigo_gold_arena_border.webp",
+   "bytes": 160492
+  },
+  {
+   "id": "sky_citadel_arena_03_sandstone_gold_balustrade",
+   "file": "./step1/textures/sky_citadel_arena_03_sandstone_gold_balustrade.webp",
+   "bytes": 214572
+  },
+  {
+   "id": "sky_citadel_arena_05_gilded_bronze_trim",
+   "file": "./step1/textures/sky_citadel_arena_05_gilded_bronze_trim.webp",
+   "bytes": 147512
+  },
+  {
+   "id": "sky_citadel_arena_06_floating_citadel_stone",
+   "file": "./step1/textures/sky_citadel_arena_06_floating_citadel_stone.webp",
+   "bytes": 129540
+  },
+  {
+   "id": "sky_citadel_arena_08_carved_relief_wall",
+   "file": "./step1/textures/sky_citadel_arena_08_carved_relief_wall.webp",
+   "bytes": 215598
+  },
+  {
+   "id": "starspire_sanctum_01_polished_obsidian_floor",
+   "file": "./step1/textures/starspire_sanctum_01_polished_obsidian_floor.webp",
+   "bytes": 92260
+  },
+  {
+   "id": "starspire_sanctum_02_neon_cyan_star_circuit_tile",
+   "file": "./step1/textures/starspire_sanctum_02_neon_cyan_star_circuit_tile.webp",
+   "bytes": 60168
+  },
+  {
+   "id": "starspire_sanctum_03_amethyst_cathedral_stone",
+   "file": "./step1/textures/starspire_sanctum_03_amethyst_cathedral_stone.webp",
+   "bytes": 163424
+  },
+  {
+   "id": "starspire_sanctum_04_gold_filigree_trim",
+   "file": "./step1/textures/starspire_sanctum_04_gold_filigree_trim.webp",
+   "bytes": 218528
+  },
+  {
+   "id": "starspire_sanctum_05_dark_indigo_pillar_marble",
+   "file": "./step1/textures/starspire_sanctum_05_dark_indigo_pillar_marble.webp",
+   "bytes": 113538
+  },
+  {
+   "id": "starspire_sanctum_06_astral_tapestry",
+   "file": "./step1/textures/starspire_sanctum_06_astral_tapestry.webp",
+   "bytes": 130000
+  },
+  {
+   "id": "starspire_sanctum_07_starlight_stained_glass",
+   "file": "./step1/textures/starspire_sanctum_07_starlight_stained_glass.webp",
+   "bytes": 267954
+  },
+  {
+   "id": "starspire_sanctum_08_rune_carved_stair_tread",
+   "file": "./step1/textures/starspire_sanctum_08_rune_carved_stair_tread.webp",
+   "bytes": 148024
+  },
+  {
+   "id": "starspire_sanctum_10_void_slate_ceiling",
+   "file": "./step1/textures/starspire_sanctum_10_void_slate_ceiling.webp",
+   "bytes": 112874
+  },
+  {
+   "id": "sunken_bell_vault_01_mossy_dungeon_flagstone",
+   "file": "./step1/textures/sunken_bell_vault_01_mossy_dungeon_flagstone.webp",
+   "bytes": 126388
+  },
+  {
+   "id": "sunken_bell_vault_02_damp_crypt_brick",
+   "file": "./step1/textures/sunken_bell_vault_02_damp_crypt_brick.webp",
+   "bytes": 136584
+  },
+  {
+   "id": "sunken_bell_vault_03_corroded_bronze_trim",
+   "file": "./step1/textures/sunken_bell_vault_03_corroded_bronze_trim.webp",
+   "bytes": 135330
+  },
+  {
+   "id": "sunken_bell_vault_04_vault_iron_grate",
+   "file": "./step1/textures/sunken_bell_vault_04_vault_iron_grate.webp",
+   "bytes": 84334
+  },
+  {
+   "id": "sunken_bell_vault_06_cracked_masonry",
+   "file": "./step1/textures/sunken_bell_vault_06_cracked_masonry.webp",
+   "bytes": 125300
+  },
+  {
+   "id": "sunken_bell_vault_08_bell_tower_oak",
+   "file": "./step1/textures/sunken_bell_vault_08_bell_tower_oak.webp",
+   "bytes": 159054
+  },
+  {
+   "id": "sunken_bell_vault_09_moss_patch_decal",
+   "file": "./step1/textures/sunken_bell_vault_09_moss_patch_decal.webp",
+   "bytes": 233938
+  },
+  {
+   "id": "sunlit_beach_01_bright_beach_sand",
+   "file": "./step1/textures/sunlit_beach_01_bright_beach_sand.webp",
+   "bytes": 135438
+  },
+  {
+   "id": "sunlit_beach_02_wet_tidal_sand",
+   "file": "./step1/textures/sunlit_beach_02_wet_tidal_sand.webp",
+   "bytes": 96984
+  },
+  {
+   "id": "sunlit_beach_03_coastal_cliff_stone",
+   "file": "./step1/textures/sunlit_beach_03_coastal_cliff_stone.webp",
+   "bytes": 151920
+  },
+  {
+   "id": "sunlit_beach_04_stylized_ocean_water",
+   "file": "./step1/textures/sunlit_beach_04_stylized_ocean_water.webp",
+   "bytes": 241428
+  },
+  {
+   "id": "sunlit_beach_05_sea_foam_edge",
+   "file": "./step1/textures/sunlit_beach_05_sea_foam_edge.webp",
+   "bytes": 370312
+  },
+  {
+   "id": "sunlit_beach_06_palm_bark",
+   "file": "./step1/textures/sunlit_beach_06_palm_bark.webp",
+   "bytes": 168164
+  },
+  {
+   "id": "sunlit_beach_07_palm_frond_alpha",
+   "file": "./step1/textures/sunlit_beach_07_palm_frond_alpha.webp",
+   "bytes": 239760
+  },
+  {
+   "id": "sunlit_beach_08_driftwood",
+   "file": "./step1/textures/sunlit_beach_08_driftwood.webp",
+   "bytes": 123636
+  },
+  {
+   "id": "sunlit_beach_10_grass_meadow",
+   "file": "./step1/textures/sunlit_beach_10_grass_meadow.webp",
+   "bytes": 221506
+  },
+  {
+   "id": "tideglass_cavern_01_sapphire_cavern_floor",
+   "file": "./step1/textures/tideglass_cavern_01_sapphire_cavern_floor.webp",
+   "bytes": 103554
+  },
+  {
+   "id": "tideglass_cavern_03_amethyst_quartz_wall",
+   "file": "./step1/textures/tideglass_cavern_03_amethyst_quartz_wall.webp",
+   "bytes": 132348
+  },
+  {
+   "id": "tideglass_cavern_04_wet_sea_cave_rock",
+   "file": "./step1/textures/tideglass_cavern_04_wet_sea_cave_rock.webp",
+   "bytes": 111134
+  },
+  {
+   "id": "tideglass_cavern_05_coral_reef_crust",
+   "file": "./step1/textures/tideglass_cavern_05_coral_reef_crust.webp",
+   "bytes": 140768
+  },
+  {
+   "id": "tideglass_cavern_06_bioluminescent_kelp",
+   "file": "./step1/textures/tideglass_cavern_06_bioluminescent_kelp.webp",
+   "bytes": 113110
+  },
+  {
+   "id": "tideglass_cavern_07_pearl_inlaid_tiles",
+   "file": "./step1/textures/tideglass_cavern_07_pearl_inlaid_tiles.webp",
+   "bytes": 175304
+  },
+  {
+   "id": "tideglass_cavern_08_tideglass_crystal_trim",
+   "file": "./step1/textures/tideglass_cavern_08_tideglass_crystal_trim.webp",
+   "bytes": 250740
+  },
+  {
+   "id": "tideglass_cavern_09_shell_encrusted_stone",
+   "file": "./step1/textures/tideglass_cavern_09_shell_encrusted_stone.webp",
+   "bytes": 141658
+  }
+ ],
+ "cutscenes": [
+  {
+   "id": "cg_01_wash_ashore",
+   "file": "./step1/cutscenes/cg_01_wash_ashore.webp",
+   "bytes": 203314
+  },
+  {
+   "id": "cg_02_first_night",
+   "file": "./step1/cutscenes/cg_02_first_night.webp",
+   "bytes": 191504
+  },
+  {
+   "id": "cg_03_bell_wakes",
+   "file": "./step1/cutscenes/cg_03_bell_wakes.webp",
+   "bytes": 193294
+  },
+  {
+   "id": "cg_04_starspire_handoff",
+   "file": "./step1/cutscenes/cg_04_starspire_handoff.webp",
+   "bytes": 146308
+  },
+  {
+   "id": "cg_05_eclipse_summit",
+   "file": "./step1/cutscenes/cg_05_eclipse_summit.webp",
+   "bytes": 190590
+  },
+  {
+   "id": "cg_06_lantern_festival",
+   "file": "./step1/cutscenes/cg_06_lantern_festival.webp",
+   "bytes": 168070
+  }
+ ]
+}
