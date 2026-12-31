@@ -1,0 +1,1379 @@
+{
+  "meta": {
+    "pack": "quests_wave1",
+    "game": "The Last Inn at the Crossing",
+    "wave": 1,
+    "author": "Hearthmoor Story",
+    "date": "2026-12-24",
+    "canon_source": "/workspace/temporal-tears/last_inn_outline.md (Will) - sole narrative canon",
+    "replaces": "Earlier concept packs, backed up in /workspace/hearthmoor-staging/last-inn-wave1/backup-old-lanternport/",
+    "direction": "Dark Neo-Gothic cosmic outer-space; pocket-realm inn at the crossroads",
+    "palette_note": "APPROVED.md: black/charcoal/slate/gunmetal/silver bases; neon purple, neon blue, neon pink, blood red, royal blue accents; no earth tones.",
+    "target": "Nintendo 64 Style wires into the prototype; ids are new and named for the real story.",
+    "player": "The Nameless One, innkeeper of The Last Inn at the Crossing",
+    "paths": [
+      "rescue",
+      "absorb",
+      "atrophy"
+    ],
+    "reputation_stages": [
+      "innkeeper",
+      "old_power",
+      "nameless_one"
+    ],
+    "objective_types": [
+      "talk",
+      "collect",
+      "interact",
+      "reach",
+      "defeat",
+      "deliver"
+    ],
+    "currency_note": "rewards.silver is the reward currency amount."
+  },
+  "open_questions_for_will": [
+    {
+      "id": "OQ-1",
+      "question": "Can the young gods come to know who you are early on, or should the reveal play out slowly across the game?",
+      "wave1_default": "Slow: innkeeper, then old_power, then nameless_one after the Soul Sword."
+    },
+    {
+      "id": "OQ-2",
+      "question": "Should rescued Ancients ever leave or turn on you if you absorb too many of their kin?",
+      "wave1_default": "No reaction in Wave 1."
+    },
+    {
+      "id": "OQ-3",
+      "question": "If Atrophy is saved, what happens to the Void-beings who depended on him: judged, sealed away again, or shown some other mercy?",
+      "wave1_default": "Not shown in Wave 1."
+    },
+    {
+      "id": "OQ-4",
+      "question": "Can an absorb run still reach redemption, for example by giving absorbed power back to heal him?",
+      "wave1_default": "Redemption needs the note and enough rescued Ancients."
+    }
+  ],
+  "main_quests": [
+    {
+      "id": "mq_w1_01_opening_the_doors",
+      "act": "I",
+      "title": "Opening the Doors",
+      "quest_giver_id": "nameless_inner_voice",
+      "quest_giver_name": "Your Inner Voice",
+      "prereq_quest_ids": [],
+      "locked_portal_message": "",
+      "summary": "The inn opens its doors to those in need again. A faded young god brings news that a realm has gone gray, and your old mantle stirs. Light the tavern hall, greet the guests, and wake the Crossroads Gate.",
+      "journal_chapter_banner": "Act I - Opening the Doors",
+      "last_heard_quote": "Inner Voice: You were there when it all started, and you will be there when it all ends.",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "interact",
+          "target": "inn_front_doors",
+          "count": 1,
+          "label": "Open the inn's front doors."
+        },
+        {
+          "id": "o2",
+          "type": "talk",
+          "target": "young_god_patron",
+          "count": 1,
+          "label": "Hear the faded young god's news."
+        },
+        {
+          "id": "o3",
+          "type": "interact",
+          "target": "tavern_hearth",
+          "count": 1,
+          "label": "Light the tavern hearth."
+        },
+        {
+          "id": "o4",
+          "type": "interact",
+          "target": "crossroads_gate",
+          "count": 1,
+          "label": "Wake the Crossroads Gate."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "last_inn_hub",
+        "note": "Hub tutorial: tavern hall, empty Ancient wings, sealed sanctum door, Crossroads Gate."
+      },
+      "rewards": {
+        "xp": 80,
+        "silver": 60,
+        "items": [
+          "Beyond-Flame Torch"
+        ],
+        "unlocks": [
+          "zone:withered_threshold",
+          "reputation:innkeeper"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "The doors have been shut a long time. Open them. Those in need will find the way.",
+          "Innkeeper! Please. A whole realm went gray overnight. Someone is hunting the old ones.",
+          "You will not be hunted. Light the hearth, and let the crossing show the road."
+        ],
+        "in_progress": [
+          "The young gods still call you innkeeper. Let them. The hearth knows better.",
+          "The Crossroads Gate is waiting. It remembers every road."
+        ],
+        "complete": [
+          "The gate is lit. Beyond it lies a realm Atrophy has already taken.",
+          "Go carefully. Find the cause, and bring the Ancients home."
+        ]
+      }
+    },
+    {
+      "id": "mq_w1_02_the_withered_threshold",
+      "act": "II",
+      "title": "The Withered Threshold",
+      "quest_giver_id": "sable",
+      "quest_giver_name": "Sable, the Threshold Keeper",
+      "prereq_quest_ids": [
+        "mq_w1_01_opening_the_doors"
+      ],
+      "locked_portal_message": "The Crossroads Gate is dark. Open the inn's doors first.",
+      "summary": "A decayed realm Atrophy has already struck. Dying shrines, the first Void tears, and Sable, the Ancient sentry who still holds the gate. Settle Sable's fate by rescue, absorption, or siding with Atrophy.",
+      "journal_chapter_banner": "Act II - The Withered Threshold",
+      "last_heard_quote": "Sable: I have held this gate since before the realms. I will not leave it to the gray.",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "reach",
+          "target": "withered_threshold_gate",
+          "count": 1,
+          "label": "Reach the Withered Threshold."
+        },
+        {
+          "id": "o2",
+          "type": "interact",
+          "target": "dying_shrine",
+          "count": 3,
+          "label": "Relight 3 dying shrines with the Beyond-Flame Torch."
+        },
+        {
+          "id": "o3",
+          "type": "interact",
+          "target": "void_tear_small",
+          "count": 2,
+          "label": "Close 2 small Void tears."
+        },
+        {
+          "id": "o4",
+          "type": "talk",
+          "target": "sable",
+          "count": 1,
+          "label": "Speak with Sable at the gate."
+        },
+        {
+          "id": "o5",
+          "type": "defeat",
+          "target": "hollow_heralds",
+          "count": 1,
+          "label": "Defeat the Hollow Heralds."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "withered_threshold",
+        "note": "First Ancient puzzle: favor, question, fight, or betrayal.",
+        "key_item_wave1": "beyond_flame_torch"
+      },
+      "path_choices": [
+        {
+          "path": "rescue",
+          "label": "Bring Sable home to the inn",
+          "effect": "Sable moves into the inn; a new room, hearth or garden grows, and grants a boon.",
+          "reputation_shift": "old_power"
+        },
+        {
+          "path": "absorb",
+          "label": "Take Sable's power",
+          "effect": "You absorb Sable's power, by favor, bargain or battle. Your strength grows; the inn gains no new resident.",
+          "reputation_shift": "old_power"
+        },
+        {
+          "path": "atrophy",
+          "label": "Side with Atrophy",
+          "effect": "You leave Sable to the decay or betray the Ancient to Atrophy's crusade. The tear in this realm widens.",
+          "reputation_shift": "innkeeper"
+        }
+      ],
+      "rewards": {
+        "xp": 220,
+        "silver": 150,
+        "items": [
+          "Crossroads Wayfinder"
+        ],
+        "unlocks": [
+          "path_choice:sable",
+          "inn_growth:sable_on_rescue"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "Innkeeper? Here? Then the old stories were not only stories.",
+          "The shrines are dying. Light them, and I will hear what you came to ask.",
+          "Something tore the sky behind the gate. It keeps getting wider."
+        ],
+        "in_progress": [
+          "One shrine still flickers. Keep the flame steady.",
+          "He came through here. Your brother. He did not look back."
+        ],
+        "complete": [
+          "The tear is quieter now. Not closed, but quieter.",
+          "Whatever you choose for me, choose it with the old care I remember."
+        ]
+      }
+    },
+    {
+      "id": "mq_w1_03_the_dead_star_monastery",
+      "act": "III",
+      "title": "The Dead-Star Monastery",
+      "quest_giver_id": "vespera",
+      "quest_giver_name": "Vespera, the Star-Archivist",
+      "prereq_quest_ids": [
+        "mq_w1_02_the_withered_threshold"
+      ],
+      "locked_portal_message": "The star-road is unlit. Settle the Withered Threshold first.",
+      "summary": "A neon monastery orbiting a dead star guards a hidden Ancient asleep in its core. Cross the stained-glass cloisters and gravity walkways, relight the starfire relays, and wake Vespera before the Void reaches the core.",
+      "journal_chapter_banner": "Act III - The Dead-Star Monastery",
+      "last_heard_quote": "Vespera: I slept so I would not fade. I did not expect to wake to a sky with holes in it.",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "reach",
+          "target": "dead_star_monastery",
+          "count": 1,
+          "label": "Reach the Dead-Star Monastery."
+        },
+        {
+          "id": "o2",
+          "type": "interact",
+          "target": "starfire_relay",
+          "count": 3,
+          "label": "Relight 3 starfire relays."
+        },
+        {
+          "id": "o3",
+          "type": "interact",
+          "target": "gravity_walkway",
+          "count": 1,
+          "label": "Cross the gravity walkways."
+        },
+        {
+          "id": "o4",
+          "type": "defeat",
+          "target": "starless_abbot",
+          "count": 1,
+          "label": "Defeat the Starless Abbot."
+        },
+        {
+          "id": "o5",
+          "type": "talk",
+          "target": "vespera",
+          "count": 1,
+          "label": "Wake Vespera in the core."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "dead_star_monastery",
+        "note": "Second Ancient puzzle; Vespera may give power freely if you keep her archives.",
+        "key_item_wave1": "dead_star_astrolabe"
+      },
+      "path_choices": [
+        {
+          "path": "rescue",
+          "label": "Bring Vespera home to the inn",
+          "effect": "Vespera moves into the inn; a new room, hearth or garden grows, and grants a boon.",
+          "reputation_shift": "old_power"
+        },
+        {
+          "path": "absorb",
+          "label": "Take Vespera's power",
+          "effect": "You absorb Vespera's power, by favor, bargain or battle. Your strength grows; the inn gains no new resident.",
+          "reputation_shift": "old_power"
+        },
+        {
+          "path": "atrophy",
+          "label": "Side with Atrophy",
+          "effect": "You leave Vespera to the decay or betray the Ancient to Atrophy's crusade. The tear in this realm widens.",
+          "reputation_shift": "innkeeper"
+        }
+      ],
+      "rewards": {
+        "xp": 320,
+        "silver": 220,
+        "items": [
+          "Dead-Star Astrolabe"
+        ],
+        "unlocks": [
+          "path_choice:vespera",
+          "reputation:old_power",
+          "inn_growth:vespera_on_rescue"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "The relays have gone dark one by one. The core is still warm, but not for long.",
+          "You carry the smell of the inn. I remember that hearth.",
+          "Wake the relays, and the walkways will turn toward the core."
+        ],
+        "in_progress": [
+          "The Abbot walks the cloister. He used to sing to the star. Now he only listens to the dark.",
+          "Two relays lit. One more."
+        ],
+        "complete": [
+          "So the inn still stands. And you still keep it.",
+          "Old Power, they are calling you now. Let them wonder."
+        ]
+      }
+    },
+    {
+      "id": "mq_w1_04_the_sealed_basement_and_the_soul_sword",
+      "act": "IV",
+      "title": "The Sealed Basement and the Soul Sword",
+      "quest_giver_id": "nameless_inner_voice",
+      "quest_giver_name": "Your Inner Voice",
+      "prereq_quest_ids": [
+        "mq_w1_03_the_dead_star_monastery"
+      ],
+      "locked_portal_message": "The sanctum door is sealed. It will open when the time comes.",
+      "summary": "Midgame turning point. Open the sealed obsidian vault beneath the inn, pass the ancient wards, and take back the Soul Sword, part of your own being and the office of the Judge. Find Atrophy's note, which proves he fled to protect you, and unlocks the Redemption path.",
+      "journal_chapter_banner": "Act IV - The Sealed Basement and the Soul Sword",
+      "last_heard_quote": "Inner Voice: You swore never to take it up again. The realms are dying. Swear again, or break it.",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "collect",
+          "target": "Inn's Sanctum Key",
+          "count": 1,
+          "label": "Find the Inn's Sanctum Key."
+        },
+        {
+          "id": "o2",
+          "type": "interact",
+          "target": "sanctum_door",
+          "count": 1,
+          "label": "Unseal the sanctum door."
+        },
+        {
+          "id": "o3",
+          "type": "interact",
+          "target": "ancient_ward",
+          "count": 3,
+          "label": "Pass 3 ancient wards."
+        },
+        {
+          "id": "o4",
+          "type": "defeat",
+          "target": "warden_of_the_vow",
+          "count": 1,
+          "label": "Face the Warden of the Vow."
+        },
+        {
+          "id": "o5",
+          "type": "interact",
+          "target": "soul_sword_plinth",
+          "count": 1,
+          "label": "Take up the Soul Sword."
+        },
+        {
+          "id": "o6",
+          "type": "collect",
+          "target": "Atrophy's Folded Note",
+          "count": 1,
+          "label": "Read Atrophy's folded note."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "basement_vault",
+        "note": "Soul Sword + Atrophy's note. Breaking the vow; redemption flag set.",
+        "key_item_wave1": "inns_sanctum_key"
+      },
+      "path_choices": [
+        {
+          "path": "rescue",
+          "label": "Draw the sword to protect",
+          "effect": "The sword answers as the Judge's office. Redemption stays open through the note.",
+          "reputation_shift": "nameless_one"
+        },
+        {
+          "path": "absorb",
+          "label": "Draw the sword to reclaim power",
+          "effect": "The sword returns a piece of who you were; absorbed power sharpens it.",
+          "reputation_shift": "nameless_one"
+        },
+        {
+          "path": "atrophy",
+          "label": "Draw the sword for the crusade",
+          "effect": "The sword is turned toward widening the tears and returning all to the Beyond.",
+          "reputation_shift": "nameless_one"
+        }
+      ],
+      "rewards": {
+        "xp": 500,
+        "silver": 300,
+        "items": [
+          "Soul Sword",
+          "Atrophy's Folded Note"
+        ],
+        "unlocks": [
+          "weapon:soul_sword",
+          "flag:atrophys_note_found",
+          "redemption_path:unlocked",
+          "reputation:nameless_one"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "The vault has waited since the sealing. So has the sword.",
+          "Below the inn, the old vow sleeps. It is time.",
+          "Open it. Take back the piece of yourself you left behind."
+        ],
+        "in_progress": [
+          "The wards remember your hand. They will test it anyway.",
+          "Something folded rests beside the plinth. A note."
+        ],
+        "complete": [
+          "He left to protect you. He never knew why the doors were sealed.",
+          "You can bring him the truth now. And the gods will hear the sword is out."
+        ]
+      }
+    },
+    {
+      "id": "mq_w1_05_the_sun_gods_tab",
+      "act": "V",
+      "title": "The Sun God's Tab in Clockwork Rome",
+      "quest_giver_id": "caelus",
+      "quest_giver_name": "Caelus, the Disgraced Sun-Scion",
+      "prereq_quest_ids": [
+        "mq_w1_04_the_sealed_basement_and_the_soul_sword"
+      ],
+      "locked_portal_message": "The Forum road waits. Take back what sleeps below the inn first.",
+      "summary": "Clockwork Rome, whose young sun god owes the inn a bar tab. The debt opens the Forum's doors. A Void tear widens over the turning gears, and Atrophy's decay spreads through the clockwork. Caelus returns home with you.",
+      "journal_chapter_banner": "Act V - The Sun God's Tab",
+      "last_heard_quote": "Caelus: My lord owes you more than a tab, Innkeeper. He owes you the truth about what he saw.",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "talk",
+          "target": "caelus",
+          "count": 1,
+          "label": "Ask Caelus about the sun god's tab."
+        },
+        {
+          "id": "o2",
+          "type": "reach",
+          "target": "clockwork_forum",
+          "count": 1,
+          "label": "Travel to the Clockwork Forum."
+        },
+        {
+          "id": "o3",
+          "type": "interact",
+          "target": "forum_gear_lock",
+          "count": 3,
+          "label": "Align 3 Forum gear locks."
+        },
+        {
+          "id": "o4",
+          "type": "interact",
+          "target": "void_tear_forum",
+          "count": 2,
+          "label": "Settle 2 tears around the Forum."
+        },
+        {
+          "id": "o5",
+          "type": "defeat",
+          "target": "devoured_sun_wheel",
+          "count": 1,
+          "label": "Defeat the Devoured Sun-Wheel."
+        },
+        {
+          "id": "o6",
+          "type": "talk",
+          "target": "sun_god",
+          "count": 1,
+          "label": "Settle the sun god's debt."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "clockwork_forum",
+        "note": "Widening Void tear; Atrophy speaks one line in a voice not quite his.",
+        "key_item_wave1": "crossroads_wayfinder"
+      },
+      "path_choices": [
+        {
+          "path": "rescue",
+          "label": "Forgive the tab and shelter the Forum's keeper",
+          "effect": "The sun god pays in truth; the Forum's Ancient keeper may come home to the inn.",
+          "reputation_shift": "nameless_one"
+        },
+        {
+          "path": "absorb",
+          "label": "Collect the debt in power",
+          "effect": "The sun god pays with a share of divine light; the keeper's power may be taken.",
+          "reputation_shift": "nameless_one"
+        },
+        {
+          "path": "atrophy",
+          "label": "Collect the debt in decay",
+          "effect": "You help widen the Forum tear. The young gods learn that even gods can die.",
+          "reputation_shift": "nameless_one"
+        }
+      ],
+      "rewards": {
+        "xp": 620,
+        "silver": 420,
+        "items": [
+          "Judge's Seal Grimoire"
+        ],
+        "unlocks": [
+          "path_choice:forum_keeper",
+          "zone:paper_lantern_river_kingdom_teaser"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "I ran from the Forum when the gears started grinding gray. I still owe you for the room.",
+          "The sun god drinks here every cycle and never pays. Go and ask him yourself.",
+          "Take the sword. They will know you now."
+        ],
+        "in_progress": [
+          "The tear over the Forum is wider than yesterday. It grows even when no one touches it.",
+          "Did you hear him? That voice was not his. Not quite."
+        ],
+        "complete": [
+          "The tab is settled, one way or another.",
+          "Far off, a river of paper lanterns folds open. And beyond it, a breach."
+        ]
+      }
+    },
+    {
+      "id": "mq_w1_06_mending_or_widening_the_tear",
+      "act": "VI",
+      "title": "Mending or Widening the Tear",
+      "quest_giver_id": "inn_hearthkeeper_echo",
+      "quest_giver_name": "The Inn's Hearthkeeper Echo",
+      "prereq_quest_ids": [
+        "mq_w1_05_the_sun_gods_tab"
+      ],
+      "locked_portal_message": "The river road is folded shut until the Forum's tear is settled.",
+      "summary": "Back at the inn, the Crossroads Gate shows two roads: the Paper-Lantern River Kingdom, which folds up at dawn and hides an Ancient's child, and a distant Void Breach leaning toward the Beyond. Mend the tears, or widen them.",
+      "journal_chapter_banner": "Act VI - Mending or Widening the Tear",
+      "last_heard_quote": "Echo: Every guest who comes home lights one more window. Look how the inn is growing.",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "reach",
+          "target": "last_inn_hub",
+          "count": 1,
+          "label": "Return to the inn."
+        },
+        {
+          "id": "o2",
+          "type": "talk",
+          "target": "inn_hearthkeeper_echo",
+          "count": 1,
+          "label": "Speak with the hearthkeeper echo."
+        },
+        {
+          "id": "o3",
+          "type": "interact",
+          "target": "crossroads_gate",
+          "count": 1,
+          "label": "Read the two roads at the Crossroads Gate."
+        },
+        {
+          "id": "o4",
+          "type": "interact",
+          "target": "crossroads_ferry",
+          "count": 1,
+          "label": "Prepare the Crossroads ferry."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "last_inn_hub",
+        "note": "Wave 1 ends on a teaser of the Paper-Lantern River Kingdom and the Void Breach toward the Beyond.",
+        "key_item_wave1": "crossroads_wayfinder"
+      },
+      "path_choices": [
+        {
+          "path": "rescue",
+          "label": "Mend the tears",
+          "effect": "Rescued Ancients lend their boons; the inn grows toward becoming the new Beyond.",
+          "reputation_shift": "nameless_one"
+        },
+        {
+          "path": "absorb",
+          "label": "Mend the tears alone",
+          "effect": "Your gathered power closes tears by force; you walk the road alone.",
+          "reputation_shift": "nameless_one"
+        },
+        {
+          "path": "atrophy",
+          "label": "Widen the tears",
+          "effect": "You help tear the hole wide enough to return everything to the Beyond.",
+          "reputation_shift": "nameless_one"
+        }
+      ],
+      "rewards": {
+        "xp": 700,
+        "silver": 500,
+        "items": [
+          "Crossroads Wayfinder"
+        ],
+        "unlocks": [
+          "wave2:paper_lantern_river_kingdom",
+          "teaser:void_breach_beyond"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "Welcome home. The halls are fuller than they were.",
+          "The gate shows a river of lanterns, and past it, a wound in the sky.",
+          "Choose how you will walk the next road."
+        ],
+        "in_progress": [
+          "The ferry needs one more lantern before it will cross.",
+          "Your brother is out there. So is the truth you carry."
+        ],
+        "complete": [
+          "The ferry is ready. The river kingdom is waiting.",
+          "Whatever road you take, the inn will keep a light for you."
+        ]
+      }
+    }
+  ],
+  "side_quests": [
+    {
+      "id": "sq_w1_rooms_for_returning_guests",
+      "title": "Rooms for Returning Guests",
+      "quest_giver_id": "inn_hearthkeeper_echo",
+      "quest_giver_name": "The Inn's Hearthkeeper Echo",
+      "prereq_quest_ids": [
+        "mq_w1_01_opening_the_doors"
+      ],
+      "locked_portal_message": "",
+      "summary": "The empty wings are cold. Prepare rooms, hearths and gardens so rescued Ancients have a home to move into.",
+      "journal_chapter_banner": "Inn Errand - Rooms for Returning Guests",
+      "last_heard_quote": "",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "interact",
+          "target": "empty_guest_room",
+          "count": 2,
+          "label": "Tidy 2 empty guest rooms."
+        },
+        {
+          "id": "o2",
+          "type": "collect",
+          "target": "Starlight Dust",
+          "count": 3,
+          "label": "Gather Starlight Dust x3 for the hearth lamps."
+        },
+        {
+          "id": "o3",
+          "type": "interact",
+          "target": "cold_hearth",
+          "count": 1,
+          "label": "Light a cold hearth in the east wing."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "last_inn_hub",
+        "note": "Rooms for Returning Guests"
+      },
+      "rewards": {
+        "xp": 90,
+        "silver": 70,
+        "items": [
+          "Starlight Dust"
+        ],
+        "unlocks": [
+          "inn_growth:rooms_ready"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "The wings are waiting. Make them ready, and they will grow for whoever comes home."
+        ],
+        "in_progress": [
+          "One room still needs a lamp."
+        ],
+        "complete": [
+          "There. A room ready is a welcome already given."
+        ]
+      }
+    },
+    {
+      "id": "sq_w1_prepare_the_crossroads_ferry",
+      "title": "Preparing the Crossroads Ferry",
+      "quest_giver_id": "inn_hearthkeeper_echo",
+      "quest_giver_name": "The Inn's Hearthkeeper Echo",
+      "prereq_quest_ids": [
+        "mq_w1_05_the_sun_gods_tab"
+      ],
+      "locked_portal_message": "",
+      "summary": "Before the next road opens, ready the Crossroads ferry and gate: trim the lanterns, set the Wayfinder, and light the mooring posts for the Paper-Lantern River Kingdom.",
+      "journal_chapter_banner": "Inn Errand - Preparing the Crossroads Ferry",
+      "last_heard_quote": "",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "interact",
+          "target": "ferry_lantern",
+          "count": 3,
+          "label": "Light 3 ferry lanterns."
+        },
+        {
+          "id": "o2",
+          "type": "interact",
+          "target": "crossroads_wayfinder_stand",
+          "count": 1,
+          "label": "Set the Crossroads Wayfinder on its stand."
+        },
+        {
+          "id": "o3",
+          "type": "talk",
+          "target": "inn_hearthkeeper_echo",
+          "count": 1,
+          "label": "Tell the hearthkeeper echo the ferry is ready."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "last_inn_hub",
+        "note": "Crossroads Gate and ferry mooring in the courtyard."
+      },
+      "rewards": {
+        "xp": 140,
+        "silver": 110,
+        "items": [
+          "Starlight Dust"
+        ],
+        "unlocks": [
+          "ferry:ready"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "The ferry has not crossed in an age. Ready its lanterns, and the river road will answer."
+        ],
+        "in_progress": [
+          "One lantern still dark. The river likes a clear welcome."
+        ],
+        "complete": [
+          "The ferry is ready. Somewhere downstream, paper lanterns are unfolding."
+        ]
+      }
+    },
+    {
+      "id": "sq_w1_the_overdue_tab",
+      "title": "The Overdue Tab",
+      "quest_giver_id": "caelus",
+      "quest_giver_name": "Caelus, the Disgraced Sun-Scion",
+      "prereq_quest_ids": [
+        "mq_w1_01_opening_the_doors"
+      ],
+      "locked_portal_message": "",
+      "summary": "Caelus offers to work off the sun god's unpaid tab by collecting debts from other young gods who drank and left.",
+      "journal_chapter_banner": "Inn Errand - The Overdue Tab",
+      "last_heard_quote": "",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "talk",
+          "target": "caelus",
+          "count": 1,
+          "label": "Hear Caelus's offer."
+        },
+        {
+          "id": "o2",
+          "type": "talk",
+          "target": "young_god_patron",
+          "count": 3,
+          "label": "Collect 3 unpaid tabs from young god patrons."
+        },
+        {
+          "id": "o3",
+          "type": "deliver",
+          "target": "tab_ledger",
+          "count": 1,
+          "label": "Return the tab ledger to the bar."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "last_inn_hub",
+        "note": "The Overdue Tab"
+      },
+      "rewards": {
+        "xp": 110,
+        "silver": 140,
+        "items": [],
+        "unlocks": [
+          "lore:sun_god_tab"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "Let me earn my keep. I know who owes what; I used to pour for them."
+        ],
+        "in_progress": [
+          "One more god is dodging the bill."
+        ],
+        "complete": [
+          "All paid. Well, all but my lord's. That one is yours to collect."
+        ]
+      }
+    },
+    {
+      "id": "sq_w1_closing_stray_tears",
+      "title": "Closing Stray Tears",
+      "quest_giver_id": "sable",
+      "quest_giver_name": "Sable, the Threshold Keeper",
+      "prereq_quest_ids": [
+        "mq_w1_02_the_withered_threshold"
+      ],
+      "locked_portal_message": "",
+      "summary": "Small Void tears keep opening in the corners of the realms. Close the stray ones before they widen.",
+      "journal_chapter_banner": "Inn Errand - Closing Stray Tears",
+      "last_heard_quote": "",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "interact",
+          "target": "stray_void_tear",
+          "count": 4,
+          "label": "Close 4 stray Void tears."
+        },
+        {
+          "id": "o2",
+          "type": "defeat",
+          "target": "void_being",
+          "count": 6,
+          "label": "Drive back 6 Void-beings."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "withered_threshold",
+        "note": "Closing Stray Tears"
+      },
+      "rewards": {
+        "xp": 160,
+        "silver": 120,
+        "items": [
+          "Void Shard"
+        ],
+        "unlocks": [
+          "skill:tear_seal"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "The small tears are the dangerous ones. Nobody watches them."
+        ],
+        "in_progress": [
+          "Two more, by my count."
+        ],
+        "complete": [
+          "Quieter now. The hunger will try again, but not tonight."
+        ]
+      }
+    },
+    {
+      "id": "sq_w1_relics_of_the_beyond",
+      "title": "Relics of the Beyond",
+      "quest_giver_id": "nameless_inner_voice",
+      "quest_giver_name": "Your Inner Voice",
+      "prereq_quest_ids": [
+        "mq_w1_02_the_withered_threshold"
+      ],
+      "locked_portal_message": "",
+      "summary": "Relics from the Beyond lie scattered in the decayed realm. Recover them so their memory is not lost to the gray.",
+      "journal_chapter_banner": "Inn Errand - Relics of the Beyond",
+      "last_heard_quote": "",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "collect",
+          "target": "Beyond Relic",
+          "count": 3,
+          "label": "Recover Beyond Relic x3."
+        },
+        {
+          "id": "o2",
+          "type": "interact",
+          "target": "inn_relic_shelf",
+          "count": 1,
+          "label": "Place the relics on the inn's relic shelf."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "withered_threshold",
+        "note": "Relics of the Beyond"
+      },
+      "rewards": {
+        "xp": 150,
+        "silver": 130,
+        "items": [
+          "Beyond Relic"
+        ],
+        "unlocks": [
+          "codex:beyond_relics"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "Those relics were carried out of the Beyond. Bring them home."
+        ],
+        "in_progress": [
+          "One relic remains out in the gray."
+        ],
+        "complete": [
+          "The shelf glows. The Beyond is not forgotten."
+        ]
+      }
+    },
+    {
+      "id": "sq_w1_a_rattled_young_god",
+      "title": "A Rattled Young God",
+      "quest_giver_id": "young_god_patron",
+      "quest_giver_name": "Young God Patron",
+      "prereq_quest_ids": [
+        "mq_w1_01_opening_the_doors"
+      ],
+      "locked_portal_message": "",
+      "summary": "A young god patron is shaken by the decay and afraid to leave the inn. Help steady the young god and find a safe road home.",
+      "journal_chapter_banner": "Inn Errand - A Rattled Young God",
+      "last_heard_quote": "",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "talk",
+          "target": "young_god_patron",
+          "count": 1,
+          "label": "Listen to the rattled young god."
+        },
+        {
+          "id": "o2",
+          "type": "collect",
+          "target": "Hearth Tonic",
+          "count": 1,
+          "label": "Prepare a Hearth Tonic."
+        },
+        {
+          "id": "o3",
+          "type": "interact",
+          "target": "safe_road_marker",
+          "count": 1,
+          "label": "Mark a safe road home."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "last_inn_hub",
+        "note": "A Rattled Young God"
+      },
+      "rewards": {
+        "xp": 100,
+        "silver": 80,
+        "items": [
+          "Hearth Tonic"
+        ],
+        "unlocks": [
+          "reputation_hint:old_power"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "Innkeeper, is it true? Are gods dying? I saw one fade at the edge of my realm."
+        ],
+        "in_progress": [
+          "Thank you for the tonic. I still do not want to go out there."
+        ],
+        "complete": [
+          "The road is marked. You are kinder than the stories say innkeepers are."
+        ]
+      }
+    },
+    {
+      "id": "sq_w1_runes_on_the_sanctum_door",
+      "title": "Runes on the Sanctum Door",
+      "quest_giver_id": "inn_hearthkeeper_echo",
+      "quest_giver_name": "The Inn's Hearthkeeper Echo",
+      "prereq_quest_ids": [
+        "mq_w1_03_the_dead_star_monastery"
+      ],
+      "locked_portal_message": "",
+      "summary": "The sealed sanctum door carries runes from the night of the sealing. Decipher them to learn where the Inn's Sanctum Key rests.",
+      "journal_chapter_banner": "Inn Errand - Runes on the Sanctum Door",
+      "last_heard_quote": "",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "interact",
+          "target": "sanctum_rune",
+          "count": 3,
+          "label": "Study 3 runes on the sanctum door."
+        },
+        {
+          "id": "o2",
+          "type": "collect",
+          "target": "Rune Rubbing",
+          "count": 3,
+          "label": "Take Rune Rubbing x3."
+        },
+        {
+          "id": "o3",
+          "type": "interact",
+          "target": "inn_study_desk",
+          "count": 1,
+          "label": "Decipher the rubbings at the study desk."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "last_inn_hub",
+        "note": "Runes on the Sanctum Door"
+      },
+      "rewards": {
+        "xp": 170,
+        "silver": 100,
+        "items": [
+          "Inn's Sanctum Key"
+        ],
+        "unlocks": [
+          "hint:basement_vault"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "The door remembers the night you sealed it. Read what it kept."
+        ],
+        "in_progress": [
+          "Two rubbings done. The last rune is worn thin."
+        ],
+        "complete": [
+          "The runes point to the key. The vault is ready to be opened."
+        ]
+      }
+    },
+    {
+      "id": "sq_w1_signals_from_the_dead_star",
+      "title": "Signals from the Dead Star",
+      "quest_giver_id": "vespera",
+      "quest_giver_name": "Vespera, the Star-Archivist",
+      "prereq_quest_ids": [
+        "mq_w1_03_the_dead_star_monastery"
+      ],
+      "locked_portal_message": "",
+      "summary": "The dead star still sends faint signals. Chart them with the Dead-Star Astrolabe to map where Atrophy's tears will open next.",
+      "journal_chapter_banner": "Inn Errand - Signals from the Dead Star",
+      "last_heard_quote": "",
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "interact",
+          "target": "signal_lens",
+          "count": 3,
+          "label": "Align 3 signal lenses."
+        },
+        {
+          "id": "o2",
+          "type": "interact",
+          "target": "dead_star_astrolabe",
+          "count": 1,
+          "label": "Chart the signals with the Dead-Star Astrolabe."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "dead_star_monastery",
+        "note": "Signals from the Dead Star"
+      },
+      "rewards": {
+        "xp": 180,
+        "silver": 120,
+        "items": [
+          "Star Chart"
+        ],
+        "unlocks": [
+          "map:atrophy_decay_overlay"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "The star is dead, but it still speaks. Listen, and chart what it says."
+        ],
+        "in_progress": [
+          "One lens is out of line."
+        ],
+        "complete": [
+          "There. The chart shows where the decay is spreading next."
+        ]
+      }
+    }
+  ],
+  "companion_quests": [
+    {
+      "id": "cq_w1_vespera_the_archive_of_stars",
+      "companion_id": "vespera",
+      "companion_name": "Vespera, the Star-Archivist",
+      "title": "The Archive of Stars",
+      "quest_giver_id": "vespera",
+      "quest_giver_name": "Vespera, the Star-Archivist",
+      "prereq_quest_ids": [
+        "mq_w1_03_the_dead_star_monastery"
+      ],
+      "locked_portal_message": "Vespera still sleeps in the core. Wake her in the Dead-Star Monastery first.",
+      "summary": "Vespera, an Ancient who slept in the monastery's core so she would not fade, kept the archives of the Beyond. She asks you to recover her scattered star-records before the Void drinks them.",
+      "journal_chapter_banner": "Resident Ancient - Vespera",
+      "last_heard_quote": "Vespera: Every star I named is written somewhere. I would like to read them again.",
+      "emotional_beat": "Vespera hid to survive. Recovering her archives shows her that hiding was not the end of her story, and she chooses to trust the inn.",
+      "requires_path": "rescue (on absorb, the archive is taken with her power; on atrophy, it is lost to the decay)",
+      "campfire_banter_hook": [
+        {
+          "speaker": "Vespera",
+          "text": "The dead star sang once. I still have the notes."
+        },
+        {
+          "speaker": "Caelus",
+          "text": "Could you teach me the tune?"
+        },
+        {
+          "speaker": "Vespera",
+          "text": "Only if you stop spilling drinks on my charts."
+        }
+      ],
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "collect",
+          "target": "Star Record",
+          "count": 3,
+          "label": "Recover Star Record x3."
+        },
+        {
+          "id": "o2",
+          "type": "interact",
+          "target": "archive_lectern",
+          "count": 1,
+          "label": "Return the records to the archive lectern."
+        },
+        {
+          "id": "o3",
+          "type": "talk",
+          "target": "vespera",
+          "count": 1,
+          "label": "Speak with Vespera."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "dead_star_monastery",
+        "note": "Archive alcoves off the cloisters."
+      },
+      "rewards": {
+        "xp": 260,
+        "silver": 180,
+        "items": [
+          "Star-Archivist's Mantle"
+        ],
+        "unlocks": [
+          "skill:archive_starfall",
+          "gear:star_archivists_mantle"
+        ]
+      },
+      "unlocks": {
+        "skills": [
+          "archive_starfall"
+        ],
+        "gear": [
+          "star_archivists_mantle"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "My records are scattered through the cloisters. Help me gather them?"
+        ],
+        "in_progress": [
+          "One record is still missing."
+        ],
+        "complete": [
+          "Thank you. Now the stars have a home again, and so do I."
+        ]
+      }
+    },
+    {
+      "id": "cq_w1_caelus_the_unpaid_debt",
+      "companion_id": "caelus",
+      "companion_name": "Caelus, the Disgraced Sun-Scion",
+      "title": "The Unpaid Debt",
+      "quest_giver_id": "caelus",
+      "quest_giver_name": "Caelus, the Disgraced Sun-Scion",
+      "prereq_quest_ids": [
+        "mq_w1_01_opening_the_doors"
+      ],
+      "locked_portal_message": "Caelus is not ready to talk about the Forum yet.",
+      "summary": "Caelus, a young god cast out of the Clockwork Forum, owes the inn for his room and carries shame over the sun god he served. Help him reforge his light and earn a place at the inn.",
+      "journal_chapter_banner": "Companion - Caelus",
+      "last_heard_quote": "Caelus: I was meant to carry the sun. Now I carry trays. Perhaps that is fair.",
+      "emotional_beat": "Caelus learns that service at the inn is not disgrace, and that his light can still matter to someone.",
+      "campfire_banter_hook": [
+        {
+          "speaker": "Caelus",
+          "text": "I used to light the Forum at dawn."
+        },
+        {
+          "speaker": "Sable",
+          "text": "Then light the hearth tonight. It counts."
+        }
+      ],
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "talk",
+          "target": "caelus",
+          "count": 1,
+          "label": "Talk with Caelus at the bar."
+        },
+        {
+          "id": "o2",
+          "type": "collect",
+          "target": "Sun-Wheel Fragment",
+          "count": 3,
+          "label": "Recover Sun-Wheel Fragment x3."
+        },
+        {
+          "id": "o3",
+          "type": "interact",
+          "target": "inn_forge",
+          "count": 1,
+          "label": "Reforge Caelus's light at the inn forge."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "clockwork_forum",
+        "note": "Sun-Wheel fragments lie around the Forum's outer ring."
+      },
+      "rewards": {
+        "xp": 240,
+        "silver": 160,
+        "items": [
+          "Sun-Scion's Circlet"
+        ],
+        "unlocks": [
+          "skill:scion_flare",
+          "gear:sun_scion_circlet"
+        ]
+      },
+      "unlocks": {
+        "skills": [
+          "scion_flare"
+        ],
+        "gear": [
+          "sun_scion_circlet"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "If I bring back pieces of the Sun-Wheel, maybe I can make my light mean something again."
+        ],
+        "in_progress": [
+          "One more fragment."
+        ],
+        "complete": [
+          "It burns again. Not like the sun, but it is mine."
+        ]
+      }
+    },
+    {
+      "id": "cq_w1_sable_the_last_watch",
+      "companion_id": "sable",
+      "companion_name": "Sable, the Threshold Keeper",
+      "title": "The Last Watch",
+      "quest_giver_id": "sable",
+      "quest_giver_name": "Sable, the Threshold Keeper",
+      "prereq_quest_ids": [
+        "mq_w1_02_the_withered_threshold"
+      ],
+      "locked_portal_message": "Sable still holds the gate of the Withered Threshold.",
+      "summary": "Sable has stood watch at the Withered Threshold since before the realms. If rescued, Sable asks to finish the watch by setting the threshold's old ward-stones, then takes up a new watch at the inn's gate.",
+      "journal_chapter_banner": "Resident Ancient - Sable",
+      "last_heard_quote": "Sable: A watch left unfinished is still a watch. Let me finish it, then I will rest.",
+      "emotional_beat": "Sable feared leaving the gate meant failing it. Finishing the watch lets Sable guard a place that welcomes instead of bars.",
+      "requires_path": "rescue (on absorb, Sable's watch passes into you; on atrophy, the gate is left open)",
+      "campfire_banter_hook": [
+        {
+          "speaker": "Sable",
+          "text": "I counted every traveler who crossed my gate."
+        },
+        {
+          "speaker": "Vespera",
+          "text": "And how many came back?"
+        },
+        {
+          "speaker": "Sable",
+          "text": "All of them, once the inn opened."
+        }
+      ],
+      "objectives": [
+        {
+          "id": "o1",
+          "type": "interact",
+          "target": "ward_stone",
+          "count": 4,
+          "label": "Set 4 ward-stones at the threshold."
+        },
+        {
+          "id": "o2",
+          "type": "defeat",
+          "target": "void_being",
+          "count": 4,
+          "label": "Drive back 4 Void-beings."
+        },
+        {
+          "id": "o3",
+          "type": "interact",
+          "target": "inn_gate",
+          "count": 1,
+          "label": "Set Sable's new watch at the inn gate."
+        }
+      ],
+      "dungeon_hook": {
+        "dungeon_id": "withered_threshold",
+        "note": "Ward-stones ring the threshold gate."
+      },
+      "rewards": {
+        "xp": 250,
+        "silver": 170,
+        "items": [
+          "Threshold Keeper's Ward-Coat"
+        ],
+        "unlocks": [
+          "skill:threshold_bulwark",
+          "gear:threshold_keepers_ward_coat"
+        ]
+      },
+      "unlocks": {
+        "skills": [
+          "threshold_bulwark"
+        ],
+        "gear": [
+          "threshold_keepers_ward_coat"
+        ]
+      },
+      "dialogue": {
+        "offer": [
+          "Four ward-stones held this gate. Help me set them one last time."
+        ],
+        "in_progress": [
+          "The watch is not finished yet."
+        ],
+        "complete": [
+          "It is finished. Now I will watch the inn's gate, where the doors stay open."
+        ]
+      }
+    }
+  ]
+}

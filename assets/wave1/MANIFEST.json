@@ -1,0 +1,1249 @@
+{
+  "project": "The Last Inn",
+  "wave": 1,
+  "story_lore_status": "synced_crossing_v1",
+  "story_canon": "The Last Inn at the Crossing",
+  "palette_lock": {
+    "base_tones": [
+      "black",
+      "deep charcoal",
+      "slate gray",
+      "gunmetal",
+      "cool silver"
+    ],
+    "accents": {
+      "neon_purple": [
+        "#B026FF",
+        "#9D4EDD"
+      ],
+      "neon_blue": [
+        "#00D4FF",
+        "#1E90FF"
+      ],
+      "neon_pink": [
+        "#FF2A85",
+        "#FF4FD8"
+      ],
+      "blood_red": [
+        "#B80F2E",
+        "#DC143C"
+      ],
+      "royal_blue": [
+        "#2B4CFF",
+        "#1E3A8A"
+      ]
+    },
+    "forbidden": [
+      "browns",
+      "tans",
+      "beiges",
+      "greens",
+      "orange",
+      "amber",
+      "yellow",
+      "gold",
+      "brass"
+    ]
+  },
+  "icons": [
+    {
+      "name": "icon_wpn_star_greatsword",
+      "group": "weapon",
+      "path": "icons/icon_wpn_star_greatsword.webp",
+      "accent": "#B026FF",
+      "bytes": 5796,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 4240,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.000472,
+        "mean_luma": 0.3434
+      },
+      "icon_slot": "icon_wpn_star_greatsword",
+      "canon_name": "Soul Sword",
+      "canon_id": "soul_sword",
+      "also_used_by": [
+        "Beyond Star Greatsword"
+      ]
+    },
+    {
+      "name": "icon_wpn_void_mallet",
+      "group": "weapon",
+      "path": "icons/icon_wpn_void_mallet.webp",
+      "accent": "#9D4EDD",
+      "bytes": 3818,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 7052,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.3662
+      },
+      "icon_slot": "icon_wpn_void_mallet",
+      "canon_name": "Crossing Void Mallet",
+      "canon_id": "crossing_void_mallet",
+      "also_used_by": []
+    },
+    {
+      "name": "icon_wpn_astral_staff",
+      "group": "weapon",
+      "path": "icons/icon_wpn_astral_staff.webp",
+      "accent": "#00D4FF",
+      "bytes": 3332,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 2700,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.4575
+      },
+      "icon_slot": "icon_wpn_astral_staff",
+      "canon_name": "Astral Archivist Staff",
+      "canon_id": "astral_archivist_staff",
+      "also_used_by": []
+    },
+    {
+      "name": "icon_wpn_eclipse_blade",
+      "group": "weapon",
+      "path": "icons/icon_wpn_eclipse_blade.webp",
+      "accent": "#FF2A85",
+      "bytes": 4970,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 4259,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.366
+      },
+      "icon_slot": "icon_wpn_eclipse_blade",
+      "canon_name": "Eclipse Crescent Blade",
+      "canon_id": "eclipse_crescent_blade",
+      "also_used_by": [
+        "Judge's Crescent"
+      ]
+    },
+    {
+      "name": "icon_wpn_nebula_shield",
+      "group": "weapon",
+      "path": "icons/icon_wpn_nebula_shield.webp",
+      "accent": "#FF4FD8",
+      "bytes": 4176,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 7191,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.37
+      },
+      "icon_slot": "icon_wpn_nebula_shield",
+      "canon_name": "Nebula Threshold Shield",
+      "canon_id": "nebula_threshold_shield",
+      "also_used_by": [
+        "Sable's Gate Shield"
+      ]
+    },
+    {
+      "name": "icon_wpn_cosmic_bow",
+      "group": "weapon",
+      "path": "icons/icon_wpn_cosmic_bow.webp",
+      "accent": "#1E90FF",
+      "bytes": 6296,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 4719,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.307
+      },
+      "icon_slot": "icon_wpn_cosmic_bow",
+      "canon_name": "Cosmic Crossing Bow",
+      "canon_id": "cosmic_crossing_bow",
+      "also_used_by": []
+    },
+    {
+      "name": "icon_gear_obsidian_plate",
+      "group": "gear",
+      "path": "icons/icon_gear_obsidian_plate.webp",
+      "accent": "#00D4FF",
+      "bytes": 7138,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 7532,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.000266,
+        "mean_luma": 0.3621
+      },
+      "icon_slot": "icon_gear_obsidian_plate",
+      "canon_name": "Obsidian Gothic Cuirass",
+      "canon_id": "obsidian_gothic_cuirass",
+      "also_used_by": [
+        "Threshold Keeper's Ward-Coat"
+      ]
+    },
+    {
+      "name": "icon_gear_starlight_cloak",
+      "group": "gear",
+      "path": "icons/icon_gear_starlight_cloak.webp",
+      "accent": "#B026FF",
+      "bytes": 6798,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 6177,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.000324,
+        "mean_luma": 0.3953
+      },
+      "icon_slot": "icon_gear_starlight_cloak",
+      "canon_name": "Nameless Starlight Cloak",
+      "canon_id": "nameless_starlight_cloak",
+      "also_used_by": [
+        "Star-Archivist's Mantle",
+        "Judge's Vestments"
+      ]
+    },
+    {
+      "name": "icon_gear_void_helm",
+      "group": "gear",
+      "path": "icons/icon_gear_void_helm.webp",
+      "accent": "#9D4EDD",
+      "bytes": 4102,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 5909,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.4317
+      },
+      "icon_slot": "icon_gear_void_helm",
+      "canon_name": "Void Watch Helm",
+      "canon_id": "void_watch_helm",
+      "also_used_by": []
+    },
+    {
+      "name": "icon_gear_astral_ring",
+      "group": "gear",
+      "path": "icons/icon_gear_astral_ring.webp",
+      "accent": "#00D4FF",
+      "bytes": 8132,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 7146,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.00014,
+        "mean_luma": 0.4372
+      },
+      "icon_slot": "icon_gear_astral_ring",
+      "canon_name": "Astral Crossing Ring",
+      "canon_id": "astral_crossing_ring",
+      "also_used_by": [
+        "Sun-Scion's Circlet",
+        "Sable's Ward Ring",
+        "Beyond Memory Ring"
+      ]
+    },
+    {
+      "name": "icon_gear_nebula_amulet",
+      "group": "gear",
+      "path": "icons/icon_gear_nebula_amulet.webp",
+      "accent": "#FF4FD8",
+      "bytes": 5600,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 4255,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.3156
+      },
+      "icon_slot": "icon_gear_nebula_amulet",
+      "canon_name": "Nebula Hearth Amulet",
+      "canon_id": "nebula_hearth_amulet",
+      "also_used_by": [
+        "Vespera's Star Amulet",
+        "Tear-Worn Charm"
+      ]
+    },
+    {
+      "name": "icon_gear_shadow_boots",
+      "group": "gear",
+      "path": "icons/icon_gear_shadow_boots.webp",
+      "accent": "#2B4CFF",
+      "bytes": 4502,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 5606,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.3867
+      },
+      "icon_slot": "icon_gear_shadow_boots",
+      "canon_name": "Shadow Crossing Boots",
+      "canon_id": "shadow_crossing_boots",
+      "also_used_by": [
+        "Warded Crossing Boots"
+      ]
+    },
+    {
+      "name": "icon_spell_starfire",
+      "group": "spell",
+      "path": "icons/icon_spell_starfire.webp",
+      "accent": "#FF2A85",
+      "bytes": 10468,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 7491,
+        "warm_fraction": 0.000133,
+        "green_fraction": 0.000133,
+        "mean_luma": 0.3246
+      },
+      "icon_slot": "icon_spell_starfire",
+      "canon_name": "Starfire",
+      "canon_id": "starfire",
+      "also_used_by": [
+        "Starfire Lance",
+        "Scion Flare"
+      ]
+    },
+    {
+      "name": "icon_spell_frost_nova",
+      "group": "spell",
+      "path": "icons/icon_spell_frost_nova.webp",
+      "accent": "#00D4FF",
+      "bytes": 9400,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 5266,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.00038,
+        "mean_luma": 0.3142
+      },
+      "icon_slot": "icon_spell_frost_nova",
+      "canon_name": "Frost Nova",
+      "canon_id": "frost_nova",
+      "also_used_by": []
+    },
+    {
+      "name": "icon_spell_void_lightning",
+      "group": "spell",
+      "path": "icons/icon_spell_void_lightning.webp",
+      "accent": "#B026FF",
+      "bytes": 6908,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 3432,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.3591
+      },
+      "icon_slot": "icon_spell_void_lightning",
+      "canon_name": "Void Lightning",
+      "canon_id": "void_lightning",
+      "also_used_by": [
+        "Rift Chain"
+      ]
+    },
+    {
+      "name": "icon_spell_gravity_well",
+      "group": "spell",
+      "path": "icons/icon_spell_gravity_well.webp",
+      "accent": "#9D4EDD",
+      "bytes": 8398,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 8889,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.00045,
+        "mean_luma": 0.3345
+      },
+      "icon_slot": "icon_spell_gravity_well",
+      "canon_name": "Gravity Well",
+      "canon_id": "gravity_well",
+      "also_used_by": [
+        "Judge's Pull"
+      ]
+    },
+    {
+      "name": "icon_spell_nebula_ward",
+      "group": "spell",
+      "path": "icons/icon_spell_nebula_ward.webp",
+      "accent": "#1E90FF",
+      "bytes": 7482,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 7321,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.4176
+      },
+      "icon_slot": "icon_spell_nebula_ward",
+      "canon_name": "Nebula Ward",
+      "canon_id": "nebula_ward",
+      "also_used_by": [
+        "Threshold Bulwark",
+        "Tear Seal"
+      ]
+    },
+    {
+      "name": "icon_spell_astral_heal",
+      "group": "spell",
+      "path": "icons/icon_spell_astral_heal.webp",
+      "accent": "#FF4FD8",
+      "bytes": 3646,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 3515,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.316
+      },
+      "icon_slot": "icon_spell_astral_heal",
+      "canon_name": "Astral Heal",
+      "canon_id": "astral_heal",
+      "also_used_by": [
+        "Beyond Mending"
+      ]
+    },
+    {
+      "name": "icon_spell_eclipse_strike",
+      "group": "spell",
+      "path": "icons/icon_spell_eclipse_strike.webp",
+      "accent": "#DC143C",
+      "bytes": 5780,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 6288,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.337
+      },
+      "icon_slot": "icon_spell_eclipse_strike",
+      "canon_name": "Eclipse Strike",
+      "canon_id": "eclipse_strike",
+      "also_used_by": [
+        "Soul Judgment"
+      ]
+    },
+    {
+      "name": "icon_spell_arcane_comet",
+      "group": "spell",
+      "path": "icons/icon_spell_arcane_comet.webp",
+      "accent": "#00D4FF",
+      "bytes": 4482,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 3515,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.000284,
+        "mean_luma": 0.466
+      },
+      "icon_slot": "icon_spell_arcane_comet",
+      "canon_name": "Arcane Comet",
+      "canon_id": "arcane_comet",
+      "also_used_by": [
+        "Archive Starfall"
+      ]
+    },
+    {
+      "name": "icon_key_runic_key",
+      "group": "key",
+      "path": "icons/icon_key_runic_key.webp",
+      "accent": "#00D4FF",
+      "bytes": 3892,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 2980,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.3322
+      },
+      "icon_slot": "icon_key_runic_key",
+      "canon_name": "Inn's Sanctum Key",
+      "canon_id": "inns_sanctum_key",
+      "also_used_by": [],
+      "zone": "Hub, opens the Basement Vault"
+    },
+    {
+      "name": "icon_key_astral_torch",
+      "group": "key",
+      "path": "icons/icon_key_astral_torch.webp",
+      "accent": "#FF2A85",
+      "bytes": 3104,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 2747,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.3121
+      },
+      "icon_slot": "icon_key_astral_torch",
+      "canon_name": "Beyond-Flame Torch",
+      "canon_id": "beyond_flame_torch",
+      "also_used_by": [],
+      "zone": "Withered Threshold"
+    },
+    {
+      "name": "icon_key_void_shard",
+      "group": "key",
+      "path": "icons/icon_key_void_shard.webp",
+      "accent": "#B026FF",
+      "bytes": 4614,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 4140,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.3709
+      },
+      "icon_slot": "icon_key_void_shard",
+      "canon_name": "Atrophy's Folded Note",
+      "canon_id": "atrophys_folded_note",
+      "also_used_by": [],
+      "zone": "Basement Vault"
+    },
+    {
+      "name": "icon_key_eclipse_crest",
+      "group": "key",
+      "path": "icons/icon_key_eclipse_crest.webp",
+      "accent": "#FF4FD8",
+      "bytes": 4886,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 6978,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.3416
+      },
+      "icon_slot": "icon_key_eclipse_crest",
+      "canon_name": "Dead-Star Astrolabe",
+      "canon_id": "dead_star_astrolabe",
+      "also_used_by": [],
+      "zone": "Dead-Star Monastery"
+    },
+    {
+      "name": "icon_key_grimoire",
+      "group": "key",
+      "path": "icons/icon_key_grimoire.webp",
+      "accent": "#9D4EDD",
+      "bytes": 3676,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 8896,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.4257
+      },
+      "icon_slot": "icon_key_grimoire",
+      "canon_name": "Judge's Seal Grimoire",
+      "canon_id": "judges_seal_grimoire",
+      "also_used_by": [],
+      "zone": "Clockwork Forum"
+    },
+    {
+      "name": "icon_key_cosmic_compass",
+      "group": "key",
+      "path": "icons/icon_key_cosmic_compass.webp",
+      "accent": "#00D4FF",
+      "bytes": 6896,
+      "width": 128,
+      "height": 128,
+      "palette": {
+        "width": 128,
+        "height": 128,
+        "visible_pixels": 8824,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.4621
+      },
+      "icon_slot": "icon_key_cosmic_compass",
+      "canon_name": "Crossroads Wayfinder",
+      "canon_id": "crossroads_wayfinder",
+      "also_used_by": [],
+      "zone": "Hub, Crossroads Gate"
+    }
+  ],
+  "textures": [
+    {
+      "name": "tex_gothic_cobble_obsidian",
+      "path": "textures/tex_gothic_cobble_obsidian.webp",
+      "bytes": 94876,
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "seamless": "xy",
+      "palette": {
+        "width": 512,
+        "height": 512,
+        "visible_pixels": 262144,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.2163
+      },
+      "seam": {
+        "lr_edge": 1.3291,
+        "lr_interior": 2.0059,
+        "lr_ratio": 0.6626,
+        "tb_edge": 2.8413,
+        "tb_interior": 1.8258,
+        "tb_ratio": 1.5562
+      },
+      "canon_use": "Inn courtyard, Forum streets, Threshold streets"
+    },
+    {
+      "name": "tex_gothic_wall_runes",
+      "path": "textures/tex_gothic_wall_runes.webp",
+      "bytes": 15608,
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "seamless": "xy",
+      "palette": {
+        "width": 512,
+        "height": 512,
+        "visible_pixels": 262144,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.0775
+      },
+      "seam": {
+        "lr_edge": 0.5244,
+        "lr_interior": 0.6527,
+        "lr_ratio": 0.8034,
+        "tb_edge": 0.0107,
+        "tb_interior": 0.5858,
+        "tb_ratio": 0.0183
+      },
+      "canon_use": "Inn walls, Basement Vault ward hall, monastery walls"
+    },
+    {
+      "name": "tex_gothic_vault_slate",
+      "path": "textures/tex_gothic_vault_slate.webp",
+      "bytes": 46998,
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "seamless": "xy",
+      "palette": {
+        "width": 512,
+        "height": 512,
+        "visible_pixels": 262144,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.1677
+      },
+      "seam": {
+        "lr_edge": 3.7354,
+        "lr_interior": 0.7832,
+        "lr_ratio": 4.7693,
+        "tb_edge": 2.2412,
+        "tb_interior": 0.7797,
+        "tb_ratio": 2.8744
+      },
+      "canon_use": "Ribbed ceilings in the inn hall, vault and cloisters"
+    },
+    {
+      "name": "tex_astral_stained_glass",
+      "path": "textures/tex_astral_stained_glass.webp",
+      "bytes": 2342,
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "seamless": "xy",
+      "palette": {
+        "width": 512,
+        "height": 512,
+        "visible_pixels": 262144,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.2729
+      },
+      "seam": {
+        "lr_edge": 0.0,
+        "lr_interior": 6.1468,
+        "lr_ratio": 0.0,
+        "tb_edge": 0.0,
+        "tb_interior": 1.2996,
+        "tb_ratio": 0.0
+      },
+      "canon_use": "Dead-Star Monastery cloisters; inn hall windows showing the Beyond"
+    },
+    {
+      "name": "tex_moonlit_turf",
+      "path": "textures/tex_moonlit_turf.webp",
+      "bytes": 102680,
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "seamless": "xy",
+      "palette": {
+        "width": 512,
+        "height": 512,
+        "visible_pixels": 262144,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.1618
+      },
+      "seam": {
+        "lr_edge": 0.8154,
+        "lr_interior": 1.0966,
+        "lr_ratio": 0.7436,
+        "tb_edge": 0.3447,
+        "tb_interior": 1.0573,
+        "tb_ratio": 0.3261
+      },
+      "canon_use": "Inn courtyard gardens that grow for rescued Ancients (dark, zero green)"
+    },
+    {
+      "name": "tex_midnight_sand",
+      "path": "textures/tex_midnight_sand.webp",
+      "bytes": 55198,
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "seamless": "xy",
+      "palette": {
+        "width": 512,
+        "height": 512,
+        "visible_pixels": 262144,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.1481
+      },
+      "seam": {
+        "lr_edge": 0.3418,
+        "lr_interior": 0.2478,
+        "lr_ratio": 1.3793,
+        "tb_edge": 0.8018,
+        "tb_interior": 0.6391,
+        "tb_ratio": 1.2546
+      },
+      "canon_use": "Outer edges of the Withered Threshold and roads at the Crossing"
+    },
+    {
+      "name": "tex_void_crystal_floor",
+      "path": "textures/tex_void_crystal_floor.webp",
+      "bytes": 12254,
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "seamless": "xy",
+      "palette": {
+        "width": 512,
+        "height": 512,
+        "visible_pixels": 262144,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.0816
+      },
+      "seam": {
+        "lr_edge": 0.0088,
+        "lr_interior": 3.6667,
+        "lr_ratio": 0.0024,
+        "tb_edge": 0.2295,
+        "tb_interior": 2.8676,
+        "tb_ratio": 0.08
+      },
+      "canon_use": "Soul Sword plinth room; around large Void tears"
+    },
+    {
+      "name": "tex_wrought_iron_gate",
+      "path": "textures/tex_wrought_iron_gate.webp",
+      "bytes": 456,
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "seamless": "xy",
+      "palette": {
+        "width": 512,
+        "height": 512,
+        "visible_pixels": 74760,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.391
+      },
+      "seam": {
+        "lr_edge": 0.0,
+        "lr_interior": 10.8778,
+        "lr_ratio": 0.0,
+        "tb_edge": 0.0,
+        "tb_interior": 2.6798,
+        "tb_ratio": 0.0
+      },
+      "canon_use": "Crossroads Gate, sanctum gate, Sable's threshold gate"
+    },
+    {
+      "name": "tex_arcane_rune_circle",
+      "path": "textures/tex_arcane_rune_circle.webp",
+      "bytes": 82300,
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "seamless": "xy",
+      "palette": {
+        "width": 512,
+        "height": 512,
+        "visible_pixels": 64551,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.3138
+      },
+      "seam": {
+        "lr_edge": 0.0,
+        "lr_interior": 3.2793,
+        "lr_ratio": 0.0,
+        "tb_edge": 0.0,
+        "tb_interior": 3.2751,
+        "tb_ratio": 0.0
+      },
+      "canon_use": "Soul Sword plinth circle, monastery core, tear-sealing circles"
+    },
+    {
+      "name": "tex_cosmic_sky_dome",
+      "path": "textures/tex_cosmic_sky_dome.webp",
+      "bytes": 63288,
+      "width": 1024,
+      "height": 512,
+      "alpha": false,
+      "seamless": "x",
+      "palette": {
+        "width": 1024,
+        "height": 512,
+        "visible_pixels": 524288,
+        "warm_fraction": 0.0,
+        "green_fraction": 0.0,
+        "mean_luma": 0.092
+      },
+      "seam": {
+        "lr_edge": 0.6836,
+        "lr_interior": 0.4837,
+        "lr_ratio": 1.4133,
+        "tb_edge": 5.8655,
+        "tb_interior": 0.9811,
+        "tb_ratio": 5.9788
+      },
+      "canon_use": "Sky over every realm; the dead star can sit in front of it"
+    }
+  ],
+  "models": [
+    {
+      "name": "prop_wall_torch",
+      "path": "models/prop_wall_torch.glb",
+      "bytes": 40156,
+      "tris": 636,
+      "verts": 853,
+      "meshes": 11,
+      "audit_pass": true,
+      "canon_use": "Inn halls and dungeon walls; blood-red/pink/purple flame",
+      "audit": {
+        "zero_area_faces": 0,
+        "loose_verts": 0,
+        "boundary_edges": 0,
+        "no_uv": 0,
+        "unapplied_transforms": 0,
+        "feet_on_z0": true,
+        "bbox_min": [
+          -0.11,
+          -0.2406,
+          0.0
+        ],
+        "bbox_max": [
+          0.11,
+          0.2406,
+          0.92
+        ],
+        "size_xyz": [
+          0.22,
+          0.4812,
+          0.92
+        ]
+      }
+    },
+    {
+      "name": "prop_iron_brazier",
+      "path": "models/prop_iron_brazier.glb",
+      "bytes": 42840,
+      "tris": 800,
+      "verts": 992,
+      "meshes": 14,
+      "audit_pass": true,
+      "canon_use": "Dying shrines in the Withered Threshold; Forum corners",
+      "audit": {
+        "zero_area_faces": 0,
+        "loose_verts": 0,
+        "boundary_edges": 0,
+        "no_uv": 0,
+        "unapplied_transforms": 0,
+        "feet_on_z0": true,
+        "bbox_min": [
+          -0.29,
+          -0.3068,
+          0.0
+        ],
+        "bbox_max": [
+          0.29,
+          0.3068,
+          0.6074
+        ],
+        "size_xyz": [
+          0.58,
+          0.6136,
+          0.6074
+        ]
+      }
+    },
+    {
+      "name": "prop_lantern_post",
+      "path": "models/prop_lantern_post.glb",
+      "bytes": 37360,
+      "tris": 496,
+      "verts": 841,
+      "meshes": 15,
+      "audit_pass": true,
+      "canon_use": "Inn courtyard and Crossroads roads; neon-blue crystal",
+      "audit": {
+        "zero_area_faces": 0,
+        "loose_verts": 0,
+        "boundary_edges": 0,
+        "no_uv": 0,
+        "unapplied_transforms": 0,
+        "feet_on_z0": true,
+        "bbox_min": [
+          -0.28,
+          -0.28,
+          0.0
+        ],
+        "bbox_max": [
+          0.28,
+          0.28,
+          2.2
+        ],
+        "size_xyz": [
+          0.56,
+          0.56,
+          2.2
+        ]
+      }
+    },
+    {
+      "name": "prop_gothic_arch",
+      "path": "models/prop_gothic_arch.glb",
+      "bytes": 104440,
+      "tris": 1440,
+      "verts": 3128,
+      "meshes": 34,
+      "audit_pass": true,
+      "canon_use": "Crossroads Gate, monastery cloisters, Forum arcades",
+      "audit": {
+        "zero_area_faces": 0,
+        "loose_verts": 0,
+        "boundary_edges": 0,
+        "no_uv": 0,
+        "unapplied_transforms": 0,
+        "feet_on_z0": true,
+        "bbox_min": [
+          -1.225,
+          -0.37,
+          0.0
+        ],
+        "bbox_max": [
+          1.225,
+          0.37,
+          2.7936
+        ],
+        "size_xyz": [
+          2.45,
+          0.74,
+          2.7936
+        ]
+      }
+    },
+    {
+      "name": "prop_runic_door",
+      "path": "models/prop_runic_door.glb",
+      "bytes": 117088,
+      "tris": 1828,
+      "verts": 3599,
+      "meshes": 44,
+      "audit_pass": true,
+      "canon_use": "Sealed sanctum door to the Basement Vault; monastery core door",
+      "audit": {
+        "zero_area_faces": 0,
+        "loose_verts": 0,
+        "boundary_edges": 0,
+        "no_uv": 0,
+        "unapplied_transforms": 0,
+        "feet_on_z0": true,
+        "bbox_min": [
+          -1.025,
+          -0.295,
+          0.0
+        ],
+        "bbox_max": [
+          1.025,
+          0.295,
+          3.4347
+        ],
+        "size_xyz": [
+          2.05,
+          0.59,
+          3.4347
+        ]
+      }
+    },
+    {
+      "name": "prop_stained_glass_window",
+      "path": "models/prop_stained_glass_window.glb",
+      "bytes": 56460,
+      "tris": 668,
+      "verts": 1440,
+      "meshes": 21,
+      "audit_pass": true,
+      "canon_use": "Inn hall and monastery; window art can show sigils below",
+      "audit": {
+        "zero_area_faces": 0,
+        "loose_verts": 0,
+        "boundary_edges": 0,
+        "no_uv": 0,
+        "unapplied_transforms": 0,
+        "feet_on_z0": true,
+        "bbox_min": [
+          -0.575,
+          -0.09,
+          0.0
+        ],
+        "bbox_max": [
+          0.575,
+          0.09,
+          2.3601
+        ],
+        "size_xyz": [
+          1.15,
+          0.18,
+          2.3601
+        ]
+      }
+    },
+    {
+      "name": "prop_crystal_pillar",
+      "path": "models/prop_crystal_pillar.glb",
+      "bytes": 33748,
+      "tris": 444,
+      "verts": 710,
+      "meshes": 10,
+      "audit_pass": true,
+      "canon_use": "Gravity walkway anchors; vault ward pillars",
+      "audit": {
+        "zero_area_faces": 0,
+        "loose_verts": 0,
+        "boundary_edges": 0,
+        "no_uv": 0,
+        "unapplied_transforms": 0,
+        "feet_on_z0": true,
+        "bbox_min": [
+          -0.36,
+          -0.3696,
+          0.0
+        ],
+        "bbox_max": [
+          0.36,
+          0.3696,
+          2.7408
+        ],
+        "size_xyz": [
+          0.72,
+          0.7392,
+          2.7408
+        ]
+      }
+    },
+    {
+      "name": "prop_treasure_chest",
+      "path": "models/prop_treasure_chest.glb",
+      "bytes": 36532,
+      "tris": 572,
+      "verts": 1018,
+      "meshes": 15,
+      "audit_pass": true,
+      "canon_use": "Dungeon rewards; neon-blue rune lock",
+      "audit": {
+        "zero_area_faces": 0,
+        "loose_verts": 0,
+        "boundary_edges": 0,
+        "no_uv": 0,
+        "unapplied_transforms": 0,
+        "feet_on_z0": true,
+        "bbox_min": [
+          -0.62,
+          -0.4,
+          0.0
+        ],
+        "bbox_max": [
+          0.62,
+          0.4,
+          1.59
+        ],
+        "size_xyz": [
+          1.24,
+          0.8,
+          1.59
+        ]
+      }
+    },
+    {
+      "name": "prop_floor_switch",
+      "path": "models/prop_floor_switch.glb",
+      "bytes": 36864,
+      "tris": 700,
+      "verts": 1092,
+      "meshes": 13,
+      "audit_pass": true,
+      "canon_use": "Gear locks in the Clockwork Forum; starfire relay switches",
+      "audit": {
+        "zero_area_faces": 0,
+        "loose_verts": 0,
+        "boundary_edges": 0,
+        "no_uv": 0,
+        "unapplied_transforms": 0,
+        "feet_on_z0": true,
+        "bbox_min": [
+          -0.625,
+          -0.625,
+          0.0
+        ],
+        "bbox_max": [
+          0.625,
+          0.625,
+          0.17
+        ],
+        "size_xyz": [
+          1.25,
+          1.25,
+          0.17
+        ]
+      }
+    },
+    {
+      "name": "prop_cosmic_altar",
+      "path": "models/prop_cosmic_altar.glb",
+      "bytes": 56280,
+      "tris": 1120,
+      "verts": 1649,
+      "meshes": 19,
+      "audit_pass": true,
+      "canon_use": "Soul Sword plinth; inn relic shelf; boss rooms",
+      "audit": {
+        "zero_area_faces": 0,
+        "loose_verts": 0,
+        "boundary_edges": 0,
+        "no_uv": 0,
+        "unapplied_transforms": 0,
+        "feet_on_z0": true,
+        "bbox_min": [
+          -1.05,
+          -0.65,
+          0.0
+        ],
+        "bbox_max": [
+          1.05,
+          0.65,
+          1.7869
+        ],
+        "size_xyz": [
+          2.1,
+          1.3,
+          1.7869
+        ]
+      }
+    }
+  ],
+  "previews": [
+    "previews/preview_icons.png",
+    "previews/preview_textures.png",
+    "previews/preview_models.png"
+  ],
+  "integration_notes": {
+    "coordinates": "glTF Y-up, 1 unit = 1 meter, base / lowest point at Y=0, origin at base center",
+    "compression": "EXT_meshopt_compression is required. Load with a meshopt decoder before rendering.",
+    "emissive": "Flames, runes, crystals, stained glass, and spell accents use emissive factors (KHR_materials_emissive_strength where strength != 1). Route those materials through the selective bloom pass.",
+    "alpha": [
+      "textures/tex_wrought_iron_gate.webp",
+      "textures/tex_arcane_rune_circle.webp",
+      "models/prop_stained_glass_window.glb glass panes (alpha blend)"
+    ],
+    "sky_dome": "textures/tex_cosmic_sky_dome.webp is equirectangular 2:1 (1024x512), seamless on X. Map with a longitude-latitude environment or sky sphere.",
+    "audit": "models/audit_report.json is the audit_glb.py record. PASS means zero_area_faces 0, loose_verts 0, no_uv 0, unapplied_transforms 0, boundary_edges 0, feet_on_z0 true."
+  }
+}

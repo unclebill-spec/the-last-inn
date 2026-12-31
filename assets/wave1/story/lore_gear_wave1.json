@@ -1,0 +1,1155 @@
+{
+  "meta": {
+    "pack": "lore_gear_wave1",
+    "game": "The Last Inn at the Crossing",
+    "wave": 1,
+    "author": "Hearthmoor Story",
+    "date": "2026-12-24",
+    "canon_source": "/workspace/temporal-tears/last_inn_outline.md (Will) - sole narrative canon",
+    "palette_source": "/workspace/masters/the-last-inn/APPROVED.md",
+    "palette_bases": [
+      "black",
+      "deep charcoal",
+      "slate gray",
+      "gunmetal",
+      "cool silver"
+    ],
+    "palette_accents": {
+      "neon_purple": [
+        "#B026FF",
+        "#9D4EDD"
+      ],
+      "neon_blue": [
+        "#00D4FF",
+        "#1E90FF"
+      ],
+      "neon_pink": [
+        "#FF2A85",
+        "#FF4FD8"
+      ],
+      "blood_red": [
+        "#B80F2E",
+        "#DC143C"
+      ],
+      "royal_blue": [
+        "#2B4CFF",
+        "#1E3A8A"
+      ]
+    },
+    "art_icon_source": "/workspace/lastinn-wave1-art/BRIEF.md (26 icons)",
+    "dialogue_limit": "All spoken/displayed lines are 120 characters or fewer.",
+    "reputation_stages": [
+      "innkeeper",
+      "old_power",
+      "nameless_one"
+    ]
+  },
+  "open_questions_for_will": [
+    {
+      "id": "OQ-1",
+      "question": "Can the young gods come to know who you are early on, or should the reveal play out slowly across the game?"
+    },
+    {
+      "id": "OQ-2",
+      "question": "Should rescued Ancients ever leave or turn on you if you absorb too many of their kin?"
+    },
+    {
+      "id": "OQ-3",
+      "question": "If Atrophy is saved, what happens to the Void-beings who depended on him: judged, sealed away again, or shown some other mercy?"
+    },
+    {
+      "id": "OQ-4",
+      "question": "Can an absorb run still reach redemption, for example by giving absorbed power back to heal him?"
+    }
+  ],
+  "npc_dialogue": {
+    "nameless_inner_voice": {
+      "name": "Your Inner Voice",
+      "role": "The Nameless One remembering the old mantle",
+      "reputation_stage": {
+        "innkeeper": [
+          "They call you innkeeper. Let them. You have been called far older names.",
+          "The hearth is lit. The doors are open. It is time to step out."
+        ],
+        "old_power": [
+          "Something of the old power is coming back with every Ancient you find.",
+          "You remember the weight of the sword, even before you hold it."
+        ],
+        "nameless_one": [
+          "You are the Ancient, the Undying, the Nameless One. You will not be hunted.",
+          "The sword was your office. Judge the hunger, and bring your brother home if you can."
+        ]
+      },
+      "hearth_banter": [
+        "The inn grew a new room tonight. Someone came home.",
+        "Quiet, for once. Even the young gods have stopped boasting."
+      ]
+    },
+    "atrophy": {
+      "name": "Atrophy",
+      "role": "Your brother; Ancient wielding decay, secretly the Void's key",
+      "reputation_stage": {
+        "innkeeper": [
+          "Brother. Still pouring drinks for the gods who hunted us?",
+          "The pitiful realms took everything we gave. I will take it back."
+        ],
+        "old_power": [
+          "You are waking, then. Do not stand between me and what I am owed.",
+          "The gods took our sacrifice for granted. Now they will learn to die."
+        ],
+        "nameless_one": [
+          "You carry the Soul Sword. So you mean to judge me, brother?",
+          "I came back once. The doors were sealed. I understood what that meant."
+        ]
+      },
+      "hearth_banter": [
+        "(A memory) You used to hum while the hearth burned. I remember that.",
+        "(A memory) Stay inside, brother. I will keep them away from you."
+      ]
+    },
+    "vespera": {
+      "name": "Vespera, the Star-Archivist",
+      "role": "Ancient asleep in the Dead-Star Monastery's core",
+      "reputation_stage": {
+        "innkeeper": [
+          "Innkeeper of the Crossing? I wrote about your hearth once, long ago.",
+          "I slept so I would not fade. Forgive me if I am slow to trust."
+        ],
+        "old_power": [
+          "Old Power, they say. I saw what you did for the Threshold. I believe it.",
+          "My archives remember the Beyond. I could keep them here, by your hearth."
+        ],
+        "nameless_one": [
+          "Nameless One. I have that name in my oldest record. I never thought to meet it.",
+          "The Soul Sword is in the oldest songs. Be careful who hears it sing."
+        ]
+      },
+      "hearth_banter": [
+        "Caelus tried to shelve my charts by color. By color!",
+        "The garden is quiet tonight. The stars are loud enough."
+      ]
+    },
+    "caelus": {
+      "name": "Caelus, the Disgraced Sun-Scion",
+      "role": "Young god from the Clockwork Forum who owes a tab",
+      "reputation_stage": {
+        "innkeeper": [
+          "Innkeeper, put it on my lord's tab. He never pays, but I keep asking.",
+          "I lit the Forum once. Now I light candles. It is honest work."
+        ],
+        "old_power": [
+          "You are more than an innkeeper. I felt it when the shrines relit.",
+          "Take me to the Forum. I want to see my lord answer for once."
+        ],
+        "nameless_one": [
+          "Nameless One... the Forum priests used to whisper that name like a warning.",
+          "If the sword judges gods, I hope it judges kindly. Some of us tried."
+        ]
+      },
+      "hearth_banter": [
+        "Sable says a hearth counts as a sun. I am starting to agree.",
+        "I spilled a drink on Vespera's chart. I am hiding here until she forgets."
+      ]
+    },
+    "sable": {
+      "name": "Sable, the Threshold Keeper",
+      "role": "Ancient sentry of the Withered Threshold",
+      "reputation_stage": {
+        "innkeeper": [
+          "Innkeeper? Here, in the gray? Then someone still remembers this gate.",
+          "I have held this crossing since before the realms. I will hold it still."
+        ],
+        "old_power": [
+          "Old Power. The shrines burned brighter when you passed. I noticed.",
+          "If I leave my gate, who watches? Perhaps the inn needs a watcher."
+        ],
+        "nameless_one": [
+          "Nameless One. I stood guard when you judged the Void. I remember.",
+          "The sword is drawn. Then the hunger will be answered at last."
+        ]
+      },
+      "hearth_banter": [
+        "I counted the guests tonight. Every one of them stayed for a second cup.",
+        "The inn gate is lighter work than the Threshold. Do not tell anyone I said so."
+      ]
+    },
+    "young_god_patron": {
+      "name": "Young God Patron",
+      "role": "Visiting young god who drinks at the inn",
+      "reputation_stage": {
+        "innkeeper": [
+          "Innkeeper! Another cup. You keep a fine little pocket realm here.",
+          "You are old and know a great deal, for a minor keeper of a small inn."
+        ],
+        "old_power": [
+          "They say you relit the dying shrines. Perhaps you are older than you look.",
+          "Is it true an Ancient sleeps at the dead star? You would know, wouldn't you?"
+        ],
+        "nameless_one": [
+          "The Nameless One... Here? All this time, behind the bar?",
+          "Some say the Soul Sword is out. Some say you are the next Atrophy."
+        ]
+      },
+      "hearth_banter": [
+        "The stew is good. Do not tell my pantheon I said a pocket realm cooks better.",
+        "Who is that gloomy one in the corner? Oh, Caelus. Poor fellow."
+      ]
+    },
+    "inn_hearthkeeper_echo": {
+      "name": "The Inn's Hearthkeeper Echo",
+      "role": "Echo of the inn itself, tending the hearth",
+      "reputation_stage": {
+        "innkeeper": [
+          "Welcome home. The fire has kept your chair warm.",
+          "The east wing is empty, but it is ready for whoever comes."
+        ],
+        "old_power": [
+          "Another guest came home. Did you see the new garden by the west wall?",
+          "The inn grows for each Ancient who stays. It remembers how to be the Beyond."
+        ],
+        "nameless_one": [
+          "The sword hangs by the hearth now. The fire bows to it a little.",
+          "Whatever you become, this hearth will keep a light for you."
+        ]
+      },
+      "hearth_banter": [
+        "I trimmed every lantern in the hall so no guest loses the way.",
+        "The basement door hums at night. It has hummed for a thousand years."
+      ]
+    },
+    "void_whisper": {
+      "name": "Void Whisper",
+      "role": "The hunger of the formless Void-beings",
+      "reputation_stage": {
+        "innkeeper": [
+          "Hungry. So hungry. The gray one soothes us. Open. Open.",
+          "Little inn. Warm light. We remember warmth. We want it."
+        ],
+        "old_power": [
+          "The old one gathers strength. No matter. There is no end to us.",
+          "He opens the doors for us. He thinks he holds the key."
+        ],
+        "nameless_one": [
+          "The Judge. The sword. We remember the judgment. We remember the cold.",
+          "He is not your brother now. He is our door."
+        ]
+      },
+      "hearth_banter": [
+        "(From the dark beyond the walls) Warm. Warm. Let us in.",
+        "(From a tear) He forgets. We help him forget."
+      ]
+    }
+  },
+  "dungeon_lore": {
+    "withered_threshold": {
+      "title": "The Withered Threshold",
+      "subtitle": "A decayed realm Atrophy has already taken",
+      "entry_toast": "The Withered Threshold - where the decay came first.",
+      "ambient_flavor": "Gray stone streets under a torn sky. Shrines to the Ancients flicker and fade, and thin Void tears hang in the air like cracks in glass, rimmed in neon pink.",
+      "inscriptions": [
+        {
+          "id": "wt_1",
+          "location": "First dying shrine, cracked plinth",
+          "text": "We gave of ourselves so the realms could live. Remember us kindly."
+        },
+        {
+          "id": "wt_2",
+          "location": "Gatehouse wall, sentry's tally",
+          "text": "Sable kept this gate. Every traveler was counted, and every traveler was welcome."
+        },
+        {
+          "id": "wt_3",
+          "location": "Withered fountain, scratched note",
+          "text": "He stood here and could not remember the shrine's name. He looked sorry, then hungry."
+        },
+        {
+          "id": "wt_4",
+          "location": "Threshold arch, old carving",
+          "text": "All roads cross here. All who need shelter may pass."
+        }
+      ],
+      "boss": {
+        "boss_name": "The Hollow Heralds",
+        "intro": "WARM LIGHT. WE HAVE COME FOR IT.",
+        "intro_stage": "Two faceless shadows unfold from the largest tear, rim-lit in neon pink and blood red.",
+        "phase2": "MORE. THERE ARE ALWAYS MORE.",
+        "defeat": "THE HUNGER... DOES NOT END...",
+        "defeat_stage": "The shadows fold back into the tear, and the tear narrows to a thin neon line."
+      }
+    },
+    "dead_star_monastery": {
+      "title": "The Dead-Star Monastery",
+      "subtitle": "A neon monastery orbiting a dead star, guarding a sleeping Ancient",
+      "entry_toast": "The Dead-Star Monastery - where an Ancient sleeps in the core.",
+      "ambient_flavor": "Stained-glass cloisters glow neon purple and royal blue around a black star. Gravity walkways turn slowly between towers, and starfire relays pulse along the vaulted halls.",
+      "inscriptions": [
+        {
+          "id": "dm_1",
+          "location": "Cloister arch, monks' dedication",
+          "text": "We keep the core warm, so the one who sleeps within will not fade."
+        },
+        {
+          "id": "dm_2",
+          "location": "Starfire relay, etched ring",
+          "text": "Light passes from relay to relay, as memory passes from star to star."
+        },
+        {
+          "id": "dm_3",
+          "location": "Archive lectern, Vespera's hand",
+          "text": "If I wake, let it be to a sky without holes."
+        },
+        {
+          "id": "dm_4",
+          "location": "Core door, silver inlay",
+          "text": "Only one who remembers the Beyond may open the core."
+        }
+      ],
+      "boss": {
+        "boss_name": "The Starless Abbot",
+        "intro": "THE CORE IS NOT FOR THE LIVING. LEAVE, OR BE UNMADE.",
+        "intro_stage": "The Abbot rises from the choir stalls, robes trailing cold neon-blue fire, a dark halo behind him.",
+        "phase2": "I LISTENED TO THE DARK TOO LONG. NOW IT SINGS THROUGH ME.",
+        "defeat": "THE STAR... I HEAR IT AGAIN...",
+        "defeat_stage": "The dark halo breaks into drifting neon sparks, and the core door opens."
+      }
+    },
+    "basement_vault": {
+      "title": "The Inn's Basement Vault",
+      "subtitle": "The sealed obsidian sanctum beneath The Last Inn at the Crossing",
+      "entry_toast": "The Basement Vault - where the Soul Sword and an old truth waited.",
+      "ambient_flavor": "Obsidian stairs descend beneath the inn. Ancient wards glow royal blue along ribbed vaults, and the air is still, as if the room has been holding its breath since the sealing.",
+      "inscriptions": [
+        {
+          "id": "bv_1",
+          "location": "Sanctum door, inner face",
+          "text": "Sealed to protect what I love. Let none who hunt him enter."
+        },
+        {
+          "id": "bv_2",
+          "location": "Ward hall, Judge's carving",
+          "text": "Here the Judge of the Beyond and the Void laid down the sword and swore never to lift it again."
+        },
+        {
+          "id": "bv_3",
+          "location": "Soul Sword plinth, folded note",
+          "text": "Atrophy's note: Brother, I am leaving so the gods will follow me and not you. Keep the doors shut. Keep yourself safe. I will come back when it is over."
+        },
+        {
+          "id": "bv_4",
+          "location": "Plinth base, vow inscription",
+          "text": "The sword is part of you. To take it back is to become the Judge again."
+        }
+      ],
+      "boss": {
+        "boss_name": "The Warden of the Vow",
+        "intro": "YOU SWORE. WILL YOU BREAK YOUR WORD?",
+        "intro_stage": "The vault seal unfolds into a tall armored shape of obsidian and silver, its core burning royal blue.",
+        "phase2": "THEN SHOW ME WHY THE VOW MUST BREAK.",
+        "defeat": "THE VOW IS BROKEN. THE JUDGE RETURNS.",
+        "defeat_stage": "The Warden kneels and dissolves into silver light, and the Soul Sword rises from its plinth."
+      }
+    },
+    "clockwork_forum": {
+      "title": "The Clockwork Forum",
+      "subtitle": "Clockwork Rome, whose young sun god owes the inn a bar tab",
+      "entry_toast": "The Clockwork Forum - where the sun god's debt comes due.",
+      "ambient_flavor": "Silver and gunmetal colonnades turn on great gears beneath a dark sky. Neon-blue lamps line the arcades, blood-red banners hang still, and a Void tear widens above the Forum's central wheel.",
+      "inscriptions": [
+        {
+          "id": "cf_1",
+          "location": "Forum gate, debt tablet",
+          "text": "The sun god's tab at the Crossing: unpaid, and growing each cycle."
+        },
+        {
+          "id": "cf_2",
+          "location": "Arcade column, priest's carving",
+          "text": "Our sun was lit by older hands. We do not speak of whose."
+        },
+        {
+          "id": "cf_3",
+          "location": "Gear gallery, Caelus's mark",
+          "text": "I lit this wheel every dawn. Forgive me for leaving it."
+        },
+        {
+          "id": "cf_4",
+          "location": "Central wheel, scorched rim",
+          "text": "He spoke, and for a moment the voice was not his. Then the tear grew wider."
+        }
+      ],
+      "boss": {
+        "boss_name": "The Devoured Sun-Wheel",
+        "intro": "THE SUN TURNS FOR THE HUNGER NOW.",
+        "intro_stage": "The great wheel grinds upright, its center torn open into a swirling Void lit blood red and neon pink.",
+        "phase2": "WIDER. LET THE DARK POUR THROUGH.",
+        "defeat": "THE WHEEL... SLOWS... THE LIGHT... RETURNS...",
+        "defeat_stage": "The wheel shudders to a stop, and the tear above it flickers, waiting to be mended or widened."
+      }
+    }
+  },
+  "magic_schools": {
+    "gravity": {
+      "accent": "royal_blue",
+      "secondary": "neon_purple",
+      "geometry": "concentric rings spiralling inward to a dark centre",
+      "fantasy": "The Judge's pull: bending weight and distance, drawing foes together."
+    },
+    "starfire": {
+      "accent": "neon_blue",
+      "secondary": "neon_pink",
+      "geometry": "long lance lines and radiating star points",
+      "fantasy": "Light carried out of the Beyond, focused into lances, flares and falling comets."
+    },
+    "void_lightning": {
+      "accent": "neon_purple",
+      "secondary": "neon_pink",
+      "geometry": "jagged branching bolts and rift tears",
+      "fantasy": "Power drawn from the edges of Void tears, chained between foes; dangerous and hungry."
+    },
+    "nebula_ward": {
+      "accent": "neon_purple",
+      "secondary": "neon_blue",
+      "geometry": "soft domes, shells and six-point ward circles",
+      "fantasy": "The inn's shelter made into magic: wards, frost, veils and healing."
+    },
+    "eclipse_strike": {
+      "accent": "blood_red",
+      "secondary": "neon_pink",
+      "geometry": "crescent arcs and dark corona rings",
+      "fantasy": "Soul judgment: the Soul Sword's crescent cuts and dark novas that weigh and sentence."
+    },
+    "soul_judgment": {
+      "accent": "blood_red",
+      "secondary": "neon_pink",
+      "geometry": "crescent arcs and dark corona rings",
+      "fantasy": "Soul judgment: the Soul Sword's crescent cuts and dark novas that weigh and sentence."
+    }
+  },
+  "gear": {
+    "weapons": [
+      {
+        "id": "soul_sword",
+        "name": "Soul Sword",
+        "slot": "weapon",
+        "tier": 5,
+        "element": "soul_judgment",
+        "stats": {
+          "atk": 48,
+          "def": 6,
+          "maxHp": 20,
+          "maxMp": 20,
+          "spellPower": 0.2
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_wpn_star_greatsword",
+        "craft_recipe_hint": "Basement Vault: take it from the plinth (mq_w1_04)",
+        "flavor": "A silver greatsword holding part of the Nameless One's own power. It was the office of the Judge of the Beyond and the Void."
+      },
+      {
+        "id": "beyond_star_greatsword",
+        "name": "Beyond Star Greatsword",
+        "slot": "weapon",
+        "tier": 2,
+        "element": "starfire",
+        "stats": {
+          "atk": 22,
+          "def": 3,
+          "maxHp": 8,
+          "maxMp": 6,
+          "spellPower": 0.05
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_wpn_star_greatsword",
+        "craft_recipe_hint": "Inn forge: Starlight Dust x3 + Gunmetal Shard x2",
+        "flavor": "A two-handed blade with a star set in the guard, forged in the style of the Beyond."
+      },
+      {
+        "id": "crossing_void_mallet",
+        "name": "Crossing Void Mallet",
+        "slot": "weapon",
+        "tier": 2,
+        "element": "gravity",
+        "stats": {
+          "atk": 24,
+          "def": 4,
+          "maxHp": 10,
+          "maxMp": 4
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_wpn_void_mallet",
+        "craft_recipe_hint": "Inn forge: Gunmetal Shard x3 + Void Shard x1",
+        "flavor": "A heavy block hammer whose head holds a small, steady pull of gravity."
+      },
+      {
+        "id": "astral_archivist_staff",
+        "name": "Astral Archivist Staff",
+        "slot": "weapon",
+        "tier": 3,
+        "element": "starfire",
+        "stats": {
+          "atk": 14,
+          "def": 2,
+          "maxHp": 4,
+          "maxMp": 18,
+          "spellPower": 0.15
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_wpn_astral_staff",
+        "craft_recipe_hint": "Vespera's archive: Star Record x2 + Silver Rod",
+        "flavor": "A long silver staff crowned with a neon-blue crystal, used to read the stars."
+      },
+      {
+        "id": "eclipse_crescent_blade",
+        "name": "Eclipse Crescent Blade",
+        "slot": "weapon",
+        "tier": 3,
+        "element": "eclipse_strike",
+        "stats": {
+          "atk": 30,
+          "def": 2,
+          "maxHp": 6,
+          "maxMp": 8,
+          "spellPower": 0.08
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_wpn_eclipse_blade",
+        "craft_recipe_hint": "Clockwork Forum: Sun-Wheel Fragment x2 + Void Shard x2",
+        "flavor": "A curved blade like a crescent crossing a dark star, edged in blood red."
+      },
+      {
+        "id": "nebula_threshold_shield",
+        "name": "Nebula Threshold Shield",
+        "slot": "weapon",
+        "tier": 2,
+        "element": "nebula_ward",
+        "stats": {
+          "atk": 8,
+          "def": 16,
+          "maxHp": 18,
+          "maxMp": 6
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_wpn_nebula_shield",
+        "craft_recipe_hint": "Sable's ward-stones: Ward-Stone Chip x3",
+        "flavor": "A heater shield painted with a nebula, carried by threshold sentries."
+      },
+      {
+        "id": "cosmic_crossing_bow",
+        "name": "Cosmic Crossing Bow",
+        "slot": "weapon",
+        "tier": 2,
+        "element": "starfire",
+        "stats": {
+          "atk": 20,
+          "def": 1,
+          "maxHp": 4,
+          "maxMp": 8,
+          "spellPower": 0.05
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_wpn_cosmic_bow",
+        "craft_recipe_hint": "Inn forge: Silver Wire x2 + Starlight Dust x2",
+        "flavor": "A curved bow whose string hums with starlight."
+      },
+      {
+        "id": "judges_crescent",
+        "name": "Judge's Crescent",
+        "slot": "weapon",
+        "tier": 4,
+        "element": "soul_judgment",
+        "stats": {
+          "atk": 38,
+          "def": 4,
+          "maxHp": 10,
+          "maxMp": 12,
+          "spellPower": 0.1
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_wpn_eclipse_blade",
+        "craft_recipe_hint": "Soul Sword attunement after mq_w1_04",
+        "flavor": "A crescent side-blade shaped after the Soul Sword's edge."
+      },
+      {
+        "id": "sable_gate_shield",
+        "name": "Sable's Gate Shield",
+        "slot": "weapon",
+        "tier": 3,
+        "element": "nebula_ward",
+        "stats": {
+          "atk": 6,
+          "def": 20,
+          "maxHp": 24,
+          "maxMp": 6
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_wpn_nebula_shield",
+        "craft_recipe_hint": "Sable rescue boon",
+        "flavor": "The Threshold Keeper's shield, marked with the gate sigil and set with royal-blue ward stones."
+      }
+    ],
+    "armor": [
+      {
+        "id": "obsidian_gothic_cuirass",
+        "name": "Obsidian Gothic Cuirass",
+        "slot": "armor",
+        "tier": 2,
+        "stats": {
+          "atk": 0,
+          "def": 14,
+          "maxHp": 30,
+          "maxMp": 4
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_gear_obsidian_plate",
+        "craft_recipe_hint": "Inn forge: Obsidian Shard x3 + Gunmetal Shard x2",
+        "flavor": "A shaped obsidian cuirass traced with pointed-arch lines in neon blue."
+      },
+      {
+        "id": "nameless_starlight_cloak",
+        "name": "Nameless Starlight Cloak",
+        "slot": "armor",
+        "tier": 3,
+        "stats": {
+          "atk": 0,
+          "def": 9,
+          "maxHp": 12,
+          "maxMp": 16
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_gear_starlight_cloak",
+        "craft_recipe_hint": "Rescue 2 Ancients",
+        "flavor": "A hooded cloak scattered with faint stars, worn by the keeper of the Crossing."
+      },
+      {
+        "id": "void_watch_helm",
+        "name": "Void Watch Helm",
+        "slot": "armor",
+        "tier": 2,
+        "stats": {
+          "atk": 0,
+          "def": 10,
+          "maxHp": 16,
+          "maxMp": 4
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_gear_void_helm",
+        "craft_recipe_hint": "Withered Threshold: Void Shard x2 + Gunmetal Shard x2",
+        "flavor": "A closed helm with a narrow visor that dims the glare of Void tears."
+      },
+      {
+        "id": "threshold_keepers_ward_coat",
+        "name": "Threshold Keeper's Ward-Coat",
+        "slot": "armor",
+        "tier": 3,
+        "stats": {
+          "atk": 0,
+          "def": 18,
+          "maxHp": 36,
+          "maxMp": 6
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_gear_obsidian_plate",
+        "craft_recipe_hint": "Sable companion arc",
+        "flavor": "Sable's long warded coat of dark mail and obsidian panels, set with royal-blue ward stones."
+      },
+      {
+        "id": "star_archivists_mantle",
+        "name": "Star-Archivist's Mantle",
+        "slot": "armor",
+        "tier": 3,
+        "stats": {
+          "atk": 0,
+          "def": 8,
+          "maxHp": 10,
+          "maxMp": 22
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_gear_starlight_cloak",
+        "craft_recipe_hint": "Vespera companion arc",
+        "flavor": "Vespera's mantle, lined with stitched star-charts in neon purple and neon blue."
+      },
+      {
+        "id": "judges_vestments",
+        "name": "Judge's Vestments",
+        "slot": "armor",
+        "tier": 4,
+        "stats": {
+          "atk": 2,
+          "def": 16,
+          "maxHp": 24,
+          "maxMp": 20
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_gear_starlight_cloak",
+        "craft_recipe_hint": "After taking the Soul Sword",
+        "flavor": "Layered silver-trimmed vestments worn by the Judge of the Beyond."
+      },
+      {
+        "id": "shadow_crossing_boots",
+        "name": "Shadow Crossing Boots",
+        "slot": "armor",
+        "tier": 1,
+        "stats": {
+          "atk": 0,
+          "def": 5,
+          "maxHp": 8,
+          "maxMp": 2
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_gear_shadow_boots",
+        "craft_recipe_hint": "Inn shop",
+        "flavor": "Soft dark boots that step quietly between realms."
+      },
+      {
+        "id": "crossing_shadow_boots_lined",
+        "name": "Warded Crossing Boots",
+        "slot": "armor",
+        "tier": 3,
+        "stats": {
+          "atk": 0,
+          "def": 9,
+          "maxHp": 14,
+          "maxMp": 6
+        },
+        "equippableBy": [
+          "Nameless One"
+        ],
+        "icon_slot": "icon_gear_shadow_boots",
+        "craft_recipe_hint": "Inn forge: Shadow Crossing Boots + Ward-Stone Chip x2",
+        "flavor": "Dark boots lined with ward-cloth, made for walking roads where tears open."
+      }
+    ],
+    "accessories": [
+      {
+        "id": "astral_crossing_ring",
+        "name": "Astral Crossing Ring",
+        "slot": "ring",
+        "tier": 1,
+        "stats": {
+          "atk": 2,
+          "def": 1,
+          "maxHp": 0,
+          "maxMp": 8
+        },
+        "equippableBy": [
+          "Any"
+        ],
+        "icon_slot": "icon_gear_astral_ring",
+        "craft_recipe_hint": "Inn shop",
+        "flavor": "A silver band set with a small neon-blue gem."
+      },
+      {
+        "id": "nebula_hearth_amulet",
+        "name": "Nebula Hearth Amulet",
+        "slot": "amulet",
+        "tier": 1,
+        "stats": {
+          "atk": 0,
+          "def": 3,
+          "maxHp": 6,
+          "maxMp": 8
+        },
+        "equippableBy": [
+          "Any"
+        ],
+        "icon_slot": "icon_gear_nebula_amulet",
+        "craft_recipe_hint": "Light the tavern hearth (mq_w1_01)",
+        "flavor": "A pendant holding a swirl of nebula light from the inn's hearth."
+      },
+      {
+        "id": "sun_scion_circlet",
+        "name": "Sun-Scion's Circlet",
+        "slot": "circlet",
+        "tier": 3,
+        "stats": {
+          "atk": 4,
+          "def": 2,
+          "maxHp": 6,
+          "maxMp": 12
+        },
+        "equippableBy": [
+          "Any"
+        ],
+        "icon_slot": "icon_gear_astral_ring",
+        "craft_recipe_hint": "Caelus companion arc",
+        "flavor": "Caelus's reforged circlet, glowing neon pink and blood red like a dimmed sun."
+      },
+      {
+        "id": "sable_ward_ring",
+        "name": "Sable's Ward Ring",
+        "slot": "ring",
+        "tier": 2,
+        "stats": {
+          "atk": 0,
+          "def": 5,
+          "maxHp": 12,
+          "maxMp": 4
+        },
+        "equippableBy": [
+          "Any"
+        ],
+        "icon_slot": "icon_gear_astral_ring",
+        "craft_recipe_hint": "Sable rescue boon",
+        "flavor": "A ring carved with the threshold gate sigil."
+      },
+      {
+        "id": "vespera_star_amulet",
+        "name": "Vespera's Star Amulet",
+        "slot": "amulet",
+        "tier": 2,
+        "stats": {
+          "atk": 0,
+          "def": 2,
+          "maxHp": 4,
+          "maxMp": 14
+        },
+        "equippableBy": [
+          "Any"
+        ],
+        "icon_slot": "icon_gear_nebula_amulet",
+        "craft_recipe_hint": "Vespera rescue boon",
+        "flavor": "An amulet holding one star from Vespera's archive."
+      },
+      {
+        "id": "atrophy_tear_charm",
+        "name": "Tear-Worn Charm",
+        "slot": "charm",
+        "tier": 3,
+        "stats": {
+          "atk": 5,
+          "def": 0,
+          "maxHp": 0,
+          "maxMp": 10
+        },
+        "equippableBy": [
+          "Any"
+        ],
+        "icon_slot": "icon_gear_nebula_amulet",
+        "craft_recipe_hint": "Close 6 stray Void tears",
+        "flavor": "A charm that trembles near Void tears."
+      },
+      {
+        "id": "beyond_memory_ring",
+        "name": "Beyond Memory Ring",
+        "slot": "ring",
+        "tier": 2,
+        "stats": {
+          "atk": 1,
+          "def": 2,
+          "maxHp": 4,
+          "maxMp": 10
+        },
+        "equippableBy": [
+          "Any"
+        ],
+        "icon_slot": "icon_gear_astral_ring",
+        "craft_recipe_hint": "sq_w1_relics_of_the_beyond reward",
+        "flavor": "A cool silver ring that hums faintly near relics carried out of the Beyond."
+      }
+    ]
+  },
+  "key_items": [
+    {
+      "id": "inns_sanctum_key",
+      "name": "Inn's Sanctum Key",
+      "icon_slot": "icon_key_runic_key",
+      "dungeon_hook": "basement_vault",
+      "quest_hook": "sq_w1_runes_on_the_sanctum_door",
+      "flavor": "An ornate rune-cut key to the sealed sanctum beneath the inn. Its teeth glow faint royal blue."
+    },
+    {
+      "id": "atrophys_folded_note",
+      "name": "Atrophy's Folded Note",
+      "icon_slot": "icon_key_void_shard",
+      "dungeon_hook": "basement_vault",
+      "quest_hook": "mq_w1_04_the_sealed_basement_and_the_soul_sword",
+      "flavor": "A folded note left beside the Soul Sword the night Atrophy fled. It proves he left to protect you, and opens the Redemption path."
+    },
+    {
+      "id": "beyond_flame_torch",
+      "name": "Beyond-Flame Torch",
+      "icon_slot": "icon_key_astral_torch",
+      "dungeon_hook": "withered_threshold",
+      "quest_hook": "mq_w1_02_the_withered_threshold",
+      "flavor": "A handheld silver torch carrying a flame from the Beyond, neon blue at the heart. It relights dying shrines."
+    },
+    {
+      "id": "dead_star_astrolabe",
+      "name": "Dead-Star Astrolabe",
+      "icon_slot": "icon_key_eclipse_crest",
+      "dungeon_hook": "dead_star_monastery",
+      "quest_hook": "mq_w1_03_the_dead_star_monastery",
+      "flavor": "A round silver astrolabe tuned to the dead star. Its rings chart where Atrophy's tears will open next."
+    },
+    {
+      "id": "judges_seal_grimoire",
+      "name": "Judge's Seal Grimoire",
+      "icon_slot": "icon_key_grimoire",
+      "dungeon_hook": "clockwork_forum",
+      "quest_hook": "mq_w1_05_the_sun_gods_tab",
+      "flavor": "A thick iron-bound book of the Judge's seals, used to close tears or, on Atrophy's path, to break them wider."
+    },
+    {
+      "id": "crossroads_wayfinder",
+      "name": "Crossroads Wayfinder",
+      "icon_slot": "icon_key_cosmic_compass",
+      "dungeon_hook": "last_inn_hub",
+      "quest_hook": "mq_w1_06_mending_or_widening_the_tear",
+      "flavor": "A round silver compass that reads the roads at the Crossing. Its needle leans toward the next realm."
+    }
+  ],
+  "spells": [
+    {
+      "id": "starfire",
+      "name": "Starfire",
+      "school": "starfire",
+      "mp_cost": 6,
+      "target_type": "single_enemy",
+      "power_tier": 1,
+      "status_effect": null,
+      "owner_or_unlock": "Nameless One (starting spell)",
+      "icon_slot": "icon_spell_starfire",
+      "cast_bark": "Starfire, light the way!",
+      "flavor": "A small bright bolt of starlight, neon blue at the core and pink at the edge."
+    },
+    {
+      "id": "starfire_lance",
+      "name": "Starfire Lance",
+      "school": "starfire",
+      "mp_cost": 12,
+      "target_type": "single_enemy",
+      "power_tier": 2,
+      "status_effect": null,
+      "owner_or_unlock": "Relight the Dead-Star relays",
+      "icon_slot": "icon_spell_starfire",
+      "cast_bark": "Lance of the old stars!",
+      "flavor": "A long lance of starlight that pierces guards."
+    },
+    {
+      "id": "archive_starfall",
+      "name": "Archive Starfall",
+      "school": "starfire",
+      "mp_cost": 18,
+      "target_type": "all_enemies",
+      "power_tier": 3,
+      "status_effect": "burn",
+      "owner_or_unlock": "Vespera companion arc",
+      "icon_slot": "icon_spell_arcane_comet",
+      "cast_bark": "Stars of the archive, fall!",
+      "flavor": "Vespera's recorded stars rain down in neon-blue streaks."
+    },
+    {
+      "id": "arcane_comet",
+      "name": "Arcane Comet",
+      "school": "starfire",
+      "mp_cost": 16,
+      "target_type": "single_enemy",
+      "power_tier": 3,
+      "status_effect": null,
+      "owner_or_unlock": "Dead-Star Monastery chest",
+      "icon_slot": "icon_spell_arcane_comet",
+      "cast_bark": "Comet, answer me!",
+      "flavor": "A streaking comet with a silver tail."
+    },
+    {
+      "id": "scion_flare",
+      "name": "Scion Flare",
+      "school": "starfire",
+      "mp_cost": 14,
+      "target_type": "all_enemies",
+      "power_tier": 2,
+      "status_effect": "blind",
+      "owner_or_unlock": "Caelus companion arc",
+      "icon_slot": "icon_spell_starfire",
+      "cast_bark": "Burn bright again!",
+      "flavor": "Caelus's flare, neon pink and blood red like a dimmed sun."
+    },
+    {
+      "id": "frost_nova",
+      "name": "Frost Nova",
+      "school": "nebula_ward",
+      "mp_cost": 10,
+      "target_type": "all_enemies",
+      "power_tier": 2,
+      "status_effect": "slow",
+      "owner_or_unlock": "Withered Threshold shrine",
+      "icon_slot": "icon_spell_frost_nova",
+      "cast_bark": "Stillness, settle!",
+      "flavor": "A ring of cold silver frost that slows nearby foes."
+    },
+    {
+      "id": "nebula_ward",
+      "name": "Nebula Ward",
+      "school": "nebula_ward",
+      "mp_cost": 8,
+      "target_type": "self",
+      "power_tier": 1,
+      "status_effect": "shield",
+      "owner_or_unlock": "Nameless One (starting ward)",
+      "icon_slot": "icon_spell_nebula_ward",
+      "cast_bark": "Shelter me.",
+      "flavor": "A glowing dome of nebula light, like the inn's own shelter."
+    },
+    {
+      "id": "threshold_bulwark",
+      "name": "Threshold Bulwark",
+      "school": "nebula_ward",
+      "mp_cost": 16,
+      "target_type": "party",
+      "power_tier": 3,
+      "status_effect": "shield",
+      "owner_or_unlock": "Sable companion arc",
+      "icon_slot": "icon_spell_nebula_ward",
+      "cast_bark": "The gate holds!",
+      "flavor": "Sable's ward, a wall of royal-blue light across the party."
+    },
+    {
+      "id": "astral_heal",
+      "name": "Astral Heal",
+      "school": "nebula_ward",
+      "mp_cost": 8,
+      "target_type": "single_ally",
+      "power_tier": 1,
+      "status_effect": null,
+      "owner_or_unlock": "Inn hearth",
+      "icon_slot": "icon_spell_astral_heal",
+      "cast_bark": "Rest, and rise.",
+      "flavor": "A soft star-shaped light that mends wounds."
+    },
+    {
+      "id": "beyond_mending",
+      "name": "Beyond Mending",
+      "school": "nebula_ward",
+      "mp_cost": 20,
+      "target_type": "party",
+      "power_tier": 3,
+      "status_effect": null,
+      "owner_or_unlock": "Rescue 2 Ancients",
+      "icon_slot": "icon_spell_astral_heal",
+      "cast_bark": "Come home, and heal.",
+      "flavor": "A gentle, cool silver-blue light drawn from rescued Ancients' boons."
+    },
+    {
+      "id": "void_lightning",
+      "name": "Void Lightning",
+      "school": "void_lightning",
+      "mp_cost": 10,
+      "target_type": "single_enemy",
+      "power_tier": 2,
+      "status_effect": "shock",
+      "owner_or_unlock": "Close a stray Void tear",
+      "icon_slot": "icon_spell_void_lightning",
+      "cast_bark": "Tear, strike!",
+      "flavor": "A jagged neon-purple bolt drawn from the edge of a tear."
+    },
+    {
+      "id": "rift_chain",
+      "name": "Rift Chain",
+      "school": "void_lightning",
+      "mp_cost": 18,
+      "target_type": "all_enemies",
+      "power_tier": 3,
+      "status_effect": "shock",
+      "owner_or_unlock": "Clockwork Forum",
+      "icon_slot": "icon_spell_void_lightning",
+      "cast_bark": "Chain the dark!",
+      "flavor": "Void lightning that leaps from foe to foe."
+    },
+    {
+      "id": "gravity_well",
+      "name": "Gravity Well",
+      "school": "gravity",
+      "mp_cost": 12,
+      "target_type": "area",
+      "power_tier": 2,
+      "status_effect": "pull",
+      "owner_or_unlock": "Withered Threshold",
+      "icon_slot": "icon_spell_gravity_well",
+      "cast_bark": "Bend, and gather.",
+      "flavor": "A swirling dark vortex with a royal-blue ring that pulls foes inward."
+    },
+    {
+      "id": "judges_pull",
+      "name": "Judge's Pull",
+      "school": "gravity",
+      "mp_cost": 20,
+      "target_type": "area",
+      "power_tier": 3,
+      "status_effect": "pull",
+      "owner_or_unlock": "After taking the Soul Sword",
+      "icon_slot": "icon_spell_gravity_well",
+      "cast_bark": "Come before the Judge.",
+      "flavor": "A heavy gravity well that drags foes to the center and holds them."
+    },
+    {
+      "id": "eclipse_strike",
+      "name": "Eclipse Strike",
+      "school": "eclipse_strike",
+      "mp_cost": 14,
+      "target_type": "single_enemy",
+      "power_tier": 2,
+      "status_effect": null,
+      "owner_or_unlock": "Clockwork Forum",
+      "icon_slot": "icon_spell_eclipse_strike",
+      "cast_bark": "Cross the star!",
+      "flavor": "A crescent arc of blood-red shadow."
+    },
+    {
+      "id": "soul_judgment",
+      "name": "Soul Judgment",
+      "school": "soul_judgment",
+      "mp_cost": 26,
+      "target_type": "single_enemy",
+      "power_tier": 4,
+      "status_effect": null,
+      "owner_or_unlock": "Soul Sword (mq_w1_04)",
+      "icon_slot": "icon_spell_eclipse_strike",
+      "cast_bark": "Be judged.",
+      "flavor": "The Soul Sword's sentence, a dark corona that falls on one foe."
+    },
+    {
+      "id": "tear_seal",
+      "name": "Tear Seal",
+      "school": "nebula_ward",
+      "mp_cost": 12,
+      "target_type": "tear",
+      "power_tier": 2,
+      "status_effect": null,
+      "owner_or_unlock": "sq_w1_closing_stray_tears",
+      "icon_slot": "icon_spell_nebula_ward",
+      "cast_bark": "Close, and be still.",
+      "flavor": "A ward circle that narrows a small Void tear."
+    }
+  ]
+}
